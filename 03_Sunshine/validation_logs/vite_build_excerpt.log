@@ -1,0 +1,44 @@
+vite v8.4.2 building client environment for production...
+transforming...
+✓ 2692 modules transformed.
+rendering chunks...
+2026-12-30T17:32:03.944Z vite:es-module-lexer es-module-lexer initialized with the wasm implementation
+computing gzip size...
+build/assets/web/index.html                             0.57 kB │ gzip:   0.35 kB
+build/assets/web/images/logo-sunshine.svg               2.13 kB │ gzip:   1.07 kB
+build/assets/web/sunshine-esm-stats.json               40.87 kB │ gzip:   5.78 kB
+build/assets/web/assets/Notification-Dkuo_smw.css       0.18 kB │ gzip:   0.14 kB
+build/assets/web/assets/Navbar-f9-Nm3uK.css             0.32 kB │ gzip:   0.23 kB
+build/assets/web/assets/Config-D7km5Bz5.css             1.38 kB │ gzip:   0.46 kB
+build/assets/web/assets/index-C539gJpW.css            284.54 kB │ gzip:  40.78 kB
+build/assets/web/assets/x-Da2kHs0X.js                   0.17 kB │ gzip:   0.16 kB
+build/assets/web/assets/rotate-ccw-CaQjcxKW.js          0.22 kB │ gzip:   0.20 kB
+build/assets/web/assets/download-Cy1d6piv.js            0.25 kB │ gzip:   0.20 kB
+build/assets/web/assets/boolean-BveJO9Db.js             0.26 kB │ gzip:   0.20 kB
+build/assets/web/assets/external-link-ByOAydyE.js       0.27 kB │ gzip:   0.21 kB
+build/assets/web/assets/monitor-Liz2gHq6.js             0.27 kB │ gzip:   0.22 kB
+build/assets/web/assets/save-B8GSTZAe.js                0.34 kB │ gzip:   0.24 kB
+build/assets/web/assets/fetch_utils-CPw3fKIU.js         0.39 kB │ gzip:   0.29 kB
+build/assets/web/assets/file-text-Dlid9_pV.js           0.40 kB │ gzip:   0.26 kB
+build/assets/web/assets/trash-BxwN1Dwk.js               0.58 kB │ gzip:   0.34 kB
+build/assets/web/assets/gamepad-2-DI9A7cYx.js           0.61 kB │ gzip:   0.38 kB
+build/assets/web/assets/NavbarSimple-BukN5lEh.js        0.71 kB │ gzip:   0.47 kB
+build/assets/web/assets/Logout-BuQmPY7m.js              0.78 kB │ gzip:   0.47 kB
+build/assets/web/assets/sunshine_version-B3m9hnLj.js    1.03 kB │ gzip:   0.46 kB
+build/assets/web/assets/Checkbox-C9wRFXas.js            2.19 kB │ gzip:   1.11 kB
+build/assets/web/assets/Notification-DoQ_G64i.js        2.46 kB │ gzip:   1.20 kB
+build/assets/web/assets/ResourceCard-DqMRGziQ.js        2.48 kB │ gzip:   1.06 kB
+build/assets/web/assets/Welcome-XAEB7tyb.js             3.02 kB │ gzip:   1.29 kB
+build/assets/web/assets/SimpleIcon-C8gxI7Zo.js          3.50 kB │ gzip:   1.70 kB
+build/assets/web/assets/Password-DWwvT4Yc.js            3.57 kB │ gzip:   1.29 kB
+build/assets/web/assets/Navbar-C43ehVmw.js              5.40 kB │ gzip:   2.13 kB
+build/assets/web/assets/Pin-B4gJr5H0.js                 6.10 kB │ gzip:   2.45 kB
+build/assets/web/assets/logo-sunshine-45-kjuEQmOM.js   15.90 kB │ gzip:   4.86 kB
+build/assets/web/assets/Featured-nQdXYhw5.js           35.21 kB │ gzip:  10.60 kB
+build/assets/web/assets/Apps-DdRZpxmQ.js               38.16 kB │ gzip:  10.44 kB
+build/assets/web/assets/Troubleshooting-C4WgA5PG.js    38.73 kB │ gzip:  10.11 kB
+build/assets/web/assets/Home-DReDlweX.js               54.37 kB │ gzip:  16.50 kB
+build/assets/web/assets/Config-BAKgRm5r.js             97.66 kB │ gzip:  22.91 kB
+build/assets/web/assets/index-2pLFfX8D.js             443.31 kB │ gzip: 151.11 kB
+
+✓ built in 833ms

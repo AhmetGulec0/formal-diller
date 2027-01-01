@@ -1,0 +1,37 @@
+
+ RUN  v5.1.2 /workspace/scratch/607aae303b8b/sunshine_web_validation
+      Coverage enabled with v8
+
+ ✓ tests/web/log_entries.test.js (4 tests) 12ms
+stderr | tests/web/Troubleshooting.test.js > virtual input troubleshooting > renders Linux permissions and device management with valid translation messages
+[intlify] Legacy API mode has been deprecated in v11. Use Composition API mode instead.
+About how to use the Composition API mode, see https://vue-i18n.intlify.dev/guide/advanced/composition.html
+
+stderr | tests/web/Troubleshooting.test.js > virtual input troubleshooting > renders Linux permissions and device management with malformed translation messages
+[intlify] Not found 'troubleshooting.permissions_name' key in 'de' locale messages.
+[intlify] Fall back to translate 'troubleshooting.permissions_name' key with 'en' locale.
+
+stderr | tests/web/Troubleshooting.test.js > virtual input troubleshooting > renders Linux permissions and device management with malformed translation messages
+[intlify] Not found '_common.loading' key in 'de' locale messages.
+[intlify] Fall back to translate '_common.loading' key with 'en' locale.
+[intlify] Not found 'troubleshooting.driver_release_checking' key in 'de' locale messages.
+[intlify] Fall back to translate 'troubleshooting.driver_release_checking' key with 'en' locale.
+
+ ✓ tests/web/Troubleshooting.test.js (14 tests) 756ms
+
+ Test Files  2 passed (2)
+      Tests  18 passed (18)
+   Start at  20:30:13
+   Duration  2.60s (environment 56%, tests 23%, transform 12%, import 7%, worker 2%)
+
+JUNIT report written to /workspace/scratch/607aae303b8b/sunshine_web_validation/junit.xml
+ % Coverage report from v8
+No files with missing coverage.
+1 file fully covered.
+
+=============================== Coverage summary ===============================
+Statements   : 100% ( 21/21 )
+Branches     : 100% ( 16/16 )
+Functions    : 100% ( 5/5 )
+Lines        : 100% ( 16/16 )
+================================================================================

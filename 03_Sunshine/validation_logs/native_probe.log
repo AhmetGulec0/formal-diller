@@ -1,0 +1,37 @@
+Sunshine official Debian native availability probe — 30 Dec 2026
+Release: v2026.914.233613 (stable release, NOT patched source commit)
+Public asset: sunshine_2026.914.233613-1+debiantrixie_amd64.deb
+Downloaded with HTTPS certificate verification, extracted to scratch only; no system package installed.
+
+/workspace/scratch/607aae303b8b/sunshine_native_probe/sunshine-official-debiantrixie-amd64.deb: OK
+Package: sunshine
+Version: 2026.914.233613-1+debiantrixie
+Architecture: amd64
+
+Runtime availability:
+sunshine: unavailable
+moonlight: unavailable
+moonlight-qt: unavailable
+Xvfb: unavailable
+xvfb-run: unavailable
+DISPLAY=<unset> WAYLAND_DISPLAY=<unset>
+/dev/dri: absent
+/dev/uinput: absent
+/dev/snd: absent
+/tmp/.X11-unix: absent
+
+ldd unresolved libraries:
+	libminiupnpc.so.18 => not found
+
+Unprivileged isolated-network namespace --version probe (no host startup):
+/workspace/scratch/607aae303b8b/sunshine_native_probe/extracted/usr/bin/sunshine: error while loading shared libraries: libminiupnpc.so.18: cannot open shared object file: No such file or directory
+Exit code: 127
+
+A targeted, download-only lookup of the missing library (no installation):
+W: Unable to read /etc/apt/apt.conf.d/80-applied-apt-retries - open (13: Permission denied)
+E: Unable to locate package libminiupnpc18
+Exit code: 100
+
+STATUS: BLOCKED for native host/API and actual game streaming.
+No real Sunshine host was started, and no native credential, service, client, or session state was created.
+The tested Web UI remains independently PASS; the actual Chromium test used localhost's mocked fixtures.

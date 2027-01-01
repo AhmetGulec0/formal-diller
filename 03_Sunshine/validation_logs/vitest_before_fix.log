@@ -1,0 +1,139 @@
+
+ RUN  v5.1.2 /workspace/scratch/607aae303b8b/sunshine_web_validation
+
+ ❯ tests/web/Troubleshooting.test.js (14 tests | 1 failed | 13 skipped) 77ms
+   ↓ virtual input troubleshooting (13)
+     ↓ renders Linux permissions and device management with valid translation messages
+     ↓ renders Linux permissions and device management with malformed translation messages
+     ↓ orders permission rows consistently across platforms
+     ↓ shows macOS permission status and requests access from the row button
+     ↓ shows macOS input access recovery steps when the request button is used
+     ↓ shows Local Network setup steps after opening Privacy & Security
+     ↓ shows Windows directory access with setup steps
+     ↓ shows Linux input setup steps
+     ↓ shows the broker version table without ViGEmBus on macOS
+     ↓ shows only the license activation limit on macos
+     ↓ shows only the license activation limit on windows
+     ↓ keeps both backend rows on Windows when all backends are enabled
+     ↓ shows distinct icons for granted, unrequested, and unknown permissions
+   ❯ log entry filtering (1)
+     × shows complete matching entries and combines text and severity filtering 75ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/web/Troubleshooting.test.js > log entry filtering > shows complete matching entries and combines text and severity filtering
+Error: Unable to get pre .log-line-warning within: <navbar-stub></navbar-stub>
+<div id="content" class="container">
+  <h1 class="my-4">troubleshooting.troubleshooting</h1>
+  <!--v-if-->
+  <!-- Virtual gamepad broker and license -->
+  <!--v-if-->
+  <!-- Force Close App -->
+  <div class="card my-4">
+    <div class="card-body">
+      <h2 id="close_apps">troubleshooting.force_close</h2>
+      <p>troubleshooting.force_close_desc</p>
+      <!--v-if-->
+      <!--v-if-->
+      <div><button class="btn btn-warning"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-x lucide-x-circle icon" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="m15 9-6 6"></path>
+            <path d="m9 9 6 6"></path>
+          </svg> troubleshooting.force_close</button></div>
+    </div>
+  </div><!-- Restart Sunshine -->
+  <div class="card my-4">
+    <div class="card-body">
+      <h2 id="restart">troubleshooting.restart_sunshine</h2>
+      <p>troubleshooting.restart_sunshine_desc</p>
+      <!--v-if-->
+      <div><button class="btn btn-warning"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-refresh-cw icon" aria-hidden="true">
+            <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"></path>
+            <path d="M21 3v5h-5"></path>
+            <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"></path>
+            <path d="M8 16H3v5"></path>
+          </svg> troubleshooting.restart_sunshine</button></div>
+    </div>
+  </div><!-- Reset XDG Portal restore token -->
+  <div class="card my-4">
+    <div class="card-body">
+      <h2 id="portal_reset">troubleshooting.portal_reset</h2>
+      <p>troubleshooting.portal_reset_desc</p>
+      <!--v-if-->
+      <!--v-if-->
+      <div><button class="btn btn-warning"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rotate-ccw icon" aria-hidden="true">
+            <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+            <path d="M3 3v5h5"></path>
+          </svg> troubleshooting.portal_reset</button></div>
+    </div>
+  </div><!-- Reset persistent display device settings -->
+  <!--v-if-->
+  <!-- Unpair Clients -->
+  <div class="card my-4">
+    <div class="card-body">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 id="unpair" class="mb-0">troubleshooting.unpair_title</h2><button class="btn btn-danger"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trash lucide-trash-2 icon" aria-hidden="true">
+            <path d="M10 11v6"></path>
+            <path d="M14 11v6"></path>
+            <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"></path>
+            <path d="M3 6h18"></path>
+            <path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+          </svg> troubleshooting.unpair_all</button>
+      </div>
+      <p>troubleshooting.unpair_desc</p>
+      <!--v-if-->
+      <!--v-if-->
+      <!--v-if-->
+    </div>
+    <ul class="list-group list-group-flush">
+      <li class="list-group-item p-3 text-center"><em>troubleshooting.unpair_single_no_devices</em></li>
+    </ul>
+  </div><!-- Logs -->
+  <div class="card my-4">
+    <div class="card-body">
+      <h2 id="logs">troubleshooting.logs</h2>
+      <div class="d-flex justify-content-between align-items-baseline py-2">
+        <p>troubleshooting.logs_desc</p>
+        <div class="input-group" style="max-width: 300px;"><label for="log-filter" class="visually-hidden">troubleshooting.logs_find</label><span class="input-group-text"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search icon" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg></span><input id="log-filter" type="text" class="form-control" placeholder="troubleshooting.logs_find"></div>
+      </div>
+      <div>
+        <div class="troubleshooting-logs">
+          <div class="log-nav-overlay">
+            <div class="log-nav-controls"><button class="log-nav-btn" title="Jump to Top"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevrons-up icon" aria-hidden="true">
+                  <path d="m17 11-5-5-5 5"></path>
+                  <path d="m17 18-5-5-5 5"></path>
+                </svg></button><button class="log-nav-btn" disabled="" title="Previous Warning/Error"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-up icon" aria-hidden="true">
+                  <path d="m18 15-6-6-6 6"></path>
+                </svg></button><button class="log-nav-btn" disabled="" title="Next Warning/Error"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down icon" aria-hidden="true">
+                  <path d="m6 9 6 6 6-6"></path>
+                </svg></button><button class="log-nav-btn" title="Jump to Bottom"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevrons-down icon" aria-hidden="true">
+                  <path d="m7 6 5 5 5-5"></path>
+                  <path d="m7 13 5 5 5-5"></path>
+                </svg></button><button class="log-nav-btn" title="Copy Logs"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy icon" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                </svg></button></div>
+          </div><pre class="mb-0"><span data-entry-index="0" data-log-level="log-line-info" class="log-line-info">[2026-12-30 12:00:01.000]: Info: Device ready</span></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+ ❯ VueWrapper.get node_modules/@vue/test-utils/dist/vue-test-utils.cjs.js:5153:9
+ ❯ tests/web/Troubleshooting.test.js:308:22
+    306|       wrapper.vm.logs = [warning, info, error].join('\n')
+    307|       await wrapper.get('#log-filter').setValue('device')
+    308|       expect(wrapper.get('pre .log-line-warning').text()).toContain('R…
+       |                      ^
+    309|       expect(wrapper.findAll('pre [data-entry-index]')).toHaveLength(2)
+    310|       expect(wrapper.vm.actualLogs).toBe(warning + '\n' + info)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 13 skipped (14)
+   Start at  20:37:24
+   Duration  1.46s (environment 66%, import 22%, tests 6%, transform 6%)
+
+JUNIT report written to /workspace/scratch/607aae303b8b/sunshine_web_validation/junit.xml

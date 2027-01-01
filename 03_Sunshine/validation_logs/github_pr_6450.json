@@ -1,0 +1,22 @@
+{
+  "number": 6450,
+  "url": "https://github.com/SunshineStream/Sunshine/pull/6450",
+  "title": "fix(web): preserve complete log entries and add severity filtering",
+  "state": "open",
+  "draft": true,
+  "merged": false,
+  "mergeable": true,
+  "head": "fix/web-log-entry-filter",
+  "head_sha": "71da38a7e7dbd9e98409e4750e09f1671036e8e8",
+  "head_repo": "AhmetGulec0/Sunshine",
+  "base": "master",
+  "base_sha": "2154659d54ff1ae3a5c12e7e0b9bab53403d9601",
+  "commits": 5,
+  "changed_files": 5,
+  "additions": 161,
+  "deletions": 72,
+  "created_at": "2027-01-01T14:32:06Z",
+  "updated_at": "2027-01-01T14:32:36Z",
+  "author": "AhmetGulec0",
+  "ai_attribution_comment": "https://github.com/SunshineStream/Sunshine/pull/6450#issuecomment-8283265366"
+}

@@ -1,0 +1,922 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="347" failures="0" errors="0" time="5.425034625">
+    <testsuite name="tests/web/Apps.optional-fields.test.js" timestamp="2026-12-30T17:33:47.363Z" hostname="b4a06b7d2b7a" tests="3" failures="0" errors="0" skipped="0" time="0.010669934">
+        <testcase classname="tests/web/Apps.optional-fields.test.js" name="optional application fields &gt; defaults optional fields containing undefined before editing and saving" time="0.006232096">
+        </testcase>
+        <testcase classname="tests/web/Apps.optional-fields.test.js" name="optional application fields &gt; defaults optional fields containing null before editing and saving" time="0.001153511">
+        </testcase>
+        <testcase classname="tests/web/Apps.optional-fields.test.js" name="optional application fields &gt; preserves false, zero, and configured optional values" time="0.001056725">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/web/Apps.test.js" timestamp="2026-12-30T17:33:47.365Z" hostname="b4a06b7d2b7a" tests="32" failures="0" errors="0" skipped="0" time="0.486320251">
+        <testcase classname="tests/web/Apps.test.js" name="fileBrowserConfirm – extension validation &gt; rejects a non-PNG file when acceptedExtensions is [&quot;.png&quot;]" time="0.003283015">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="fileBrowserConfirm – extension validation &gt; accepts a PNG with mixed-case extension" time="0.003951685">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="fileBrowserConfirm – extension validation &gt; allows any extension when acceptedExtensions is null" time="0.000481697">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="fileBrowserConfirm – extension validation &gt; skips extension check for directory type even with acceptedExtensions" time="0.001908721">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="fileBrowserConfirm – extension validation &gt; does nothing when no path is selected" time="0.000333133">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="fileBrowserConfirm – extension validation &gt; uses fileBrowserTypedPath as fallback when selectedPath is empty" time="0.00026527">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="performCoverSearch &gt; prioritizes exact titles and loads at most 24 records before See More" time="0.190154125">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="performCoverSearch &gt; keeps See More available when none of the first 24 games have artwork" time="0.054210408">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="performCoverSearch &gt; keeps focus on See More for an empty batch and returns to Search when exhausted" time="0.040108684">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="performCoverSearch &gt; does not steal focus when the user moves back to Search while loading more covers" time="0.036954652">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="performCoverSearch &gt; skips unavailable records and invalid artwork without losing valid covers" time="0.017746579">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="performCoverSearch &gt; discards an outstanding detail request when the finder closes and reopens" time="0.030253267">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="performCoverSearch &gt; silently cancels the bucket request on unmount" time="0.00843291">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="performCoverSearch &gt; makes no request for a new app with no name" time="0.019435678">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="performCoverSearch &gt; shows the latest GameDB cover when the initial search finishes first" time="0.024270485">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="performCoverSearch &gt; shows the latest GameDB cover when the initial search finishes last" time="0.02398182">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="performCoverSearch &gt; clears the loading state when GameDB cannot return a bucket" time="0.019675159">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="save – cover image validation &gt; blocks a manually typed non-PNG image path" time="0.000540746">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="save – cover image validation &gt; blocks a .bmp image path" time="0.000219522">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="save – cover image validation &gt; accepts a valid .PNG path (mixed case) and submits" time="0.001570701">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="save – cover image validation &gt; submits when the image path is empty and leaves the letter cover as the default" time="0.0004841">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="save – cover image validation &gt; submits when the image path is missing" time="0.001133211">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="save – cover image validation &gt; strips double quotes from the image path before validating" time="0.00037137">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="fileBrowserNavigate &gt; loads a listing and updates the file selection" time="0.000890805">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="fileBrowserNavigate &gt; loads a listing and updates the directory selection" time="0.000471431">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="fileBrowserNavigate &gt; uses defaults for missing fields in a file listing" time="0.000522319">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="fileBrowserNavigate &gt; uses defaults for missing fields in a directory listing" time="0.000306823">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="fileBrowserNavigate &gt; displays HTTP errors while retaining the previous listing" time="0.000438633">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="fileBrowserNavigate &gt; displays HTTP errors while retaining the previous listing" time="0.00028453">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="fileBrowserNavigate &gt; displays network failures and clears the loading state" time="0.000401055">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="fileBrowserNavigate &gt; displays invalid JSON errors when response.ok is true" time="0.000385081">
+        </testcase>
+        <testcase classname="tests/web/Apps.test.js" name="fileBrowserNavigate &gt; displays invalid JSON errors when response.ok is false" time="0.000290128">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/web/Checkbox.test.js" timestamp="2026-12-30T17:33:47.370Z" hostname="b4a06b7d2b7a" tests="8" failures="0" errors="0" skipped="0" time="0.071869841">
+        <testcase classname="tests/web/Checkbox.test.js" name="Checkbox &gt; associates its translated label and description with the input" time="0.033709725">
+        </testcase>
+        <testcase classname="tests/web/Checkbox.test.js" name="Checkbox &gt; preserves the representation of &quot;false&quot; when toggled" time="0.01080549">
+        </testcase>
+        <testcase classname="tests/web/Checkbox.test.js" name="Checkbox &gt; preserves the representation of &quot;off&quot; when toggled" time="0.006109794">
+        </testcase>
+        <testcase classname="tests/web/Checkbox.test.js" name="Checkbox &gt; preserves the representation of &quot;disabled&quot; when toggled" time="0.003950699">
+        </testcase>
+        <testcase classname="tests/web/Checkbox.test.js" name="Checkbox &gt; preserves the representation of &quot;0&quot; when toggled" time="0.003231087">
+        </testcase>
+        <testcase classname="tests/web/Checkbox.test.js" name="Checkbox &gt; preserves the representation of 0 when toggled" time="0.002751423">
+        </testcase>
+        <testcase classname="tests/web/Checkbox.test.js" name="Checkbox &gt; preserves the representation of false when toggled" time="0.005368393">
+        </testcase>
+        <testcase classname="tests/web/Checkbox.test.js" name="Checkbox &gt; supports inverted values without changing their type" time="0.003144867">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/web/Configuration.test.js" timestamp="2026-12-30T17:33:47.371Z" hostname="b4a06b7d2b7a" tests="59" failures="0" errors="0" skipped="0" time="1.676368014">
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; allows unrelated edits with port &quot;50000&quot;" time="0.122412849">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; allows unrelated edits with port &quot;0xc350&quot;" time="0.070029058">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; allows unrelated edits with port 0xc350" time="0.073528059">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; shows a quoted port outside the selected profile when validation fails" time="0.04188896">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; blocks saving Compact port 65515 after switching to Standard and leaving Network" time="0.046659461">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; blocks saving Compact port 65534 after switching to Standard and leaving Network" time="0.065411548">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; blocks saving Compact port 0xfffe after switching to Standard and leaving Network" time="0.063377526">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; rechecks port 65534 on Apply and reveals a field hidden by search" time="0.079303006">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; rechecks port 0xfffe on Apply and reveals a field hidden by search" time="0.037111729">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; displays and saves Standard boundary port 0x405 in decimal" time="0.050670181">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; displays and saves Standard boundary port 0xFFEA in decimal" time="0.028025919">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; keeps a cleared port empty instead of converting it to zero" time="0.01710541">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; rejects invalid Compact port 1028" time="0.02047692">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; rejects invalid Compact port 50000.5" time="0.020846227">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; rejects invalid Compact port 65535" time="0.05714462">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; saves the compact port profile and drops the default on reset" time="0.04791727">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; uses the saved Compact port for Moonlight after reopening Network" time="0.078611353">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; keeps the same service rows and only shows the Moonlight hint for a custom port" time="0.043588906">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; validates both ends of the Compact forwarding block and the private Web UI port" time="0.047299027">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; shows the package defaults without saving or enabling them" time="0.044242102">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; offers update sources for the windows host" time="0.030914746">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; offers update sources for the macos host" time="0.035116642">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; offers update sources for the linux host" time="0.026323961">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; offers update sources for the freebsd host" time="0.024735097">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; offers update sources for the unknown host" time="0.025250586">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; keeps the native Cloudsmith preset available after selecting a different source" time="0.037865597">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; warns Windows Lite users before running the GitHub installer" time="0.045106437">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; shows the active update command for TRUE" time="0.020740328">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; shows the active update command for Enabled" time="0.021487085">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; shows the active update command for  ON " time="0.021335425">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; shows the active pre-release channel when enabling automatic updates with TRUE" time="0.02759193">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; shows the active pre-release channel when enabling automatic updates with Enabled" time="0.033252053">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; shows the active pre-release channel when enabling automatic updates with ON" time="0.033885831">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration defaults &gt; preserves explicit source and command overrides across unrelated saves" time="0.030948446">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration accessibility &gt; keeps background checks opt-in and binds the interval and notification command" time="0.010630917">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration accessibility &gt; keeps package checks separate from commands that act on an available update" time="0.010521793">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration accessibility &gt; gives every global prep command input an accessible label" time="0.013566038">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="configuration accessibility &gt; associates labels with manual display settings and remapping inputs" time="0.025428644">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="network configuration &gt; uses the default Moonlight port when the configured port is absent" time="0.011441661">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="network configuration &gt; toggles DSCP tagging between enabled and disabled" time="0.015755793">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="legacy codec configuration &gt; loads the default and updates mpeg2_mode for each advertised mode" time="0.015150829">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="legacy codec configuration &gt; loads the default and updates h263p_mode for each advertised mode" time="0.008337937">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="FEC configuration &gt; accepts 0 percent and updates the configuration" time="0.004576218">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="FEC configuration &gt; accepts 1 percent and updates the configuration" time="0.006232427">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="FEC configuration &gt; accepts 20 percent and updates the configuration" time="0.005878163">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="FEC configuration &gt; accepts 99 percent and updates the configuration" time="0.005827617">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="FEC configuration &gt; accepts 100 percent and updates the configuration" time="0.003210547">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="FEC configuration &gt; marks -1 percent as invalid" time="0.00340524">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="FEC configuration &gt; marks 101 percent as invalid" time="0.003318119">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="FEC configuration &gt; marks 255 percent as invalid" time="0.003046218">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="FEC configuration &gt; marks 0.5 percent as invalid" time="0.003349756">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="gamepad input configuration &gt; offers all profiles and automatic detection on freebsd" time="0.016842073">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="gamepad input configuration &gt; offers all profiles and automatic detection on linux" time="0.004680535">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="gamepad input configuration &gt; offers all profiles and automatic detection on macos" time="0.004389946">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="gamepad input configuration &gt; offers all profiles and automatic detection on windows" time="0.00476932">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="gamepad input configuration &gt; shows the existing Enable Gamepad Input control on macOS" time="0.007405538">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="gamepad input configuration &gt; offers None to disable gamepads on macos" time="0.004841628">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="gamepad input configuration &gt; offers None to disable gamepads on windows" time="0.004813225">
+        </testcase>
+        <testcase classname="tests/web/Configuration.test.js" name="gamepad input configuration &gt; limits Windows ViGEmBus to Xbox 360 and DualShock 4" time="0.004755819">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/web/Credentials.test.js" timestamp="2026-12-30T17:33:47.380Z" hostname="b4a06b7d2b7a" tests="17" failures="0" errors="0" skipped="0" time="0.170584669">
+        <testcase classname="tests/web/Credentials.test.js" name="Welcome credential saving &gt; posts credentials and reloads only after the success delay" time="0.0061742">
+        </testcase>
+        <testcase classname="tests/web/Credentials.test.js" name="Welcome credential saving &gt; displays the API error when status is false" time="0.000863423">
+        </testcase>
+        <testcase classname="tests/web/Credentials.test.js" name="Welcome credential saving &gt; displays the API error when status is true" time="0.000401196">
+        </testcase>
+        <testcase classname="tests/web/Credentials.test.js" name="Welcome credential saving &gt; displays the server error for HTTP 400 without parsing JSON" time="0.000502379">
+        </testcase>
+        <testcase classname="tests/web/Credentials.test.js" name="Welcome credential saving &gt; displays the server error for HTTP 500 without parsing JSON" time="0.000341826">
+        </testcase>
+        <testcase classname="tests/web/Credentials.test.js" name="Welcome credential saving &gt; waits for the response body before completing" time="0.05256423">
+        </testcase>
+        <testcase classname="tests/web/Credentials.test.js" name="Welcome credential saving &gt; propagates request failures to the caller" time="0.001767107">
+        </testcase>
+        <testcase classname="tests/web/Credentials.test.js" name="Welcome credential saving &gt; propagates JSON failures to the caller" time="0.000600696">
+        </testcase>
+        <testcase classname="tests/web/Credentials.test.js" name="Password credential saving &gt; posts credentials and reloads only after the success delay" time="0.00106647">
+        </testcase>
+        <testcase classname="tests/web/Credentials.test.js" name="Password credential saving &gt; displays the API error when status is false" time="0.000491522">
+        </testcase>
+        <testcase classname="tests/web/Credentials.test.js" name="Password credential saving &gt; displays the API error when status is true" time="0.000539584">
+        </testcase>
+        <testcase classname="tests/web/Credentials.test.js" name="Password credential saving &gt; displays the server error for HTTP 400 without parsing JSON" time="0.00045696">
+        </testcase>
+        <testcase classname="tests/web/Credentials.test.js" name="Password credential saving &gt; displays the server error for HTTP 500 without parsing JSON" time="0.000523851">
+        </testcase>
+        <testcase classname="tests/web/Credentials.test.js" name="Password credential saving &gt; waits for the response body before completing" time="0.050844845">
+        </testcase>
+        <testcase classname="tests/web/Credentials.test.js" name="Password credential saving &gt; propagates request failures to the caller" time="0.000780057">
+        </testcase>
+        <testcase classname="tests/web/Credentials.test.js" name="Password credential saving &gt; propagates JSON failures to the caller" time="0.000401386">
+        </testcase>
+        <testcase classname="tests/web/Credentials.test.js" name="clears the welcome loading state when the HTTP response arrives" time="0.050181222">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/web/DisplayOutputSelector.test.js" timestamp="2026-12-30T17:33:47.382Z" hostname="b4a06b7d2b7a" tests="9" failures="0" errors="0" skipped="0" time="0.140772644">
+        <testcase classname="tests/web/DisplayOutputSelector.test.js" name="display output selection &gt; shows friendly labels but saves the device ID, including when two displays have the same name" time="0.057699861">
+        </testcase>
+        <testcase classname="tests/web/DisplayOutputSelector.test.js" name="display output selection &gt; selects a saved display after discovery without hiding other displays" time="0.013385716">
+        </testcase>
+        <testcase classname="tests/web/DisplayOutputSelector.test.js" name="display output selection &gt; keeps the editor open on linux when discovery finds the value being typed" time="0.008106436">
+        </testcase>
+        <testcase classname="tests/web/DisplayOutputSelector.test.js" name="display output selection &gt; keeps the editor open on freebsd when discovery finds the value being typed" time="0.004281122">
+        </testcase>
+        <testcase classname="tests/web/DisplayOutputSelector.test.js" name="display output selection &gt; keeps the editor open on macos when discovery finds the value being typed" time="0.006204796">
+        </testcase>
+        <testcase classname="tests/web/DisplayOutputSelector.test.js" name="display output selection &gt; keeps the manual field and log example when discovery has no choices" time="0.008314281">
+        </testcase>
+        <testcase classname="tests/web/DisplayOutputSelector.test.js" name="display output selection &gt; keeps the manual field and log example when discovery has no choices" time="0.013796344">
+        </testcase>
+        <testcase classname="tests/web/DisplayOutputSelector.test.js" name="display output selection &gt; keeps the manual field and log example when discovery has no choices" time="0.020593591">
+        </testcase>
+        <testcase classname="tests/web/DisplayOutputSelector.test.js" name="display output selection &gt; keeps the manual field and log example when discovery has no choices" time="0.006537869">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/web/ExternalAudio.test.js" timestamp="2026-12-30T17:33:47.384Z" hostname="b4a06b7d2b7a" tests="18" failures="0" errors="0" skipped="0" time="0.331239509">
+        <testcase classname="tests/web/ExternalAudio.test.js" name="audio sink menus &gt; shares one discovery request and saves the two Windows device IDs independently" time="0.08425448">
+        </testcase>
+        <testcase classname="tests/web/ExternalAudio.test.js" name="audio sink menus &gt; distinguishes duplicate names and restores a saved endpoint without changing a manual name" time="0.022154662">
+        </testcase>
+        <testcase classname="tests/web/ExternalAudio.test.js" name="audio sink menus &gt; allows a custom audio_sink and keeps its hint associated with the text field" time="0.020254463">
+        </testcase>
+        <testcase classname="tests/web/ExternalAudio.test.js" name="audio sink menus &gt; allows a custom virtual_sink and keeps its hint associated with the text field" time="0.014946032">
+        </testcase>
+        <testcase classname="tests/web/ExternalAudio.test.js" name="audio sink menus &gt; lists platform values on linux and keeps Virtual Sink Windows-only" time="0.010298925">
+        </testcase>
+        <testcase classname="tests/web/ExternalAudio.test.js" name="audio sink menus &gt; lists platform values on freebsd and keeps Virtual Sink Windows-only" time="0.009696918">
+        </testcase>
+        <testcase classname="tests/web/ExternalAudio.test.js" name="audio sink menus &gt; lists platform values on macos and keeps Virtual Sink Windows-only" time="0.009990164">
+        </testcase>
+        <testcase classname="tests/web/ExternalAudio.test.js" name="audio sink menus &gt; does not interrupt typing when discovery finishes or a partial name matches" time="0.015423037">
+        </testcase>
+        <testcase classname="tests/web/ExternalAudio.test.js" name="audio sink menus &gt; preserves unlisted saved values even when there are no detected devices" time="0.018971407">
+        </testcase>
+        <testcase classname="tests/web/ExternalAudio.test.js" name="audio sink menus &gt; skips the missing device hint when the server cannot list sinks" time="0.014480898">
+        </testcase>
+        <testcase classname="tests/web/ExternalAudio.test.js" name="audio sink menus &gt; skips the missing device hint when the server cannot list sinks" time="0.011559019">
+        </testcase>
+        <testcase classname="tests/web/ExternalAudio.test.js" name="audio sink menus &gt; allows a saved manual value to be cleared after a failed HTTP request" time="0.01378664">
+        </testcase>
+        <testcase classname="tests/web/ExternalAudio.test.js" name="audio sink menus &gt; keeps both Windows fields usable after a network error" time="0.015176029">
+        </testcase>
+        <testcase classname="tests/web/ExternalAudio.test.js" name="externally managed audio configuration &gt; renders after the existing Windows audio controls and preserves its saved value" time="0.018936024">
+        </testcase>
+        <testcase classname="tests/web/ExternalAudio.test.js" name="externally managed audio configuration &gt; keeps the Windows-only option hidden on linux" time="0.009310453">
+        </testcase>
+        <testcase classname="tests/web/ExternalAudio.test.js" name="externally managed audio configuration &gt; keeps the Windows-only option hidden on freebsd" time="0.0088832">
+        </testcase>
+        <testcase classname="tests/web/ExternalAudio.test.js" name="externally managed audio configuration &gt; keeps the Windows-only option hidden on macos" time="0.008562825">
+        </testcase>
+        <testcase classname="tests/web/ExternalAudio.test.js" name="externally managed audio configuration &gt; provides the standard documentation table and a working configuration shortcut" time="0.020995602">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/web/Home.test.js" timestamp="2026-12-30T17:33:47.386Z" hostname="b4a06b7d2b7a" tests="22" failures="0" errors="0" skipped="0" time="0.187190195">
+        <testcase classname="tests/web/Home.test.js" name="development broker home notice &gt; links to permission controls when macOS is missing required access" time="0.052648201">
+            <system-out>
+Version:  2026.927.1200
+
+GitHub Version:  v2026.927.1200
+
+Pre-Release Version:  v2026.927.1200
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/web/Home.test.js" name="development broker home notice &gt; links to permission guidance when Windows cannot access its config directory" time="0.007517778">
+            <system-out>
+Version:  2026.927.1200
+
+GitHub Version:  v2026.927.1200
+
+Pre-Release Version:  v2026.927.1200
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/web/Home.test.js" name="development broker home notice &gt; interprets disabled pre-release notifications" time="0.009968658">
+            <system-out>
+Version:  2026.927.1200
+
+GitHub Version:  v2026.927.1200
+
+Pre-Release Version:  v2026.927.1200
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/web/Home.test.js" name="development broker home notice &gt; interprets enabled pre-release notifications" time="0.010271515">
+            <system-out>
+Version:  2026.927.1200
+
+GitHub Version:  v2026.927.1200
+
+Pre-Release Version:  v2026.927.1200
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/web/Home.test.js" name="development broker home notice &gt; shows the development card on windows" time="0.013588947">
+            <system-out>
+Version:  2026.927.1200
+
+GitHub Version:  v2026.927.1200
+
+Pre-Release Version:  v2026.927.1200
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/web/Home.test.js" name="development broker home notice &gt; shows the development card on macos" time="0.007015159">
+            <system-out>
+Version:  2026.927.1200
+
+GitHub Version:  v2026.927.1200
+
+Pre-Release Version:  v2026.927.1200
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/web/Home.test.js" name="development broker home notice &gt; prioritizes a macOS license warning over the development card" time="0.00744677">
+            <system-out>
+Version:  2026.927.1200
+
+GitHub Version:  v2026.927.1200
+
+Pre-Release Version:  v2026.927.1200
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/web/Home.test.js" name="development broker home notice &gt; shows the macOS broker warning when the license service is unavailable" time="0.007257486">
+            <system-out>
+Version:  2026.927.1200
+
+GitHub Version:  v2026.927.1200
+
+Pre-Release Version:  v2026.927.1200
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/web/Home.test.js" name="development broker home notice &gt; does not show a development card for a stable macOS broker" time="0.0053326">
+            <system-out>
+Version:  2026.927.1200
+
+GitHub Version:  v2026.927.1200
+
+Pre-Release Version:  v2026.927.1200
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/web/Home.test.js" name="development broker home notice &gt; skips broker checks with controller set to &quot;disabled&quot;" time="0.004315143">
+            <system-out>
+Version:  2026.927.1200
+
+GitHub Version:  v2026.927.1200
+
+Pre-Release Version:  v2026.927.1200
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/web/Home.test.js" name="development broker home notice &gt; skips broker checks with controller set to &quot;disable&quot;" time="0.003951295">
+            <system-out>
+Version:  2026.927.1200
+
+GitHub Version:  v2026.927.1200
+
+Pre-Release Version:  v2026.927.1200
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/web/Home.test.js" name="development broker home notice &gt; skips broker checks with controller set to &quot;false&quot;" time="0.004218357">
+            <system-out>
+Version:  2026.927.1200
+
+GitHub Version:  v2026.927.1200
+
+Pre-Release Version:  v2026.927.1200
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/web/Home.test.js" name="development broker home notice &gt; skips broker checks with controller set to &quot;no&quot;" time="0.004163395">
+            <system-out>
+Version:  2026.927.1200
+
+GitHub Version:  v2026.927.1200
+
+Pre-Release Version:  v2026.927.1200
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/web/Home.test.js" name="development broker home notice &gt; skips broker checks with controller set to &quot;OFF&quot;" time="0.004278108">
+            <system-out>
+Version:  2026.927.1200
+
+GitHub Version:  v2026.927.1200
+
+Pre-Release Version:  v2026.927.1200
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/web/Home.test.js" name="development broker home notice &gt; skips broker checks with controller set to &quot;0&quot;" time="0.004251759">
+            <system-out>
+Version:  2026.927.1200
+
+GitHub Version:  v2026.927.1200
+
+Pre-Release Version:  v2026.927.1200
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/web/Home.test.js" name="development broker home notice &gt; skips broker checks with controller set to false" time="0.003901079">
+            <system-out>
+Version:  2026.927.1200
+
+GitHub Version:  v2026.927.1200
+
+Pre-Release Version:  v2026.927.1200
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/web/Home.test.js" name="development broker home notice &gt; skips broker checks with controller set to 0" time="0.00382918">
+            <system-out>
+Version:  2026.927.1200
+
+GitHub Version:  v2026.927.1200
+
+Pre-Release Version:  v2026.927.1200
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/web/Home.test.js" name="development broker home notice &gt; shows the Windows license warning with controller set to undefined" time="0.00661781">
+            <system-out>
+Version:  2026.927.1200
+
+GitHub Version:  v2026.927.1200
+
+Pre-Release Version:  v2026.927.1200
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/web/Home.test.js" name="development broker home notice &gt; shows the Windows license warning with controller set to enabled" time="0.006786675">
+            <system-out>
+Version:  2026.927.1200
+
+GitHub Version:  v2026.927.1200
+
+Pre-Release Version:  v2026.927.1200
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/web/Home.test.js" name="development broker home notice &gt; shows the Windows license warning with controller set to yes" time="0.006550908">
+            <system-out>
+Version:  2026.927.1200
+
+GitHub Version:  v2026.927.1200
+
+Pre-Release Version:  v2026.927.1200
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/web/Home.test.js" name="development broker home notice &gt; shows the Windows license warning with controller set to 1" time="0.006669998">
+            <system-out>
+Version:  2026.927.1200
+
+GitHub Version:  v2026.927.1200
+
+Pre-Release Version:  v2026.927.1200
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/web/Home.test.js" name="development broker home notice &gt; does not show a broker card when gamepads are disabled" time="0.004346682">
+            <system-out>
+Version:  2026.927.1200
+
+GitHub Version:  v2026.927.1200
+
+Pre-Release Version:  v2026.927.1200
+
+            </system-out>
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/web/Pin.test.js" timestamp="2026-12-30T17:33:47.395Z" hostname="b4a06b7d2b7a" tests="20" failures="0" errors="0" skipped="0" time="0.333444443">
+        <testcase classname="tests/web/Pin.test.js" name="PIN pairing &gt; polls without rotating the token and attaches it only to the selected approval" time="0.086152134">
+        </testcase>
+        <testcase classname="tests/web/Pin.test.js" name="PIN pairing &gt; cancels with the token and no PIN or name" time="0.017424202">
+        </testcase>
+        <testcase classname="tests/web/Pin.test.js" name="PIN pairing &gt; releases the form after cancellation even if the refresh stalls" time="0.016217675">
+        </testcase>
+        <testcase classname="tests/web/Pin.test.js" name="PIN pairing &gt; preserves a newer selection when the original approval finishes" time="0.012281898">
+        </testcase>
+        <testcase classname="tests/web/Pin.test.js" name="PIN pairing &gt; preserves the uncertain pairing result when a pending poll fails" time="0.013986058">
+        </testcase>
+        <testcase classname="tests/web/Pin.test.js" name="PIN pairing &gt; reports a failure from the current poll" time="0.009951145">
+        </testcase>
+        <testcase classname="tests/web/Pin.test.js" name="PIN pairing &gt; ignores a stale poll success after cancellation" time="0.012935566">
+        </testcase>
+        <testcase classname="tests/web/Pin.test.js" name="PIN pairing &gt; ignores a stale poll failure after cancellation" time="0.012174306">
+        </testcase>
+        <testcase classname="tests/web/Pin.test.js" name="PIN pairing &gt; does not submit or clear the form after an HTTP error fetching the token" time="0.013942035">
+        </testcase>
+        <testcase classname="tests/web/Pin.test.js" name="PIN pairing &gt; does not submit or clear the form after a missing token fetching the token" time="0.01478665">
+        </testcase>
+        <testcase classname="tests/web/Pin.test.js" name="PIN pairing &gt; does not submit or clear the form after a blank token fetching the token" time="0.011074227">
+        </testcase>
+        <testcase classname="tests/web/Pin.test.js" name="PIN pairing &gt; does not submit or clear the form after an invalid token type fetching the token" time="0.010546249">
+        </testcase>
+        <testcase classname="tests/web/Pin.test.js" name="PIN pairing &gt; does not submit or clear the form after a malformed response fetching the token" time="0.010735965">
+        </testcase>
+        <testcase classname="tests/web/Pin.test.js" name="PIN pairing &gt; does not submit or clear the form after a network error fetching the token" time="0.01042763">
+        </testcase>
+        <testcase classname="tests/web/Pin.test.js" name="PIN pairing &gt; keeps the original request while waiting and prevents double submission" time="0.0144156">
+        </testcase>
+        <testcase classname="tests/web/Pin.test.js" name="PIN pairing &gt; reports CSRF rejection without blaming the PIN or replaying the request" time="0.013755654">
+        </testcase>
+        <testcase classname="tests/web/Pin.test.js" name="PIN pairing &gt; requires a selection before fetching a token" time="0.011181619">
+        </testcase>
+        <testcase classname="tests/web/Pin.test.js" name="PIN pairing &gt; rejects a malformed result without clearing the PIN" time="0.010098683">
+        </testcase>
+        <testcase classname="tests/web/Pin.test.js" name="PIN pairing &gt; reports an unsuccessful cancellation" time="0.019025929">
+        </testcase>
+        <testcase classname="tests/web/Pin.test.js" name="PIN pairing &gt; keeps the pairing failure message for a negative handshake result" time="0.009860595">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/web/Troubleshooting.test.js" timestamp="2026-12-30T17:33:47.398Z" hostname="b4a06b7d2b7a" tests="14" failures="0" errors="0" skipped="0" time="0.559376697">
+        <testcase classname="tests/web/Troubleshooting.test.js" name="virtual input troubleshooting &gt; renders Linux permissions and device management with valid translation messages" time="0.14290348">
+            <system-err>
+[intlify] Legacy API mode has been deprecated in v11. Use Composition API mode instead.
+About how to use the Composition API mode, see https://vue-i18n.intlify.dev/guide/advanced/composition.html
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests/web/Troubleshooting.test.js" name="virtual input troubleshooting &gt; renders Linux permissions and device management with malformed translation messages" time="0.09252185">
+            <system-err>
+[intlify] Not found &apos;troubleshooting.permissions_name&apos; key in &apos;de&apos; locale messages.
+[intlify] Fall back to translate &apos;troubleshooting.permissions_name&apos; key with &apos;en&apos; locale.
+
+[intlify] Not found &apos;_common.loading&apos; key in &apos;de&apos; locale messages.
+[intlify] Fall back to translate &apos;_common.loading&apos; key with &apos;en&apos; locale.
+[intlify] Not found &apos;troubleshooting.driver_release_checking&apos; key in &apos;de&apos; locale messages.
+[intlify] Fall back to translate &apos;troubleshooting.driver_release_checking&apos; key with &apos;en&apos; locale.
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests/web/Troubleshooting.test.js" name="virtual input troubleshooting &gt; orders permission rows consistently across platforms" time="0.056614809">
+        </testcase>
+        <testcase classname="tests/web/Troubleshooting.test.js" name="virtual input troubleshooting &gt; shows macOS permission status and requests access from the row button" time="0.038805727">
+        </testcase>
+        <testcase classname="tests/web/Troubleshooting.test.js" name="virtual input troubleshooting &gt; shows macOS input access recovery steps when the request button is used" time="0.023210646">
+        </testcase>
+        <testcase classname="tests/web/Troubleshooting.test.js" name="virtual input troubleshooting &gt; shows Local Network setup steps after opening Privacy &amp; Security" time="0.023754848">
+        </testcase>
+        <testcase classname="tests/web/Troubleshooting.test.js" name="virtual input troubleshooting &gt; shows Windows directory access with setup steps" time="0.034688381">
+        </testcase>
+        <testcase classname="tests/web/Troubleshooting.test.js" name="virtual input troubleshooting &gt; shows Linux input setup steps" time="0.011077983">
+        </testcase>
+        <testcase classname="tests/web/Troubleshooting.test.js" name="virtual input troubleshooting &gt; shows the broker version table without ViGEmBus on macOS" time="0.017654969">
+        </testcase>
+        <testcase classname="tests/web/Troubleshooting.test.js" name="virtual input troubleshooting &gt; shows only the license activation limit on macos" time="0.015621691">
+        </testcase>
+        <testcase classname="tests/web/Troubleshooting.test.js" name="virtual input troubleshooting &gt; shows only the license activation limit on windows" time="0.021027592">
+        </testcase>
+        <testcase classname="tests/web/Troubleshooting.test.js" name="virtual input troubleshooting &gt; keeps both backend rows on Windows when all backends are enabled" time="0.029488012">
+        </testcase>
+        <testcase classname="tests/web/Troubleshooting.test.js" name="virtual input troubleshooting &gt; shows distinct icons for granted, unrequested, and unknown permissions" time="0.030934805">
+        </testcase>
+        <testcase classname="tests/web/Troubleshooting.test.js" name="log entry filtering &gt; shows complete matching entries and combines text and severity filtering" time="0.018850314">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/web/base_path.test.js" timestamp="2026-12-30T17:33:47.401Z" hostname="b4a06b7d2b7a" tests="15" failures="0" errors="0" skipped="0" time="0.04476741">
+        <testcase classname="tests/web/base_path.test.js" name="web UI base path &gt; ships one root base element for the server to replace" time="0.010574933">
+        </testcase>
+        <testcase classname="tests/web/base_path.test.js" name="web UI base path &gt; uses the same base element marker as the server" time="0.001264689">
+        </testcase>
+        <testcase classname="tests/web/base_path.test.js" name="web UI base path &gt; builds asset URLs relative to the document base" time="0.000531022">
+        </testcase>
+        <testcase classname="tests/web/base_path.test.js" name="web UI base path &gt; does not request the API from the domain root" time="0.005611059">
+        </testcase>
+        <testcase classname="tests/web/base_path.test.js" name="web UI base path &gt; with base /, routes /pin as /pin and keeps links, assets and API under the base" time="0.008396745">
+        </testcase>
+        <testcase classname="tests/web/base_path.test.js" name="web UI base path &gt; with base /, routes /apps/ as /apps/ and keeps links, assets and API under the base" time="0.002098488">
+        </testcase>
+        <testcase classname="tests/web/base_path.test.js" name="web UI base path &gt; with base /, routes /logout/ as /logout/ and keeps links, assets and API under the base" time="0.002200306">
+        </testcase>
+        <testcase classname="tests/web/base_path.test.js" name="web UI base path &gt; with base /, routes /unknown/deep/link as /unknown/deep/link and keeps links, assets and API under the base" time="0.001160021">
+        </testcase>
+        <testcase classname="tests/web/base_path.test.js" name="web UI base path &gt; with base /sunshine/, routes /sunshine/ as / and keeps links, assets and API under the base" time="0.001603381">
+        </testcase>
+        <testcase classname="tests/web/base_path.test.js" name="web UI base path &gt; with base /sunshine/, routes /sunshine/troubleshooting as /troubleshooting and keeps links, assets and API under the base" time="0.001395878">
+        </testcase>
+        <testcase classname="tests/web/base_path.test.js" name="web UI base path &gt; with base /apps/, routes /apps/ as / and keeps links, assets and API under the base" time="0.001338421">
+        </testcase>
+        <testcase classname="tests/web/base_path.test.js" name="web UI base path &gt; with base /apps/, routes /apps/config as /config and keeps links, assets and API under the base" time="0.001662399">
+        </testcase>
+        <testcase classname="tests/web/base_path.test.js" name="web UI base path &gt; with base /proxy/config/, routes /proxy/config/ as / and keeps links, assets and API under the base" time="0.001262165">
+        </testcase>
+        <testcase classname="tests/web/base_path.test.js" name="web UI base path &gt; with base /proxy/config/, routes /proxy/config/apps as /apps and keeps links, assets and API under the base" time="0.001763202">
+        </testcase>
+        <testcase classname="tests/web/base_path.test.js" name="web UI base path &gt; with base /a/b/sunshine/, routes /a/b/sunshine/pin as /pin and keeps links, assets and API under the base" time="0.001283788">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/web/init.test.js" timestamp="2026-12-30T17:33:47.404Z" hostname="b4a06b7d2b7a" tests="4" failures="0" errors="0" skipped="0" time="0.009591688">
+        <testcase classname="tests/web/init.test.js" name="initApp &gt; waits for the locale before installing and mounting the application" time="0.005172267">
+        </testcase>
+        <testcase classname="tests/web/init.test.js" name="initApp &gt; runs the optional configuration callback after mounting" time="0.000962102">
+        </testcase>
+        <testcase classname="tests/web/init.test.js" name="initApp &gt; reports locale initialization rejection without mounting" time="0.000757874">
+        </testcase>
+        <testcase classname="tests/web/init.test.js" name="initApp &gt; reports exceptions from the configuration callback" time="0.000604202">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/web/locale.test.js" timestamp="2026-12-30T17:33:47.405Z" hostname="b4a06b7d2b7a" tests="6" failures="0" errors="0" skipped="0" time="0.012618987">
+        <testcase classname="tests/web/locale.test.js" name="locale initialization &gt; loads a bundled configured locale" time="0.006118716">
+        </testcase>
+        <testcase classname="tests/web/locale.test.js" name="locale initialization &gt; falls back to English for an unsupported locale" time="0.000773808">
+        </testcase>
+        <testcase classname="tests/web/locale.test.js" name="locale initialization &gt; falls back to English for a prototype property" time="0.000317159">
+        </testcase>
+        <testcase classname="tests/web/locale.test.js" name="locale initialization &gt; falls back to English for a non-string value" time="0.000317098">
+        </testcase>
+        <testcase classname="tests/web/locale.test.js" name="locale initialization &gt; falls back to English when a bundled translation fails to load" time="0.000898576">
+        </testcase>
+        <testcase classname="tests/web/locale.test.js" name="locale initialization &gt; omits malformed messages while preserving valid translations and interpolation syntax" time="0.002565473">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/web/localization_files.test.js" timestamp="2026-12-30T17:33:47.406Z" hostname="b4a06b7d2b7a" tests="23" failures="0" errors="0" skipped="0" time="0.030997628">
+        <testcase classname="tests/web/localization_files.test.js" name="localization JSON files &gt; discovers localization catalogs to validate" time="0.002304368">
+        </testcase>
+        <testcase classname="tests/web/localization_files.test.js" name="localization JSON files &gt; bg.json contains no corrupted localization placeholders" time="0.003176865">
+        </testcase>
+        <testcase classname="tests/web/localization_files.test.js" name="localization JSON files &gt; cs.json contains no corrupted localization placeholders" time="0.002714488">
+        </testcase>
+        <testcase classname="tests/web/localization_files.test.js" name="localization JSON files &gt; de.json contains no corrupted localization placeholders" time="0.000864074">
+        </testcase>
+        <testcase classname="tests/web/localization_files.test.js" name="localization JSON files &gt; en.json contains no corrupted localization placeholders" time="0.00076192">
+        </testcase>
+        <testcase classname="tests/web/localization_files.test.js" name="localization JSON files &gt; en_GB.json contains no corrupted localization placeholders" time="0.000651293">
+        </testcase>
+        <testcase classname="tests/web/localization_files.test.js" name="localization JSON files &gt; en_US.json contains no corrupted localization placeholders" time="0.000733928">
+        </testcase>
+        <testcase classname="tests/web/localization_files.test.js" name="localization JSON files &gt; es.json contains no corrupted localization placeholders" time="0.001035303">
+        </testcase>
+        <testcase classname="tests/web/localization_files.test.js" name="localization JSON files &gt; fr.json contains no corrupted localization placeholders" time="0.000982182">
+        </testcase>
+        <testcase classname="tests/web/localization_files.test.js" name="localization JSON files &gt; hu.json contains no corrupted localization placeholders" time="0.00102712">
+        </testcase>
+        <testcase classname="tests/web/localization_files.test.js" name="localization JSON files &gt; it.json contains no corrupted localization placeholders" time="0.000920179">
+        </testcase>
+        <testcase classname="tests/web/localization_files.test.js" name="localization JSON files &gt; ja.json contains no corrupted localization placeholders" time="0.001005107">
+        </testcase>
+        <testcase classname="tests/web/localization_files.test.js" name="localization JSON files &gt; ko.json contains no corrupted localization placeholders" time="0.001586785">
+        </testcase>
+        <testcase classname="tests/web/localization_files.test.js" name="localization JSON files &gt; pl.json contains no corrupted localization placeholders" time="0.000937084">
+        </testcase>
+        <testcase classname="tests/web/localization_files.test.js" name="localization JSON files &gt; pt.json contains no corrupted localization placeholders" time="0.000876032">
+        </testcase>
+        <testcase classname="tests/web/localization_files.test.js" name="localization JSON files &gt; pt_BR.json contains no corrupted localization placeholders" time="0.000877414">
+        </testcase>
+        <testcase classname="tests/web/localization_files.test.js" name="localization JSON files &gt; ru.json contains no corrupted localization placeholders" time="0.001310418">
+        </testcase>
+        <testcase classname="tests/web/localization_files.test.js" name="localization JSON files &gt; sv.json contains no corrupted localization placeholders" time="0.000809782">
+        </testcase>
+        <testcase classname="tests/web/localization_files.test.js" name="localization JSON files &gt; tr.json contains no corrupted localization placeholders" time="0.001146981">
+        </testcase>
+        <testcase classname="tests/web/localization_files.test.js" name="localization JSON files &gt; uk.json contains no corrupted localization placeholders" time="0.001859857">
+        </testcase>
+        <testcase classname="tests/web/localization_files.test.js" name="localization JSON files &gt; vi.json contains no corrupted localization placeholders" time="0.001201243">
+        </testcase>
+        <testcase classname="tests/web/localization_files.test.js" name="localization JSON files &gt; zh.json contains no corrupted localization placeholders" time="0.000749651">
+        </testcase>
+        <testcase classname="tests/web/localization_files.test.js" name="localization JSON files &gt; zh_TW.json contains no corrupted localization placeholders" time="0.000644794">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/web/log_entries.test.js" timestamp="2026-12-30T17:33:47.410Z" hostname="b4a06b7d2b7a" tests="4" failures="0" errors="0" skipped="0" time="0.004576708">
+        <testcase classname="tests/web/log_entries.test.js" name="keeps timestamp, severity and all continuation lines in a text search" time="0.002584161">
+        </testcase>
+        <testcase classname="tests/web/log_entries.test.js" name="combines text search and exact severity while preserving order and indices" time="0.000266923">
+        </testcase>
+        <testcase classname="tests/web/log_entries.test.js" name="recognizes native severity levels and the Critical alias without matching message text" time="0.000200893">
+        </testcase>
+        <testcase classname="tests/web/log_entries.test.js" name="keeps unstructured log output without classifying it as a severity" time="0.000252421">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/web/sunshine_styles.test.js" timestamp="2026-12-30T17:33:47.411Z" hostname="b4a06b7d2b7a" tests="88" failures="0" errors="0" skipped="0" time="1.347682636">
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; rounds the outside category filter corners with 0 categories" time="0.138134872">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; rounds the outside category filter corners with 1 categories" time="0.03616173">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; rounds the outside category filter corners with 2 categories" time="0.009580412">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; allows specific component rules to override theme defaults" time="0.029229791">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves body styles" time="0.012094316">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves card styles" time="0.002029874">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves card header styles" time="0.002862891">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves card footer styles" time="0.001439693">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves modal styles" time="0.001393233">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves modal header styles" time="0.002014811">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves modal footer styles" time="0.001801119">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves list item styles" time="0.002365511">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves accordion styles" time="0.001445632">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves collapsed accordion button styles" time="0.002071026">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves expanded accordion button styles" time="0.002217197">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves offcanvas styles" time="0.002025728">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves offcanvas header styles" time="0.001618663">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves offcanvas body styles" time="0.001794689">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves toast styles" time="0.001586365">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves toast header styles" time="0.002398411">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves toast body styles" time="0.001280943">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves popover styles" time="0.001845726">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves popover header styles" time="0.00205986">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves popover body styles" time="0.001586795">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves tooltip styles" time="0.001925216">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves breadcrumb styles" time="0.002132199">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves breadcrumb link styles" time="0.0040678">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves active breadcrumb styles" time="0.002156715">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves page link styles" time="0.002073459">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves navbar link styles" time="0.005762217">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves simple navbar theme control styles" time="0.002176866">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves active navbar link styles" time="0.002505342">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves open navbar dropdown styles" time="0.002237217">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves navbar toggler styles" time="0.004142523">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves disabled button styles" time="0.003484109">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves busy cover styles" time="0.003019347">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves release notes styles" time="0.003115462">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves dropdown styles" time="0.001937705">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves dropdown item styles" time="0.001860509">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves active dropdown item styles" time="0.001720577">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves dropdown divider styles" time="0.001855972">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves featured icon styles" time="0.002246021">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; preserves screenshot styles" time="0.001600516">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="light theme cascade &gt; themes the rendered official and platform badges without Bootstrap background utilities" time="0.013205925">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; rounds the outside category filter corners with 0 categories" time="0.006648536">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; rounds the outside category filter corners with 1 categories" time="0.008053397">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; rounds the outside category filter corners with 2 categories" time="0.009125734">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; allows specific component rules to override theme defaults" time="0.010432689">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves body styles" time="0.010815866">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves card styles" time="0.002051968">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves card header styles" time="0.001686846">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves card footer styles" time="0.001425942">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves modal styles" time="0.001179741">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves modal header styles" time="0.001130376">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves modal footer styles" time="0.000949283">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves list item styles" time="0.001651483">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves accordion styles" time="0.00116564">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves collapsed accordion button styles" time="0.001990815">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves expanded accordion button styles" time="0.00270279">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves offcanvas styles" time="0.001321505">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves offcanvas header styles" time="0.001071808">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves offcanvas body styles" time="0.001202224">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves toast styles" time="0.001481136">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves toast header styles" time="0.001537651">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves toast body styles" time="0.000940921">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves popover styles" time="0.001078368">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves popover header styles" time="0.001374465">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves popover body styles" time="0.000799447">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves tooltip styles" time="0.000887199">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves breadcrumb styles" time="0.001165208">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves breadcrumb link styles" time="0.001038628">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves active breadcrumb styles" time="0.001247012">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves page link styles" time="0.001544761">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves navbar link styles" time="0.002651292">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves simple navbar theme control styles" time="0.003102974">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves active navbar link styles" time="0.002928801">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves open navbar dropdown styles" time="0.002124868">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves navbar toggler styles" time="0.002469748">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves disabled button styles" time="0.001156285">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves busy cover styles" time="0.000949053">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves release notes styles" time="0.001389958">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves dropdown styles" time="0.001698804">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves dropdown item styles" time="0.001687007">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves active dropdown item styles" time="0.00188819">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves dropdown divider styles" time="0.000659656">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves featured icon styles" time="0.000876894">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; preserves screenshot styles" time="0.000912047">
+        </testcase>
+        <testcase classname="tests/web/sunshine_styles.test.js" name="dark theme cascade &gt; themes the rendered official and platform badges without Bootstrap background utilities" time="0.008617718">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/web/sunshine_version.test.js" timestamp="2026-12-30T17:33:47.428Z" hostname="b4a06b7d2b7a" tests="5" failures="0" errors="0" skipped="0" time="0.006963371">
+        <testcase classname="tests/web/sunshine_version.test.js" name="SunshineVersion &gt; parses release metadata" time="0.00289482">
+        </testcase>
+        <testcase classname="tests/web/sunshine_version.test.js" name="SunshineVersion &gt; parses a version string without release metadata" time="0.000414035">
+        </testcase>
+        <testcase classname="tests/web/sunshine_version.test.js" name="SunshineVersion &gt; requires either release metadata or a version string" time="0.00094694">
+        </testcase>
+        <testcase classname="tests/web/sunshine_version.test.js" name="SunshineVersion &gt; compares version objects and strings" time="0.000283438">
+        </testcase>
+        <testcase classname="tests/web/sunshine_version.test.js" name="SunshineVersion &gt; handles absent and invalid comparison values" time="0.000246803">
+        </testcase>
+    </testsuite>
+</testsuites>
