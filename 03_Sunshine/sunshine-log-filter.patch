@@ -1,0 +1,315 @@
+diff --git a/src_assets/common/assets/web/Troubleshooting.vue b/src_assets/common/assets/web/Troubleshooting.vue
+index 93174f005c1e30e98f12482d46367a6aa5a85c56..ee0e49d8cc38c0252497e3e98d8b4ae1e4eb9620 100644
+--- a/src_assets/common/assets/web/Troubleshooting.vue
++++ b/src_assets/common/assets/web/Troubleshooting.vue
+@@ -477,8 +477,13 @@
+     <div class="card my-4">
+       <div class="card-body">
+         <h2 id="logs">{{ $t('troubleshooting.logs') }}</h2>
+-        <div class="d-flex justify-content-between align-items-baseline py-2">
++        <div class="d-flex justify-content-between align-items-baseline flex-wrap gap-2 py-2">
+           <p>{{ $t('troubleshooting.logs_desc') }}</p>
++          <label for="log-level" class="visually-hidden">{{ $t('troubleshooting.logs_level') }}</label>
++          <select id="log-level" class="form-select w-auto" v-model="logLevel">
++            <option value="">{{ $t('troubleshooting.logs_level_all') }}</option>
++            <option v-for="level in logLevels" :key="level" :value="level">{{ $t('troubleshooting.logs_level_' + level) }}</option>
++          </select>
+           <div class="input-group" style="max-width: 300px">
+             <label for="log-filter" class="visually-hidden">{{ $t('troubleshooting.logs_find') }}</label>
+             <span class="input-group-text">
+@@ -521,6 +526,7 @@
+ <script>
+     import Navbar from './Navbar.vue'
+     import { apiFetch } from './fetch_utils'
++    import { parseLogEntries, filterLogEntries } from './log_entries.js'
+     import {
+       AlertCircle,
+       AlertTriangle,
+@@ -584,6 +590,8 @@
+           logsCopied: false,
+           logs: 'Loading...',
+           logFilter: null,
++          logLevel: '',
++          logLevels: ['verbose', 'debug', 'info', 'warning', 'error', 'fatal'],
+           logInterval: null,
+           licenseBusy: false,
+           licenseError: '',
+@@ -682,80 +690,20 @@
+           return 'troubleshooting.virtual_gamepad_desc';
+         },
+ 
++        /** Return the raw log output or the complete entries matching the active filters. */
+         actualLogs() {
+-          if (!this.logFilter) return this.logs;
+-          const filterLower = this.logFilter.toLowerCase();
+-          return this.logs
+-            .split("\n")
+-            .filter((x) => x.toLowerCase().includes(filterLower))
+-            .join("\n");
++          if (!this.logFilter && !this.logLevel) return this.logs;
++          return this.parsedLogEntries.map(entry => entry.raw).join("\n");
+         },
+ 
+-        /**
+-         * Parse the (possibly multi-line) log output into timestamp-prefixed entries.
+-         * Each entry starts with: [YYYY-MM-DD HH:MM:SS.mmm]:
+-         */
+-        parsedLogEntries() {
+-          const text = this.actualLogs || '';
+-
+-          // Match on timestamp tokens, but keep everything between them as the entry body.
+-          // Using a global exec loop lets us split without losing delimiters and works
+-          // even when entries span multiple lines.
+-          const tsRegex = /\[\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}\.\d{3}\]:/g;
+-
+-          const entries = [];
+-          const matches = Array.from(text.matchAll(tsRegex));
+-
+-          // If no timestamps are found, treat everything as a single entry.
+-          if (matches.length === 0) {
+-            const raw = text.trimEnd();
+-            if (!raw) return [];
+-            return [
+-              {
+-                index: 0,
+-                raw,
+-                level: 'Info',
+-                cssClass: 'log-line-info',
+-              },
+-            ];
+-          }
+-
+-          for (let i = 0; i < matches.length; i++) {
+-            const start = matches[i].index;
+-            const end = i + 1 < matches.length ? matches[i + 1].index : text.length;
+-            const raw = text.slice(start, end).trimEnd();
+-            if (!raw) continue;
+-
+-            // Determine level based on the *first* level token in the entry.
+-            // Sunshine logs are typically: "[ts]: Level: message".
+-            // Some messages may contain additional embedded timestamps, but we treat
+-            // those as part of the entry content.
+-            let level = 'Info';
+-            let cssClass = 'log-line-info';
+-
+-            if (/\]:\s*Fatal:/i.test(raw)) {
+-              level = 'Fatal';
+-              cssClass = 'log-line-fatal';
+-            } else if (/\]:\s*(Error|Critical):/i.test(raw)) {
+-              level = 'Error';
+-              cssClass = 'log-line-error';
+-            } else if (/\]:\s*Warning:/i.test(raw)) {
+-              level = 'Warning';
+-              cssClass = 'log-line-warning';
+-            } else if (/\]:\s*Debug:/i.test(raw)) {
+-              level = 'Debug';
+-              cssClass = 'log-line-debug';
+-            }
+-
+-            entries.push({
+-              index: entries.length,
+-              raw,
+-              level,
+-              cssClass,
+-            });
+-          }
++        /** Parse before filtering, so continuation lines retain their timestamp and severity. */
++        allLogEntries() {
++          return parseLogEntries(this.logs || '');
++        },
+ 
+-          return entries;
++        /** Apply both the text and severity filters without changing the original entry indices. */
++        parsedLogEntries() {
++          return filterLogEntries(this.allLogEntries, this.logFilter, this.logLevel);
+         },
+ 
+         highlightedLogs() {
+@@ -781,7 +729,7 @@
+         errorWarningEntries() {
+           // Only navigate between warnings/errors/fatal/critical
+           return this.parsedLogEntries
+-            .filter((e) => e.level === 'Warning' || e.level === 'Error' || e.level === 'Fatal')
++            .filter((e) => e.level === 'warning' || e.level === 'error' || e.level === 'fatal')
+             .map((e) => e.index);
+         },
+ 
+@@ -803,6 +751,16 @@
+           return this.showVirtualhid && this.virtualhidRelease.loading;
+         }
+       },
++      watch: {
++        /** Clear the navigation selection when the text filter changes. */
++        logFilter() {
++          this.currentLogIndex = -1;
++        },
++        /** Clear the navigation selection when the severity filter changes. */
++        logLevel() {
++          this.currentLogIndex = -1;
++        },
++      },
+       created() {
+         this._logsCopyTimeout = null;
+         fetch("./api/config")
+diff --git a/src_assets/common/assets/web/log_entries.js b/src_assets/common/assets/web/log_entries.js
+new file mode 100644
+index 0000000000000000000000000000000000000000..ea324dbac9b1d3b56467c201b93dd330b54ab552
+--- /dev/null
++++ b/src_assets/common/assets/web/log_entries.js
+@@ -0,0 +1,42 @@
++/**
++ * Parse log output into complete, timestamp-prefixed entries.
++ *
++ * @param {string} text Raw log output.
++ * @returns {Array} Entries with their original index, text and severity.
++ */
++export function parseLogEntries(text) {
++  const timestamp = /^\[\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}\.\d{3}\]:/gm;
++  const starts = Array.from(text.matchAll(timestamp), match => match.index);
++  const boundaries = [0, ...starts.filter(index => index !== 0), text.length];
++  const entries = [];
++
++  for (let i = 0; i < boundaries.length - 1; i++) {
++    const raw = text.slice(boundaries[i], boundaries[i + 1]).trimEnd();
++    if (!raw) continue;
++
++    // Only the severity at the start of an entry is authoritative.
++    const match = raw.match(/^\[\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}\.\d{3}\]:[ \t]*(Verbose|Debug|Info|Warning|Error|Critical|Fatal):/i);
++    let level = match ? match[1].toLowerCase() : '';
++    if (level === 'critical') level = 'error';
++    const color = level === 'verbose' ? 'debug' : level || 'info';
++    entries.push({ index: entries.length, raw, level, cssClass: 'log-line-' + color });
++  }
++
++  return entries;
++}
++
++/**
++ * Filter complete log entries, keeping all continuation lines of a match.
++ *
++ * @param {Array} entries Parsed log entries.
++ * @param {string|null} query Case-insensitive search text.
++ * @param {string} level Severity, or an empty string for all levels.
++ * @returns {Array} Matching entries in their original order.
++ */
++export function filterLogEntries(entries, query, level) {
++  const text = (query || '').toLowerCase();
++  return entries.filter(entry =>
++    (!level || entry.level === level) &&
++    (!text || entry.raw.toLowerCase().includes(text))
++  );
++}
+diff --git a/src_assets/common/assets/web/public/assets/locale/en.json b/src_assets/common/assets/web/public/assets/locale/en.json
+index 336d5e5d660f8ab69ff1c4b1bfebd14706f0f6d7..418290943bf9020c5158989a91cbd6aaf875667d 100644
+--- a/src_assets/common/assets/web/public/assets/locale/en.json
++++ b/src_assets/common/assets/web/public/assets/locale/en.json
+@@ -717,6 +717,14 @@
+     "logs": "Logs",
+     "logs_desc": "See the logs uploaded by Sunshine",
+     "logs_find": "Find...",
++    "logs_level": "Log level",
++    "logs_level_all": "All levels",
++    "logs_level_debug": "Debug",
++    "logs_level_error": "Error",
++    "logs_level_fatal": "Fatal",
++    "logs_level_info": "Info",
++    "logs_level_verbose": "Verbose",
++    "logs_level_warning": "Warning",
+     "portal_reset": "Reset XDG Portal Capture",
+     "portal_reset_desc": "Clear the saved XDG Portal restore token and restart Sunshine. You will be prompted to select a display and grant permission again. This will terminate any running sessions.",
+     "portal_reset_error": "Failed to clear the saved XDG Portal restore token.",
+diff --git a/tests/web/Troubleshooting.test.js b/tests/web/Troubleshooting.test.js
+index c9c14794b9ce0bf5cd0f3b74ddd4d1d574d32672..bf58b5695f178552c8de8462204d2c4989acf3b0 100644
+--- a/tests/web/Troubleshooting.test.js
++++ b/tests/web/Troubleshooting.test.js
+@@ -295,3 +295,38 @@ describe('virtual input troubleshooting', () => {
+     wrapper.unmount()
+   })
+ })
++
++describe('log entry filtering', () => {
++  it('shows complete matching entries and combines text and severity filtering', async () => {
++    const wrapper = await mountTroubleshooting('linux', 'none')
++    const warning = '[2026-12-30 12:00:00.000]: Warning: Encoder report\nDevice not ready\nRetry scheduled'
++    const info = '[2026-12-30 12:00:01.000]: Info: Device ready'
++    const error = '[2026-12-30 12:00:02.000]: Error: Connection lost'
++    try {
++      wrapper.vm.logs = [warning, info, error].join('\n')
++      await wrapper.get('#log-filter').setValue('device')
++      expect(wrapper.get('pre .log-line-warning').text()).toContain('Retry scheduled')
++      expect(wrapper.findAll('pre [data-entry-index]')).toHaveLength(2)
++      expect(wrapper.vm.actualLogs).toBe(warning + '\n' + info)
++      expect(wrapper.vm.errorWarningEntries).toEqual([0])
++
++      wrapper.vm.currentLogIndex = 0
++      await wrapper.get('#log-level').setValue('warning')
++      expect(wrapper.findAll('pre [data-entry-index]')).toHaveLength(1)
++      expect(wrapper.vm.currentLogIndex).toBe(-1)
++      expect(wrapper.vm.actualLogs).toBe(warning)
++
++      await wrapper.get('#log-level').setValue('error')
++      expect(wrapper.findAll('pre [data-entry-index]')).toHaveLength(0)
++      expect(wrapper.vm.actualLogs).toBe('')
++      await wrapper.get('#log-filter').setValue('')
++      expect(wrapper.findAll('pre [data-entry-index]')).toHaveLength(1)
++      expect(wrapper.vm.actualLogs).toBe(error)
++
++      await wrapper.get('#log-level').setValue('')
++      expect(wrapper.vm.actualLogs).toBe([warning, info, error].join('\n'))
++    } finally {
++      wrapper.unmount()
++    }
++  })
++})
+diff --git a/tests/web/log_entries.test.js b/tests/web/log_entries.test.js
+new file mode 100644
+index 0000000000000000000000000000000000000000..083c8273d870c9bfc5dc0f1807911f6d133f6df1
+--- /dev/null
++++ b/tests/web/log_entries.test.js
+@@ -0,0 +1,46 @@
++import assert from 'node:assert/strict'
++import { test } from 'vitest'
++import { parseLogEntries, filterLogEntries } from '../../src_assets/common/assets/web/log_entries.js'
++
++const warning = '[2026-12-30 12:00:00.000]: Warning: Encoder report\n  Device not ready\n  Retry scheduled'
++const info = '[2026-12-30 12:00:01.000]: Info: Device ready'
++const error = '[2026-12-30 12:00:02.000]: Error: Connection lost'
++
++test('keeps timestamp, severity and all continuation lines in a text search', () => {
++  const entries = parseLogEntries([warning, info, error].join('\n'))
++  const matches = filterLogEntries(entries, 'NOT READY', '')
++  assert.deepEqual(matches.map(entry => entry.raw), [warning])
++  assert.equal(matches[0].level, 'warning')
++  assert.equal(matches[0].cssClass, 'log-line-warning')
++})
++
++test('combines text search and exact severity while preserving order and indices', () => {
++  const entries = parseLogEntries([warning, info, error].join('\n'))
++  assert.deepEqual(filterLogEntries(entries, 'device', '').map(entry => entry.index), [0, 1])
++  assert.deepEqual(filterLogEntries(entries, 'device', 'warning').map(entry => entry.raw), [warning])
++  assert.deepEqual(filterLogEntries(entries, '', 'error').map(entry => entry.index), [2])
++  assert.deepEqual(filterLogEntries(entries, 'device', 'error'), [])
++  assert.deepEqual(filterLogEntries(entries, null, ''), entries)
++})
++
++test('recognizes native severity levels and the Critical alias without matching message text', () => {
++  const levels = ['Verbose', 'Debug', 'Info', 'Warning', 'Error', 'Fatal', 'Critical']
++  const entries = parseLogEntries(levels.map(level => '[2026-12-30 12:00:00.000]: ' + level + ': Example').join('\n'))
++  assert.deepEqual(entries.map(entry => entry.level), ['verbose', 'debug', 'info', 'warning', 'error', 'fatal', 'error'])
++  assert.deepEqual(entries.map(entry => entry.cssClass), ['log-line-debug', 'log-line-debug', 'log-line-info',
++    'log-line-warning', 'log-line-error', 'log-line-fatal', 'log-line-error'])
++  const embedded = parseLogEntries('[2026-12-30 12:00:00.000]: Info: nested [2026-12-30 12:00:00.000]: Fatal: example')
++  assert.equal(embedded.length, 1)
++  assert.equal(embedded[0].level, 'info')
++})
++
++test('keeps unstructured log output without classifying it as a severity', () => {
++  assert.deepEqual(parseLogEntries(''), [])
++  assert.deepEqual(parseLogEntries('  \n'), [])
++  assert.deepEqual(parseLogEntries('Loading...'), [
++    { index: 0, raw: 'Loading...', level: '', cssClass: 'log-line-info' },
++  ])
++  const entries = parseLogEntries('Startup diagnostic\r\n' + info + '\r\n')
++  assert.deepEqual(entries.map(entry => entry.raw), ['Startup diagnostic', info])
++  assert.deepEqual(filterLogEntries(entries, '', 'info').map(entry => entry.raw), [info])
++})

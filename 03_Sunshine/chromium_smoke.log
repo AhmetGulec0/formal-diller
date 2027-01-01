@@ -1,0 +1,2 @@
+PASS: production Chromium UI renders 3 complete records; text + severity filtering, warning continuation, exact clipboard text, empty intersection, and clearing filters all verified.
+Screenshot:  sunshine-ui-warning-filter.png

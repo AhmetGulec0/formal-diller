@@ -1,0 +1,12 @@
+Sunshine Web UI — verification on 2026-12-30
+
+Node standalone helper tests: 4 passed.
+Pinned upstream Vitest target tests: 18 passed (2 files).
+  Helper tests: 4 passed.
+  Vue Troubleshooting component tests: 14 passed.
+  Helper statement/branch/function/line coverage: 100%.
+Regression test on untouched upstream component: failed as expected due to missing complete warning.
+Full upstream Vitest web test suite: 347 passed (17 files).
+Vite production web UI build: PASS (2692 modules).
+Chromium actual built frontend smoke (localhost mock API): PASS.
+Official native Debian package SHA-256 verified. Isolated version probe blocked by missing runtime dependency (exit 127); no host/API/stream started. Display, capture devices and client unavailable.

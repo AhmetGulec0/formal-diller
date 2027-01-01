@@ -1,0 +1,29 @@
+Base upstream: SunshineStream/Sunshine master commit cb33df7c0284853cf0746453b67dec1a01922236
+Latest master checked: 0a176c26f918ef48864a47f11f546d15921cba3b
+Modified upstream existing files (Git blob SHA unchanged at both commits):
+  src_assets/common/assets/web/Troubleshooting.vue                    93174f005c1e30e98f12482d46367a6aa5a85c56
+  src_assets/common/assets/web/public/assets/locale/en.json          336d5e5d660f8ab69ff1c4b1bfebd14706f0f6d7
+  tests/web/Troubleshooting.test.js                                 c9c14794b9ce0bf5cd0f3b74ddd4d1d574d32672
+Two added paths do not exist in current master:
+  src_assets/common/assets/web/log_entries.js
+  tests/web/log_entries.test.js
+
+git apply --check against clean copy of affected baseline files: PASS
+JavaScript syntax / English locale JSON: PASS
+Node pure-logic tests: 4/4 PASS
+Real regression test on old component: FAIL as expected (Warning entry missing after search)
+Real targeted Vitest tests on patched component: 18/18 PASS
+New helper coverage: statements/branches/functions/lines all 100%
+Real full Vitest web suite: 347/347 PASS across 17 files
+Production web UI build (Vite): PASS, 2692 transformed modules
+Chromium browser smoke: PASS (production bundle with localhost mock API), exact clipboard tested
+Native release package SHA-256: PASS; extracted only (no install)
+Native isolated --version probe: BLOCKED, exit 127 (libminiupnpc.so.18 missing); download-only package lookup exit 100
+Native host API/actual game stream: BLOCKED; no display/capture/client
+Remote GitHub fork branch: PASS, 5 commits, exactly 5 files, +161/-72.
+Remote content: 5/5 Git blob SHA matches local tested files.
+Latest upstream master: 2154659d54ff1ae3a5c12e7e0b9bab53403d9601, 3 commits ahead of fork base; 3 affected preexisting blobs unchanged and 2 new paths absent.
+GitHub compare reports Able to merge. Remote CI/native streaming/PR acceptance not verified.
+Upstream draft PR #6450: PUBLISHED / OPEN / DRAFT, not merged; 5 commits, 5 files, +161/-72. Contributor confirmed personal review and submission. AI attribution in body and separate comment. https://github.com/SunshineStream/Sunshine/pull/6450 . See REMOTE_PUBLICATION.md and validation_logs/github_pr_6450.json.
+
+See validation_logs/ and chromium_smoke.log for evidence.
