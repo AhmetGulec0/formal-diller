@@ -1,0 +1,735 @@
+{
+  "program": [
+    [
+      "LOADI",
+      0,
+      250
+    ],
+    [
+      "LOADI",
+      1,
+      10
+    ],
+    [
+      "ADD",
+      2,
+      0,
+      1
+    ],
+    [
+      "STORE",
+      2,
+      0
+    ],
+    [
+      "LOAD",
+      3,
+      0
+    ],
+    [
+      "PRINT",
+      3
+    ],
+    [
+      "FACT",
+      "A",
+      "öğrenci",
+      "insan"
+    ],
+    [
+      "FACT",
+      "A",
+      "insan",
+      "ölümlü"
+    ],
+    [
+      "QUERY",
+      0,
+      "A",
+      "öğrenci",
+      "ölümlü"
+    ],
+    [
+      "PRINT",
+      0
+    ],
+    [
+      "FACT",
+      "E",
+      "metal",
+      "canlı"
+    ],
+    [
+      "FACT",
+      "I",
+      "öğrenci",
+      "insan"
+    ],
+    [
+      "FACT",
+      "A",
+      "insan",
+      "canlı"
+    ],
+    [
+      "QUERY",
+      1,
+      "E",
+      "öğrenci",
+      "metal"
+    ],
+    [
+      "PRINT",
+      1
+    ],
+    [
+      "DEFINE",
+      "cihaz",
+      "bilgisayar",
+      "programlanabilir",
+      "kod_yürütebilir",
+      "mavi"
+    ],
+    [
+      "QUERY",
+      2,
+      "A",
+      "bilgisayar",
+      "kod_yürütebilir"
+    ],
+    [
+      "PRINT",
+      2
+    ],
+    [
+      "QUERY",
+      3,
+      "A",
+      "bilgisayar",
+      "mavi"
+    ],
+    [
+      "PRINT",
+      3
+    ],
+    [
+      "LOADI",
+      0,
+      0
+    ],
+    [
+      "CMP",
+      0,
+      0
+    ],
+    [
+      "JZ",
+      24
+    ],
+    [
+      "LOADI",
+      1,
+      99
+    ],
+    [
+      "HALT"
+    ]
+  ],
+  "outputs": [
+    4,
+    1,
+    1,
+    1,
+    2
+  ],
+  "registers": [
+    0,
+    1,
+    1,
+    2
+  ],
+  "ram": [
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "trace": [
+    {
+      "pc": 0,
+      "ir": [
+        "LOADI",
+        0,
+        250
+      ],
+      "next_pc": 1,
+      "registers": [
+        250,
+        0,
+        0,
+        0
+      ],
+      "Z": false,
+      "C": 0,
+      "note": null
+    },
+    {
+      "pc": 1,
+      "ir": [
+        "LOADI",
+        1,
+        10
+      ],
+      "next_pc": 2,
+      "registers": [
+        250,
+        10,
+        0,
+        0
+      ],
+      "Z": false,
+      "C": 0,
+      "note": null
+    },
+    {
+      "pc": 2,
+      "ir": [
+        "ADD",
+        2,
+        0,
+        1
+      ],
+      "next_pc": 3,
+      "registers": [
+        250,
+        10,
+        4,
+        0
+      ],
+      "Z": false,
+      "C": 1,
+      "note": null
+    },
+    {
+      "pc": 3,
+      "ir": [
+        "STORE",
+        2,
+        0
+      ],
+      "next_pc": 4,
+      "registers": [
+        250,
+        10,
+        4,
+        0
+      ],
+      "Z": false,
+      "C": 1,
+      "note": null
+    },
+    {
+      "pc": 4,
+      "ir": [
+        "LOAD",
+        3,
+        0
+      ],
+      "next_pc": 5,
+      "registers": [
+        250,
+        10,
+        4,
+        4
+      ],
+      "Z": false,
+      "C": 0,
+      "note": null
+    },
+    {
+      "pc": 5,
+      "ir": [
+        "PRINT",
+        3
+      ],
+      "next_pc": 6,
+      "registers": [
+        250,
+        10,
+        4,
+        4
+      ],
+      "Z": false,
+      "C": 0,
+      "note": null
+    },
+    {
+      "pc": 6,
+      "ir": [
+        "FACT",
+        "A",
+        "öğrenci",
+        "insan"
+      ],
+      "next_pc": 7,
+      "registers": [
+        250,
+        10,
+        4,
+        4
+      ],
+      "Z": false,
+      "C": 0,
+      "note": {
+        "fact": {
+          "form": "A",
+          "subject": "öğrenci",
+          "predicate": "insan"
+        }
+      }
+    },
+    {
+      "pc": 7,
+      "ir": [
+        "FACT",
+        "A",
+        "insan",
+        "ölümlü"
+      ],
+      "next_pc": 8,
+      "registers": [
+        250,
+        10,
+        4,
+        4
+      ],
+      "Z": false,
+      "C": 0,
+      "note": {
+        "fact": {
+          "form": "A",
+          "subject": "insan",
+          "predicate": "ölümlü"
+        }
+      }
+    },
+    {
+      "pc": 8,
+      "ir": [
+        "QUERY",
+        0,
+        "A",
+        "öğrenci",
+        "ölümlü"
+      ],
+      "next_pc": 9,
+      "registers": [
+        1,
+        10,
+        4,
+        4
+      ],
+      "Z": false,
+      "C": 0,
+      "note": {
+        "status": "entailed",
+        "code": 1,
+        "countermodel": null,
+        "supporting_model": [
+          {
+            "insan": false,
+            "ölümlü": false,
+            "öğrenci": false
+          }
+        ]
+      }
+    },
+    {
+      "pc": 9,
+      "ir": [
+        "PRINT",
+        0
+      ],
+      "next_pc": 10,
+      "registers": [
+        1,
+        10,
+        4,
+        4
+      ],
+      "Z": false,
+      "C": 0,
+      "note": null
+    },
+    {
+      "pc": 10,
+      "ir": [
+        "FACT",
+        "E",
+        "metal",
+        "canlı"
+      ],
+      "next_pc": 11,
+      "registers": [
+        1,
+        10,
+        4,
+        4
+      ],
+      "Z": false,
+      "C": 0,
+      "note": {
+        "fact": {
+          "form": "E",
+          "subject": "metal",
+          "predicate": "canlı"
+        }
+      }
+    },
+    {
+      "pc": 11,
+      "ir": [
+        "FACT",
+        "I",
+        "öğrenci",
+        "insan"
+      ],
+      "next_pc": 12,
+      "registers": [
+        1,
+        10,
+        4,
+        4
+      ],
+      "Z": false,
+      "C": 0,
+      "note": {
+        "fact": {
+          "form": "I",
+          "subject": "öğrenci",
+          "predicate": "insan"
+        }
+      }
+    },
+    {
+      "pc": 12,
+      "ir": [
+        "FACT",
+        "A",
+        "insan",
+        "canlı"
+      ],
+      "next_pc": 13,
+      "registers": [
+        1,
+        10,
+        4,
+        4
+      ],
+      "Z": false,
+      "C": 0,
+      "note": {
+        "fact": {
+          "form": "A",
+          "subject": "insan",
+          "predicate": "canlı"
+        }
+      }
+    },
+    {
+      "pc": 13,
+      "ir": [
+        "QUERY",
+        1,
+        "E",
+        "öğrenci",
+        "metal"
+      ],
+      "next_pc": 14,
+      "registers": [
+        1,
+        1,
+        4,
+        4
+      ],
+      "Z": false,
+      "C": 0,
+      "note": {
+        "status": "entailed",
+        "code": 1,
+        "countermodel": null,
+        "supporting_model": [
+          {
+            "canlı": true,
+            "insan": true,
+            "metal": false,
+            "ölümlü": true,
+            "öğrenci": true
+          }
+        ]
+      }
+    },
+    {
+      "pc": 14,
+      "ir": [
+        "PRINT",
+        1
+      ],
+      "next_pc": 15,
+      "registers": [
+        1,
+        1,
+        4,
+        4
+      ],
+      "Z": false,
+      "C": 0,
+      "note": null
+    },
+    {
+      "pc": 15,
+      "ir": [
+        "DEFINE",
+        "cihaz",
+        "bilgisayar",
+        "programlanabilir",
+        "kod_yürütebilir",
+        "mavi"
+      ],
+      "next_pc": 16,
+      "registers": [
+        1,
+        1,
+        4,
+        4
+      ],
+      "Z": false,
+      "C": 0,
+      "note": {
+        "definition": {
+          "cins": "cihaz",
+          "tur": "bilgisayar",
+          "fasil": "programlanabilir",
+          "hassa": "kod_yürütebilir",
+          "araz": "mavi"
+        }
+      }
+    },
+    {
+      "pc": 16,
+      "ir": [
+        "QUERY",
+        2,
+        "A",
+        "bilgisayar",
+        "kod_yürütebilir"
+      ],
+      "next_pc": 17,
+      "registers": [
+        1,
+        1,
+        1,
+        4
+      ],
+      "Z": false,
+      "C": 0,
+      "note": {
+        "status": "entailed",
+        "code": 1,
+        "countermodel": null,
+        "supporting_model": [
+          {
+            "bilgisayar": false,
+            "canlı": true,
+            "cihaz": false,
+            "insan": true,
+            "kod_yürütebilir": false,
+            "mavi": false,
+            "metal": false,
+            "programlanabilir": false,
+            "ölümlü": true,
+            "öğrenci": true
+          }
+        ]
+      }
+    },
+    {
+      "pc": 17,
+      "ir": [
+        "PRINT",
+        2
+      ],
+      "next_pc": 18,
+      "registers": [
+        1,
+        1,
+        1,
+        4
+      ],
+      "Z": false,
+      "C": 0,
+      "note": null
+    },
+    {
+      "pc": 18,
+      "ir": [
+        "QUERY",
+        3,
+        "A",
+        "bilgisayar",
+        "mavi"
+      ],
+      "next_pc": 19,
+      "registers": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "Z": false,
+      "C": 0,
+      "note": {
+        "status": "unknown",
+        "code": 2,
+        "countermodel": [
+          {
+            "bilgisayar": false,
+            "canlı": true,
+            "cihaz": false,
+            "insan": true,
+            "kod_yürütebilir": false,
+            "mavi": false,
+            "metal": false,
+            "programlanabilir": false,
+            "ölümlü": true,
+            "öğrenci": true
+          },
+          {
+            "bilgisayar": true,
+            "canlı": false,
+            "cihaz": true,
+            "insan": false,
+            "kod_yürütebilir": true,
+            "mavi": false,
+            "metal": false,
+            "programlanabilir": true,
+            "ölümlü": false,
+            "öğrenci": false
+          }
+        ],
+        "supporting_model": [
+          {
+            "bilgisayar": false,
+            "canlı": true,
+            "cihaz": false,
+            "insan": true,
+            "kod_yürütebilir": false,
+            "mavi": false,
+            "metal": false,
+            "programlanabilir": false,
+            "ölümlü": true,
+            "öğrenci": true
+          }
+        ]
+      }
+    },
+    {
+      "pc": 19,
+      "ir": [
+        "PRINT",
+        3
+      ],
+      "next_pc": 20,
+      "registers": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "Z": false,
+      "C": 0,
+      "note": null
+    },
+    {
+      "pc": 20,
+      "ir": [
+        "LOADI",
+        0,
+        0
+      ],
+      "next_pc": 21,
+      "registers": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "Z": true,
+      "C": 0,
+      "note": null
+    },
+    {
+      "pc": 21,
+      "ir": [
+        "CMP",
+        0,
+        0
+      ],
+      "next_pc": 22,
+      "registers": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "Z": true,
+      "C": 0,
+      "note": null
+    },
+    {
+      "pc": 22,
+      "ir": [
+        "JZ",
+        24
+      ],
+      "next_pc": 24,
+      "registers": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "Z": true,
+      "C": 0,
+      "note": null
+    },
+    {
+      "pc": 24,
+      "ir": [
+        "HALT"
+      ],
+      "next_pc": 25,
+      "registers": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "Z": true,
+      "C": 0,
+      "note": null
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+8-bit 250+10 = 4 (carry 1 was recorded)
+Kıyas/çıkarım sonuç kodları: [1, 1, 1, 2] (1=kanıtlandı, 0=çürütüldü, 2=belirsiz, 3=çelişkili)
+['A', 'öğrenci', 'ölümlü'] entailed
+['E', 'öğrenci', 'metal'] entailed
+['A', 'bilgisayar', 'kod_yürütebilir'] entailed
+['A', 'bilgisayar', 'mavi'] unknown

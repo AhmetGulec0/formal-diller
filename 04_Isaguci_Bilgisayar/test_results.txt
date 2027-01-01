@@ -1,0 +1,13 @@
+test_alu_exhaustive (test_logic_cpu.TestLogicCPU.test_alu_exhaustive) ... ok
+test_barbara_and_celarent (test_logic_cpu.TestLogicCPU.test_barbara_and_celarent) ... ok
+test_existential_and_empty_classes (test_logic_cpu.TestLogicCPU.test_existential_and_empty_classes) ... ok
+test_five_predicables (test_logic_cpu.TestLogicCPU.test_five_predicables) ... ok
+test_full_adder (test_logic_cpu.TestLogicCPU.test_full_adder) ... ok
+test_inconsistency (test_logic_cpu.TestLogicCPU.test_inconsistency) ... ok
+test_memory_and_budget (test_logic_cpu.TestLogicCPU.test_memory_and_budget) ... ok
+test_virtual_cpu (test_logic_cpu.TestLogicCPU.test_virtual_cpu) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.517s
+
+OK
