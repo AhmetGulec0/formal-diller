@@ -1,0 +1,4898 @@
+[
+  {
+    "text": "kalk",
+    "template": "kalk",
+    "label": "kalk",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "kalk",
+    "template": "kalk",
+    "label": "kalk",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "bir metreye kalk",
+    "template": "{n} metreye kalk",
+    "label": "kalk",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "bir metreye kalk",
+    "template": "{n} metreye kalk",
+    "label": "kalk",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "iki metreye kalk",
+    "template": "{n} metreye kalk",
+    "label": "kalk",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "iki metreye kalk",
+    "template": "{n} metreye kalk",
+    "label": "kalk",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "üç metreye kalk",
+    "template": "{n} metreye kalk",
+    "label": "kalk",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "üç metreye kalk",
+    "template": "{n} metreye kalk",
+    "label": "kalk",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "dört metreye kalk",
+    "template": "{n} metreye kalk",
+    "label": "kalk",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "dört metreye kalk",
+    "template": "{n} metreye kalk",
+    "label": "kalk",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "beş metreye kalk",
+    "template": "{n} metreye kalk",
+    "label": "kalk",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "beş metreye kalk",
+    "template": "{n} metreye kalk",
+    "label": "kalk",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "bir metre yükselerek kalk",
+    "template": "{n} metre yükselerek kalk",
+    "label": "kalk",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "bir metre yükselerek kalk",
+    "template": "{n} metre yükselerek kalk",
+    "label": "kalk",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "iki metre yükselerek kalk",
+    "template": "{n} metre yükselerek kalk",
+    "label": "kalk",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "iki metre yükselerek kalk",
+    "template": "{n} metre yükselerek kalk",
+    "label": "kalk",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "üç metre yükselerek kalk",
+    "template": "{n} metre yükselerek kalk",
+    "label": "kalk",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "üç metre yükselerek kalk",
+    "template": "{n} metre yükselerek kalk",
+    "label": "kalk",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "dört metre yükselerek kalk",
+    "template": "{n} metre yükselerek kalk",
+    "label": "kalk",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "dört metre yükselerek kalk",
+    "template": "{n} metre yükselerek kalk",
+    "label": "kalk",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "beş metre yükselerek kalk",
+    "template": "{n} metre yükselerek kalk",
+    "label": "kalk",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "beş metre yükselerek kalk",
+    "template": "{n} metre yükselerek kalk",
+    "label": "kalk",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "kalkış yap",
+    "template": "kalkış yap",
+    "label": "kalk",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "kalkış yap",
+    "template": "kalkış yap",
+    "label": "kalk",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "havalan",
+    "template": "havalan",
+    "label": "kalk",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "havalan",
+    "template": "havalan",
+    "label": "kalk",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "irtifa bir metre kalk",
+    "template": "irtifa {n} metre kalk",
+    "label": "kalk",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "irtifa bir metre kalk",
+    "template": "irtifa {n} metre kalk",
+    "label": "kalk",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "irtifa iki metre kalk",
+    "template": "irtifa {n} metre kalk",
+    "label": "kalk",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "irtifa iki metre kalk",
+    "template": "irtifa {n} metre kalk",
+    "label": "kalk",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "irtifa üç metre kalk",
+    "template": "irtifa {n} metre kalk",
+    "label": "kalk",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "irtifa üç metre kalk",
+    "template": "irtifa {n} metre kalk",
+    "label": "kalk",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "irtifa dört metre kalk",
+    "template": "irtifa {n} metre kalk",
+    "label": "kalk",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "irtifa dört metre kalk",
+    "template": "irtifa {n} metre kalk",
+    "label": "kalk",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "irtifa beş metre kalk",
+    "template": "irtifa {n} metre kalk",
+    "label": "kalk",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "irtifa beş metre kalk",
+    "template": "irtifa {n} metre kalk",
+    "label": "kalk",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "in",
+    "template": "in",
+    "label": "in",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "in",
+    "template": "in",
+    "label": "in",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "iniş yap",
+    "template": "iniş yap",
+    "label": "in",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "iniş yap",
+    "template": "iniş yap",
+    "label": "in",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "yere in",
+    "template": "yere in",
+    "label": "in",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "yere in",
+    "template": "yere in",
+    "label": "in",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "in aşağı",
+    "template": "in aşağı",
+    "label": "in",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "in aşağı",
+    "template": "in aşağı",
+    "label": "in",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "yere iniş yap",
+    "template": "yere iniş yap",
+    "label": "in",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "yere iniş yap",
+    "template": "yere iniş yap",
+    "label": "in",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "drone iniş yapsın",
+    "template": "drone iniş yapsın",
+    "label": "in",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "drone iniş yapsın",
+    "template": "drone iniş yapsın",
+    "label": "in",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "eve dön",
+    "template": "eve dön",
+    "label": "eve_dön",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "eve dön",
+    "template": "eve dön",
+    "label": "eve_dön",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "başlangıca dön",
+    "template": "başlangıca dön",
+    "label": "eve_dön",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "başlangıca dön",
+    "template": "başlangıca dön",
+    "label": "eve_dön",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "kalkış yerine dön",
+    "template": "kalkış yerine dön",
+    "label": "eve_dön",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "kalkış yerine dön",
+    "template": "kalkış yerine dön",
+    "label": "eve_dön",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "eve geri dön",
+    "template": "eve geri dön",
+    "label": "eve_dön",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "eve geri dön",
+    "template": "eve geri dön",
+    "label": "eve_dön",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "başlangıç noktasına dön",
+    "template": "başlangıç noktasına dön",
+    "label": "eve_dön",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "başlangıç noktasına dön",
+    "template": "başlangıç noktasına dön",
+    "label": "eve_dön",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "üsse dön",
+    "template": "üsse dön",
+    "label": "eve_dön",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "üsse dön",
+    "template": "üsse dön",
+    "label": "eve_dön",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "dur",
+    "template": "dur",
+    "label": "bekle",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "dur",
+    "template": "dur",
+    "label": "bekle",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "bekle",
+    "template": "bekle",
+    "label": "bekle",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "bekle",
+    "template": "bekle",
+    "label": "bekle",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "olduğun yerde bekle",
+    "template": "olduğun yerde bekle",
+    "label": "bekle",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "olduğun yerde bekle",
+    "template": "olduğun yerde bekle",
+    "label": "bekle",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "hareket etmeden dur",
+    "template": "hareket etmeden dur",
+    "label": "bekle",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "hareket etmeden dur",
+    "template": "hareket etmeden dur",
+    "label": "bekle",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "burada bekle",
+    "template": "burada bekle",
+    "label": "bekle",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "burada bekle",
+    "template": "burada bekle",
+    "label": "bekle",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "konumunu koru",
+    "template": "konumunu koru",
+    "label": "bekle",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "konumunu koru",
+    "template": "konumunu koru",
+    "label": "bekle",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "bir metre ileri git",
+    "template": "{n} metre ileri git",
+    "label": "git:ileri",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "bir metre ileri git",
+    "template": "{n} metre ileri git",
+    "label": "git:ileri",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "iki metre ileri git",
+    "template": "{n} metre ileri git",
+    "label": "git:ileri",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "iki metre ileri git",
+    "template": "{n} metre ileri git",
+    "label": "git:ileri",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "üç metre ileri git",
+    "template": "{n} metre ileri git",
+    "label": "git:ileri",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "üç metre ileri git",
+    "template": "{n} metre ileri git",
+    "label": "git:ileri",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "dört metre ileri git",
+    "template": "{n} metre ileri git",
+    "label": "git:ileri",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "dört metre ileri git",
+    "template": "{n} metre ileri git",
+    "label": "git:ileri",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "beş metre ileri git",
+    "template": "{n} metre ileri git",
+    "label": "git:ileri",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "beş metre ileri git",
+    "template": "{n} metre ileri git",
+    "label": "git:ileri",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "ileri bir metre git",
+    "template": "ileri {n} metre git",
+    "label": "git:ileri",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "ileri bir metre git",
+    "template": "ileri {n} metre git",
+    "label": "git:ileri",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "ileri iki metre git",
+    "template": "ileri {n} metre git",
+    "label": "git:ileri",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "ileri iki metre git",
+    "template": "ileri {n} metre git",
+    "label": "git:ileri",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "ileri üç metre git",
+    "template": "ileri {n} metre git",
+    "label": "git:ileri",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "ileri üç metre git",
+    "template": "ileri {n} metre git",
+    "label": "git:ileri",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "ileri dört metre git",
+    "template": "ileri {n} metre git",
+    "label": "git:ileri",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "ileri dört metre git",
+    "template": "ileri {n} metre git",
+    "label": "git:ileri",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "ileri beş metre git",
+    "template": "ileri {n} metre git",
+    "label": "git:ileri",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "ileri beş metre git",
+    "template": "ileri {n} metre git",
+    "label": "git:ileri",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "bir metre ileri ilerle",
+    "template": "{n} metre ileri ilerle",
+    "label": "git:ileri",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "bir metre ileri ilerle",
+    "template": "{n} metre ileri ilerle",
+    "label": "git:ileri",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "iki metre ileri ilerle",
+    "template": "{n} metre ileri ilerle",
+    "label": "git:ileri",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "iki metre ileri ilerle",
+    "template": "{n} metre ileri ilerle",
+    "label": "git:ileri",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "üç metre ileri ilerle",
+    "template": "{n} metre ileri ilerle",
+    "label": "git:ileri",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "üç metre ileri ilerle",
+    "template": "{n} metre ileri ilerle",
+    "label": "git:ileri",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "dört metre ileri ilerle",
+    "template": "{n} metre ileri ilerle",
+    "label": "git:ileri",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "dört metre ileri ilerle",
+    "template": "{n} metre ileri ilerle",
+    "label": "git:ileri",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "beş metre ileri ilerle",
+    "template": "{n} metre ileri ilerle",
+    "label": "git:ileri",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "beş metre ileri ilerle",
+    "template": "{n} metre ileri ilerle",
+    "label": "git:ileri",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "ileri doğru bir metre",
+    "template": "ileri doğru {n} metre",
+    "label": "git:ileri",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "ileri doğru bir metre",
+    "template": "ileri doğru {n} metre",
+    "label": "git:ileri",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "ileri doğru iki metre",
+    "template": "ileri doğru {n} metre",
+    "label": "git:ileri",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "ileri doğru iki metre",
+    "template": "ileri doğru {n} metre",
+    "label": "git:ileri",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "ileri doğru üç metre",
+    "template": "ileri doğru {n} metre",
+    "label": "git:ileri",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "ileri doğru üç metre",
+    "template": "ileri doğru {n} metre",
+    "label": "git:ileri",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "ileri doğru dört metre",
+    "template": "ileri doğru {n} metre",
+    "label": "git:ileri",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "ileri doğru dört metre",
+    "template": "ileri doğru {n} metre",
+    "label": "git:ileri",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "ileri doğru beş metre",
+    "template": "ileri doğru {n} metre",
+    "label": "git:ileri",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "ileri doğru beş metre",
+    "template": "ileri doğru {n} metre",
+    "label": "git:ileri",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "bir metre öne git",
+    "template": "{n} metre öne git",
+    "label": "git:ileri",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "bir metre öne git",
+    "template": "{n} metre öne git",
+    "label": "git:ileri",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "iki metre öne git",
+    "template": "{n} metre öne git",
+    "label": "git:ileri",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "iki metre öne git",
+    "template": "{n} metre öne git",
+    "label": "git:ileri",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "üç metre öne git",
+    "template": "{n} metre öne git",
+    "label": "git:ileri",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "üç metre öne git",
+    "template": "{n} metre öne git",
+    "label": "git:ileri",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "dört metre öne git",
+    "template": "{n} metre öne git",
+    "label": "git:ileri",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "dört metre öne git",
+    "template": "{n} metre öne git",
+    "label": "git:ileri",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "beş metre öne git",
+    "template": "{n} metre öne git",
+    "label": "git:ileri",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "beş metre öne git",
+    "template": "{n} metre öne git",
+    "label": "git:ileri",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "öne bir metre",
+    "template": "öne {n} metre",
+    "label": "git:ileri",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "öne bir metre",
+    "template": "öne {n} metre",
+    "label": "git:ileri",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "öne iki metre",
+    "template": "öne {n} metre",
+    "label": "git:ileri",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "öne iki metre",
+    "template": "öne {n} metre",
+    "label": "git:ileri",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "öne üç metre",
+    "template": "öne {n} metre",
+    "label": "git:ileri",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "öne üç metre",
+    "template": "öne {n} metre",
+    "label": "git:ileri",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "öne dört metre",
+    "template": "öne {n} metre",
+    "label": "git:ileri",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "öne dört metre",
+    "template": "öne {n} metre",
+    "label": "git:ileri",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "öne beş metre",
+    "template": "öne {n} metre",
+    "label": "git:ileri",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "öne beş metre",
+    "template": "öne {n} metre",
+    "label": "git:ileri",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "bir metre geri git",
+    "template": "{n} metre geri git",
+    "label": "git:geri",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "bir metre geri git",
+    "template": "{n} metre geri git",
+    "label": "git:geri",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "iki metre geri git",
+    "template": "{n} metre geri git",
+    "label": "git:geri",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "iki metre geri git",
+    "template": "{n} metre geri git",
+    "label": "git:geri",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "üç metre geri git",
+    "template": "{n} metre geri git",
+    "label": "git:geri",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "üç metre geri git",
+    "template": "{n} metre geri git",
+    "label": "git:geri",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "dört metre geri git",
+    "template": "{n} metre geri git",
+    "label": "git:geri",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "dört metre geri git",
+    "template": "{n} metre geri git",
+    "label": "git:geri",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "beş metre geri git",
+    "template": "{n} metre geri git",
+    "label": "git:geri",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "beş metre geri git",
+    "template": "{n} metre geri git",
+    "label": "git:geri",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "geri bir metre git",
+    "template": "geri {n} metre git",
+    "label": "git:geri",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "geri bir metre git",
+    "template": "geri {n} metre git",
+    "label": "git:geri",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "geri iki metre git",
+    "template": "geri {n} metre git",
+    "label": "git:geri",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "geri iki metre git",
+    "template": "geri {n} metre git",
+    "label": "git:geri",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "geri üç metre git",
+    "template": "geri {n} metre git",
+    "label": "git:geri",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "geri üç metre git",
+    "template": "geri {n} metre git",
+    "label": "git:geri",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "geri dört metre git",
+    "template": "geri {n} metre git",
+    "label": "git:geri",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "geri dört metre git",
+    "template": "geri {n} metre git",
+    "label": "git:geri",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "geri beş metre git",
+    "template": "geri {n} metre git",
+    "label": "git:geri",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "geri beş metre git",
+    "template": "geri {n} metre git",
+    "label": "git:geri",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "bir metre geriye gel",
+    "template": "{n} metre geriye gel",
+    "label": "git:geri",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "bir metre geriye gel",
+    "template": "{n} metre geriye gel",
+    "label": "git:geri",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "iki metre geriye gel",
+    "template": "{n} metre geriye gel",
+    "label": "git:geri",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "iki metre geriye gel",
+    "template": "{n} metre geriye gel",
+    "label": "git:geri",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "üç metre geriye gel",
+    "template": "{n} metre geriye gel",
+    "label": "git:geri",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "üç metre geriye gel",
+    "template": "{n} metre geriye gel",
+    "label": "git:geri",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "dört metre geriye gel",
+    "template": "{n} metre geriye gel",
+    "label": "git:geri",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "dört metre geriye gel",
+    "template": "{n} metre geriye gel",
+    "label": "git:geri",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "beş metre geriye gel",
+    "template": "{n} metre geriye gel",
+    "label": "git:geri",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "beş metre geriye gel",
+    "template": "{n} metre geriye gel",
+    "label": "git:geri",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "geri doğru bir metre",
+    "template": "geri doğru {n} metre",
+    "label": "git:geri",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "geri doğru bir metre",
+    "template": "geri doğru {n} metre",
+    "label": "git:geri",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "geri doğru iki metre",
+    "template": "geri doğru {n} metre",
+    "label": "git:geri",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "geri doğru iki metre",
+    "template": "geri doğru {n} metre",
+    "label": "git:geri",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "geri doğru üç metre",
+    "template": "geri doğru {n} metre",
+    "label": "git:geri",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "geri doğru üç metre",
+    "template": "geri doğru {n} metre",
+    "label": "git:geri",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "geri doğru dört metre",
+    "template": "geri doğru {n} metre",
+    "label": "git:geri",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "geri doğru dört metre",
+    "template": "geri doğru {n} metre",
+    "label": "git:geri",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "geri doğru beş metre",
+    "template": "geri doğru {n} metre",
+    "label": "git:geri",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "geri doğru beş metre",
+    "template": "geri doğru {n} metre",
+    "label": "git:geri",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "bir metre arkaya git",
+    "template": "{n} metre arkaya git",
+    "label": "git:geri",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "bir metre arkaya git",
+    "template": "{n} metre arkaya git",
+    "label": "git:geri",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "iki metre arkaya git",
+    "template": "{n} metre arkaya git",
+    "label": "git:geri",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "iki metre arkaya git",
+    "template": "{n} metre arkaya git",
+    "label": "git:geri",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "üç metre arkaya git",
+    "template": "{n} metre arkaya git",
+    "label": "git:geri",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "üç metre arkaya git",
+    "template": "{n} metre arkaya git",
+    "label": "git:geri",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "dört metre arkaya git",
+    "template": "{n} metre arkaya git",
+    "label": "git:geri",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "dört metre arkaya git",
+    "template": "{n} metre arkaya git",
+    "label": "git:geri",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "beş metre arkaya git",
+    "template": "{n} metre arkaya git",
+    "label": "git:geri",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "beş metre arkaya git",
+    "template": "{n} metre arkaya git",
+    "label": "git:geri",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "geriye bir metre",
+    "template": "geriye {n} metre",
+    "label": "git:geri",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "geriye bir metre",
+    "template": "geriye {n} metre",
+    "label": "git:geri",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "geriye iki metre",
+    "template": "geriye {n} metre",
+    "label": "git:geri",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "geriye iki metre",
+    "template": "geriye {n} metre",
+    "label": "git:geri",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "geriye üç metre",
+    "template": "geriye {n} metre",
+    "label": "git:geri",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "geriye üç metre",
+    "template": "geriye {n} metre",
+    "label": "git:geri",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "geriye dört metre",
+    "template": "geriye {n} metre",
+    "label": "git:geri",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "geriye dört metre",
+    "template": "geriye {n} metre",
+    "label": "git:geri",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "geriye beş metre",
+    "template": "geriye {n} metre",
+    "label": "git:geri",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "geriye beş metre",
+    "template": "geriye {n} metre",
+    "label": "git:geri",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "bir metre sola git",
+    "template": "{n} metre sola git",
+    "label": "git:sol",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "bir metre sola git",
+    "template": "{n} metre sola git",
+    "label": "git:sol",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "iki metre sola git",
+    "template": "{n} metre sola git",
+    "label": "git:sol",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "iki metre sola git",
+    "template": "{n} metre sola git",
+    "label": "git:sol",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "üç metre sola git",
+    "template": "{n} metre sola git",
+    "label": "git:sol",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "üç metre sola git",
+    "template": "{n} metre sola git",
+    "label": "git:sol",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "dört metre sola git",
+    "template": "{n} metre sola git",
+    "label": "git:sol",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "dört metre sola git",
+    "template": "{n} metre sola git",
+    "label": "git:sol",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "beş metre sola git",
+    "template": "{n} metre sola git",
+    "label": "git:sol",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "beş metre sola git",
+    "template": "{n} metre sola git",
+    "label": "git:sol",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sola bir metre git",
+    "template": "sola {n} metre git",
+    "label": "git:sol",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sola bir metre git",
+    "template": "sola {n} metre git",
+    "label": "git:sol",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sola iki metre git",
+    "template": "sola {n} metre git",
+    "label": "git:sol",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sola iki metre git",
+    "template": "sola {n} metre git",
+    "label": "git:sol",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sola üç metre git",
+    "template": "sola {n} metre git",
+    "label": "git:sol",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sola üç metre git",
+    "template": "sola {n} metre git",
+    "label": "git:sol",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sola dört metre git",
+    "template": "sola {n} metre git",
+    "label": "git:sol",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sola dört metre git",
+    "template": "sola {n} metre git",
+    "label": "git:sol",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sola beş metre git",
+    "template": "sola {n} metre git",
+    "label": "git:sol",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sola beş metre git",
+    "template": "sola {n} metre git",
+    "label": "git:sol",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "bir metre sola kay",
+    "template": "{n} metre sola kay",
+    "label": "git:sol",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "bir metre sola kay",
+    "template": "{n} metre sola kay",
+    "label": "git:sol",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "iki metre sola kay",
+    "template": "{n} metre sola kay",
+    "label": "git:sol",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "iki metre sola kay",
+    "template": "{n} metre sola kay",
+    "label": "git:sol",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "üç metre sola kay",
+    "template": "{n} metre sola kay",
+    "label": "git:sol",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "üç metre sola kay",
+    "template": "{n} metre sola kay",
+    "label": "git:sol",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "dört metre sola kay",
+    "template": "{n} metre sola kay",
+    "label": "git:sol",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "dört metre sola kay",
+    "template": "{n} metre sola kay",
+    "label": "git:sol",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "beş metre sola kay",
+    "template": "{n} metre sola kay",
+    "label": "git:sol",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "beş metre sola kay",
+    "template": "{n} metre sola kay",
+    "label": "git:sol",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sola doğru bir metre",
+    "template": "sola doğru {n} metre",
+    "label": "git:sol",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sola doğru bir metre",
+    "template": "sola doğru {n} metre",
+    "label": "git:sol",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sola doğru iki metre",
+    "template": "sola doğru {n} metre",
+    "label": "git:sol",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sola doğru iki metre",
+    "template": "sola doğru {n} metre",
+    "label": "git:sol",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sola doğru üç metre",
+    "template": "sola doğru {n} metre",
+    "label": "git:sol",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sola doğru üç metre",
+    "template": "sola doğru {n} metre",
+    "label": "git:sol",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sola doğru dört metre",
+    "template": "sola doğru {n} metre",
+    "label": "git:sol",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sola doğru dört metre",
+    "template": "sola doğru {n} metre",
+    "label": "git:sol",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sola doğru beş metre",
+    "template": "sola doğru {n} metre",
+    "label": "git:sol",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sola doğru beş metre",
+    "template": "sola doğru {n} metre",
+    "label": "git:sol",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "bir metre sol tarafa git",
+    "template": "{n} metre sol tarafa git",
+    "label": "git:sol",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "bir metre sol tarafa git",
+    "template": "{n} metre sol tarafa git",
+    "label": "git:sol",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "iki metre sol tarafa git",
+    "template": "{n} metre sol tarafa git",
+    "label": "git:sol",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "iki metre sol tarafa git",
+    "template": "{n} metre sol tarafa git",
+    "label": "git:sol",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "üç metre sol tarafa git",
+    "template": "{n} metre sol tarafa git",
+    "label": "git:sol",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "üç metre sol tarafa git",
+    "template": "{n} metre sol tarafa git",
+    "label": "git:sol",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "dört metre sol tarafa git",
+    "template": "{n} metre sol tarafa git",
+    "label": "git:sol",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "dört metre sol tarafa git",
+    "template": "{n} metre sol tarafa git",
+    "label": "git:sol",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "beş metre sol tarafa git",
+    "template": "{n} metre sol tarafa git",
+    "label": "git:sol",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "beş metre sol tarafa git",
+    "template": "{n} metre sol tarafa git",
+    "label": "git:sol",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sola bir metre kay",
+    "template": "sola {n} metre kay",
+    "label": "git:sol",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sola bir metre kay",
+    "template": "sola {n} metre kay",
+    "label": "git:sol",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sola iki metre kay",
+    "template": "sola {n} metre kay",
+    "label": "git:sol",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sola iki metre kay",
+    "template": "sola {n} metre kay",
+    "label": "git:sol",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sola üç metre kay",
+    "template": "sola {n} metre kay",
+    "label": "git:sol",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sola üç metre kay",
+    "template": "sola {n} metre kay",
+    "label": "git:sol",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sola dört metre kay",
+    "template": "sola {n} metre kay",
+    "label": "git:sol",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sola dört metre kay",
+    "template": "sola {n} metre kay",
+    "label": "git:sol",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sola beş metre kay",
+    "template": "sola {n} metre kay",
+    "label": "git:sol",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sola beş metre kay",
+    "template": "sola {n} metre kay",
+    "label": "git:sol",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "bir metre sağa git",
+    "template": "{n} metre sağa git",
+    "label": "git:sağ",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "bir metre sağa git",
+    "template": "{n} metre sağa git",
+    "label": "git:sağ",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "iki metre sağa git",
+    "template": "{n} metre sağa git",
+    "label": "git:sağ",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "iki metre sağa git",
+    "template": "{n} metre sağa git",
+    "label": "git:sağ",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "üç metre sağa git",
+    "template": "{n} metre sağa git",
+    "label": "git:sağ",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "üç metre sağa git",
+    "template": "{n} metre sağa git",
+    "label": "git:sağ",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "dört metre sağa git",
+    "template": "{n} metre sağa git",
+    "label": "git:sağ",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "dört metre sağa git",
+    "template": "{n} metre sağa git",
+    "label": "git:sağ",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "beş metre sağa git",
+    "template": "{n} metre sağa git",
+    "label": "git:sağ",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "beş metre sağa git",
+    "template": "{n} metre sağa git",
+    "label": "git:sağ",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağa bir metre git",
+    "template": "sağa {n} metre git",
+    "label": "git:sağ",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağa bir metre git",
+    "template": "sağa {n} metre git",
+    "label": "git:sağ",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağa iki metre git",
+    "template": "sağa {n} metre git",
+    "label": "git:sağ",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağa iki metre git",
+    "template": "sağa {n} metre git",
+    "label": "git:sağ",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağa üç metre git",
+    "template": "sağa {n} metre git",
+    "label": "git:sağ",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağa üç metre git",
+    "template": "sağa {n} metre git",
+    "label": "git:sağ",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağa dört metre git",
+    "template": "sağa {n} metre git",
+    "label": "git:sağ",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağa dört metre git",
+    "template": "sağa {n} metre git",
+    "label": "git:sağ",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağa beş metre git",
+    "template": "sağa {n} metre git",
+    "label": "git:sağ",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağa beş metre git",
+    "template": "sağa {n} metre git",
+    "label": "git:sağ",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "bir metre sağa kay",
+    "template": "{n} metre sağa kay",
+    "label": "git:sağ",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "bir metre sağa kay",
+    "template": "{n} metre sağa kay",
+    "label": "git:sağ",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "iki metre sağa kay",
+    "template": "{n} metre sağa kay",
+    "label": "git:sağ",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "iki metre sağa kay",
+    "template": "{n} metre sağa kay",
+    "label": "git:sağ",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "üç metre sağa kay",
+    "template": "{n} metre sağa kay",
+    "label": "git:sağ",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "üç metre sağa kay",
+    "template": "{n} metre sağa kay",
+    "label": "git:sağ",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "dört metre sağa kay",
+    "template": "{n} metre sağa kay",
+    "label": "git:sağ",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "dört metre sağa kay",
+    "template": "{n} metre sağa kay",
+    "label": "git:sağ",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "beş metre sağa kay",
+    "template": "{n} metre sağa kay",
+    "label": "git:sağ",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "beş metre sağa kay",
+    "template": "{n} metre sağa kay",
+    "label": "git:sağ",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağa doğru bir metre",
+    "template": "sağa doğru {n} metre",
+    "label": "git:sağ",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağa doğru bir metre",
+    "template": "sağa doğru {n} metre",
+    "label": "git:sağ",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağa doğru iki metre",
+    "template": "sağa doğru {n} metre",
+    "label": "git:sağ",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağa doğru iki metre",
+    "template": "sağa doğru {n} metre",
+    "label": "git:sağ",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağa doğru üç metre",
+    "template": "sağa doğru {n} metre",
+    "label": "git:sağ",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağa doğru üç metre",
+    "template": "sağa doğru {n} metre",
+    "label": "git:sağ",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağa doğru dört metre",
+    "template": "sağa doğru {n} metre",
+    "label": "git:sağ",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağa doğru dört metre",
+    "template": "sağa doğru {n} metre",
+    "label": "git:sağ",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağa doğru beş metre",
+    "template": "sağa doğru {n} metre",
+    "label": "git:sağ",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağa doğru beş metre",
+    "template": "sağa doğru {n} metre",
+    "label": "git:sağ",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "bir metre sağ tarafa git",
+    "template": "{n} metre sağ tarafa git",
+    "label": "git:sağ",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "bir metre sağ tarafa git",
+    "template": "{n} metre sağ tarafa git",
+    "label": "git:sağ",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "iki metre sağ tarafa git",
+    "template": "{n} metre sağ tarafa git",
+    "label": "git:sağ",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "iki metre sağ tarafa git",
+    "template": "{n} metre sağ tarafa git",
+    "label": "git:sağ",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "üç metre sağ tarafa git",
+    "template": "{n} metre sağ tarafa git",
+    "label": "git:sağ",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "üç metre sağ tarafa git",
+    "template": "{n} metre sağ tarafa git",
+    "label": "git:sağ",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "dört metre sağ tarafa git",
+    "template": "{n} metre sağ tarafa git",
+    "label": "git:sağ",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "dört metre sağ tarafa git",
+    "template": "{n} metre sağ tarafa git",
+    "label": "git:sağ",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "beş metre sağ tarafa git",
+    "template": "{n} metre sağ tarafa git",
+    "label": "git:sağ",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "beş metre sağ tarafa git",
+    "template": "{n} metre sağ tarafa git",
+    "label": "git:sağ",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağa bir metre kay",
+    "template": "sağa {n} metre kay",
+    "label": "git:sağ",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağa bir metre kay",
+    "template": "sağa {n} metre kay",
+    "label": "git:sağ",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağa iki metre kay",
+    "template": "sağa {n} metre kay",
+    "label": "git:sağ",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağa iki metre kay",
+    "template": "sağa {n} metre kay",
+    "label": "git:sağ",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağa üç metre kay",
+    "template": "sağa {n} metre kay",
+    "label": "git:sağ",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağa üç metre kay",
+    "template": "sağa {n} metre kay",
+    "label": "git:sağ",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağa dört metre kay",
+    "template": "sağa {n} metre kay",
+    "label": "git:sağ",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağa dört metre kay",
+    "template": "sağa {n} metre kay",
+    "label": "git:sağ",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağa beş metre kay",
+    "template": "sağa {n} metre kay",
+    "label": "git:sağ",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağa beş metre kay",
+    "template": "sağa {n} metre kay",
+    "label": "git:sağ",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "bir metre yüksel",
+    "template": "{n} metre yüksel",
+    "label": "irtifa:artır",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "bir metre yüksel",
+    "template": "{n} metre yüksel",
+    "label": "irtifa:artır",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "iki metre yüksel",
+    "template": "{n} metre yüksel",
+    "label": "irtifa:artır",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "iki metre yüksel",
+    "template": "{n} metre yüksel",
+    "label": "irtifa:artır",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "üç metre yüksel",
+    "template": "{n} metre yüksel",
+    "label": "irtifa:artır",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "üç metre yüksel",
+    "template": "{n} metre yüksel",
+    "label": "irtifa:artır",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "dört metre yüksel",
+    "template": "{n} metre yüksel",
+    "label": "irtifa:artır",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "dört metre yüksel",
+    "template": "{n} metre yüksel",
+    "label": "irtifa:artır",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "beş metre yüksel",
+    "template": "{n} metre yüksel",
+    "label": "irtifa:artır",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "beş metre yüksel",
+    "template": "{n} metre yüksel",
+    "label": "irtifa:artır",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "bir metre yukarı çık",
+    "template": "{n} metre yukarı çık",
+    "label": "irtifa:artır",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "bir metre yukarı çık",
+    "template": "{n} metre yukarı çık",
+    "label": "irtifa:artır",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "iki metre yukarı çık",
+    "template": "{n} metre yukarı çık",
+    "label": "irtifa:artır",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "iki metre yukarı çık",
+    "template": "{n} metre yukarı çık",
+    "label": "irtifa:artır",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "üç metre yukarı çık",
+    "template": "{n} metre yukarı çık",
+    "label": "irtifa:artır",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "üç metre yukarı çık",
+    "template": "{n} metre yukarı çık",
+    "label": "irtifa:artır",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "dört metre yukarı çık",
+    "template": "{n} metre yukarı çık",
+    "label": "irtifa:artır",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "dört metre yukarı çık",
+    "template": "{n} metre yukarı çık",
+    "label": "irtifa:artır",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "beş metre yukarı çık",
+    "template": "{n} metre yukarı çık",
+    "label": "irtifa:artır",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "beş metre yukarı çık",
+    "template": "{n} metre yukarı çık",
+    "label": "irtifa:artır",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "yukarı bir metre çık",
+    "template": "yukarı {n} metre çık",
+    "label": "irtifa:artır",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "yukarı bir metre çık",
+    "template": "yukarı {n} metre çık",
+    "label": "irtifa:artır",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "yukarı iki metre çık",
+    "template": "yukarı {n} metre çık",
+    "label": "irtifa:artır",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "yukarı iki metre çık",
+    "template": "yukarı {n} metre çık",
+    "label": "irtifa:artır",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "yukarı üç metre çık",
+    "template": "yukarı {n} metre çık",
+    "label": "irtifa:artır",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "yukarı üç metre çık",
+    "template": "yukarı {n} metre çık",
+    "label": "irtifa:artır",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "yukarı dört metre çık",
+    "template": "yukarı {n} metre çık",
+    "label": "irtifa:artır",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "yukarı dört metre çık",
+    "template": "yukarı {n} metre çık",
+    "label": "irtifa:artır",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "yukarı beş metre çık",
+    "template": "yukarı {n} metre çık",
+    "label": "irtifa:artır",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "yukarı beş metre çık",
+    "template": "yukarı {n} metre çık",
+    "label": "irtifa:artır",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "irtifayı bir metre artır",
+    "template": "irtifayı {n} metre artır",
+    "label": "irtifa:artır",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "irtifayı bir metre artır",
+    "template": "irtifayı {n} metre artır",
+    "label": "irtifa:artır",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "irtifayı iki metre artır",
+    "template": "irtifayı {n} metre artır",
+    "label": "irtifa:artır",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "irtifayı iki metre artır",
+    "template": "irtifayı {n} metre artır",
+    "label": "irtifa:artır",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "irtifayı üç metre artır",
+    "template": "irtifayı {n} metre artır",
+    "label": "irtifa:artır",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "irtifayı üç metre artır",
+    "template": "irtifayı {n} metre artır",
+    "label": "irtifa:artır",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "irtifayı dört metre artır",
+    "template": "irtifayı {n} metre artır",
+    "label": "irtifa:artır",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "irtifayı dört metre artır",
+    "template": "irtifayı {n} metre artır",
+    "label": "irtifa:artır",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "irtifayı beş metre artır",
+    "template": "irtifayı {n} metre artır",
+    "label": "irtifa:artır",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "irtifayı beş metre artır",
+    "template": "irtifayı {n} metre artır",
+    "label": "irtifa:artır",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "bir metre yükselir misin",
+    "template": "{n} metre yükselir misin",
+    "label": "irtifa:artır",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "bir metre yükselir misin",
+    "template": "{n} metre yükselir misin",
+    "label": "irtifa:artır",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "iki metre yükselir misin",
+    "template": "{n} metre yükselir misin",
+    "label": "irtifa:artır",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "iki metre yükselir misin",
+    "template": "{n} metre yükselir misin",
+    "label": "irtifa:artır",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "üç metre yükselir misin",
+    "template": "{n} metre yükselir misin",
+    "label": "irtifa:artır",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "üç metre yükselir misin",
+    "template": "{n} metre yükselir misin",
+    "label": "irtifa:artır",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "dört metre yükselir misin",
+    "template": "{n} metre yükselir misin",
+    "label": "irtifa:artır",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "dört metre yükselir misin",
+    "template": "{n} metre yükselir misin",
+    "label": "irtifa:artır",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "beş metre yükselir misin",
+    "template": "{n} metre yükselir misin",
+    "label": "irtifa:artır",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "beş metre yükselir misin",
+    "template": "{n} metre yükselir misin",
+    "label": "irtifa:artır",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "bir metre yukarı git",
+    "template": "{n} metre yukarı git",
+    "label": "irtifa:artır",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "bir metre yukarı git",
+    "template": "{n} metre yukarı git",
+    "label": "irtifa:artır",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "iki metre yukarı git",
+    "template": "{n} metre yukarı git",
+    "label": "irtifa:artır",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "iki metre yukarı git",
+    "template": "{n} metre yukarı git",
+    "label": "irtifa:artır",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "üç metre yukarı git",
+    "template": "{n} metre yukarı git",
+    "label": "irtifa:artır",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "üç metre yukarı git",
+    "template": "{n} metre yukarı git",
+    "label": "irtifa:artır",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "dört metre yukarı git",
+    "template": "{n} metre yukarı git",
+    "label": "irtifa:artır",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "dört metre yukarı git",
+    "template": "{n} metre yukarı git",
+    "label": "irtifa:artır",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "beş metre yukarı git",
+    "template": "{n} metre yukarı git",
+    "label": "irtifa:artır",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "beş metre yukarı git",
+    "template": "{n} metre yukarı git",
+    "label": "irtifa:artır",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "bir metre alçal",
+    "template": "{n} metre alçal",
+    "label": "irtifa:azalt",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "bir metre alçal",
+    "template": "{n} metre alçal",
+    "label": "irtifa:azalt",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "iki metre alçal",
+    "template": "{n} metre alçal",
+    "label": "irtifa:azalt",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "iki metre alçal",
+    "template": "{n} metre alçal",
+    "label": "irtifa:azalt",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "üç metre alçal",
+    "template": "{n} metre alçal",
+    "label": "irtifa:azalt",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "üç metre alçal",
+    "template": "{n} metre alçal",
+    "label": "irtifa:azalt",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "dört metre alçal",
+    "template": "{n} metre alçal",
+    "label": "irtifa:azalt",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "dört metre alçal",
+    "template": "{n} metre alçal",
+    "label": "irtifa:azalt",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "beş metre alçal",
+    "template": "{n} metre alçal",
+    "label": "irtifa:azalt",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "beş metre alçal",
+    "template": "{n} metre alçal",
+    "label": "irtifa:azalt",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "bir metre aşağı in",
+    "template": "{n} metre aşağı in",
+    "label": "irtifa:azalt",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "bir metre aşağı in",
+    "template": "{n} metre aşağı in",
+    "label": "irtifa:azalt",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "iki metre aşağı in",
+    "template": "{n} metre aşağı in",
+    "label": "irtifa:azalt",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "iki metre aşağı in",
+    "template": "{n} metre aşağı in",
+    "label": "irtifa:azalt",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "üç metre aşağı in",
+    "template": "{n} metre aşağı in",
+    "label": "irtifa:azalt",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "üç metre aşağı in",
+    "template": "{n} metre aşağı in",
+    "label": "irtifa:azalt",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "dört metre aşağı in",
+    "template": "{n} metre aşağı in",
+    "label": "irtifa:azalt",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "dört metre aşağı in",
+    "template": "{n} metre aşağı in",
+    "label": "irtifa:azalt",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "beş metre aşağı in",
+    "template": "{n} metre aşağı in",
+    "label": "irtifa:azalt",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "beş metre aşağı in",
+    "template": "{n} metre aşağı in",
+    "label": "irtifa:azalt",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "aşağı bir metre in",
+    "template": "aşağı {n} metre in",
+    "label": "irtifa:azalt",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "aşağı bir metre in",
+    "template": "aşağı {n} metre in",
+    "label": "irtifa:azalt",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "aşağı iki metre in",
+    "template": "aşağı {n} metre in",
+    "label": "irtifa:azalt",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "aşağı iki metre in",
+    "template": "aşağı {n} metre in",
+    "label": "irtifa:azalt",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "aşağı üç metre in",
+    "template": "aşağı {n} metre in",
+    "label": "irtifa:azalt",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "aşağı üç metre in",
+    "template": "aşağı {n} metre in",
+    "label": "irtifa:azalt",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "aşağı dört metre in",
+    "template": "aşağı {n} metre in",
+    "label": "irtifa:azalt",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "aşağı dört metre in",
+    "template": "aşağı {n} metre in",
+    "label": "irtifa:azalt",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "aşağı beş metre in",
+    "template": "aşağı {n} metre in",
+    "label": "irtifa:azalt",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "aşağı beş metre in",
+    "template": "aşağı {n} metre in",
+    "label": "irtifa:azalt",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "irtifayı bir metre azalt",
+    "template": "irtifayı {n} metre azalt",
+    "label": "irtifa:azalt",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "irtifayı bir metre azalt",
+    "template": "irtifayı {n} metre azalt",
+    "label": "irtifa:azalt",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "irtifayı iki metre azalt",
+    "template": "irtifayı {n} metre azalt",
+    "label": "irtifa:azalt",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "irtifayı iki metre azalt",
+    "template": "irtifayı {n} metre azalt",
+    "label": "irtifa:azalt",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "irtifayı üç metre azalt",
+    "template": "irtifayı {n} metre azalt",
+    "label": "irtifa:azalt",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "irtifayı üç metre azalt",
+    "template": "irtifayı {n} metre azalt",
+    "label": "irtifa:azalt",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "irtifayı dört metre azalt",
+    "template": "irtifayı {n} metre azalt",
+    "label": "irtifa:azalt",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "irtifayı dört metre azalt",
+    "template": "irtifayı {n} metre azalt",
+    "label": "irtifa:azalt",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "irtifayı beş metre azalt",
+    "template": "irtifayı {n} metre azalt",
+    "label": "irtifa:azalt",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "irtifayı beş metre azalt",
+    "template": "irtifayı {n} metre azalt",
+    "label": "irtifa:azalt",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "bir metre alçalır mısın",
+    "template": "{n} metre alçalır mısın",
+    "label": "irtifa:azalt",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "bir metre alçalır mısın",
+    "template": "{n} metre alçalır mısın",
+    "label": "irtifa:azalt",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "iki metre alçalır mısın",
+    "template": "{n} metre alçalır mısın",
+    "label": "irtifa:azalt",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "iki metre alçalır mısın",
+    "template": "{n} metre alçalır mısın",
+    "label": "irtifa:azalt",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "üç metre alçalır mısın",
+    "template": "{n} metre alçalır mısın",
+    "label": "irtifa:azalt",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "üç metre alçalır mısın",
+    "template": "{n} metre alçalır mısın",
+    "label": "irtifa:azalt",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "dört metre alçalır mısın",
+    "template": "{n} metre alçalır mısın",
+    "label": "irtifa:azalt",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "dört metre alçalır mısın",
+    "template": "{n} metre alçalır mısın",
+    "label": "irtifa:azalt",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "beş metre alçalır mısın",
+    "template": "{n} metre alçalır mısın",
+    "label": "irtifa:azalt",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "beş metre alçalır mısın",
+    "template": "{n} metre alçalır mısın",
+    "label": "irtifa:azalt",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "bir metre aşağı git",
+    "template": "{n} metre aşağı git",
+    "label": "irtifa:azalt",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "bir metre aşağı git",
+    "template": "{n} metre aşağı git",
+    "label": "irtifa:azalt",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "iki metre aşağı git",
+    "template": "{n} metre aşağı git",
+    "label": "irtifa:azalt",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "iki metre aşağı git",
+    "template": "{n} metre aşağı git",
+    "label": "irtifa:azalt",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "üç metre aşağı git",
+    "template": "{n} metre aşağı git",
+    "label": "irtifa:azalt",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "üç metre aşağı git",
+    "template": "{n} metre aşağı git",
+    "label": "irtifa:azalt",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "dört metre aşağı git",
+    "template": "{n} metre aşağı git",
+    "label": "irtifa:azalt",
+    "slot": 4,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "dört metre aşağı git",
+    "template": "{n} metre aşağı git",
+    "label": "irtifa:azalt",
+    "slot": 4,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "beş metre aşağı git",
+    "template": "{n} metre aşağı git",
+    "label": "irtifa:azalt",
+    "slot": 5,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "beş metre aşağı git",
+    "template": "{n} metre aşağı git",
+    "label": "irtifa:azalt",
+    "slot": 5,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "otuz derece sağa dön",
+    "template": "{n} derece sağa dön",
+    "label": "dön:sağ",
+    "slot": 30,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "otuz derece sağa dön",
+    "template": "{n} derece sağa dön",
+    "label": "dön:sağ",
+    "slot": 30,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "kırk beş derece sağa dön",
+    "template": "{n} derece sağa dön",
+    "label": "dön:sağ",
+    "slot": 45,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "kırk beş derece sağa dön",
+    "template": "{n} derece sağa dön",
+    "label": "dön:sağ",
+    "slot": 45,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "doksan derece sağa dön",
+    "template": "{n} derece sağa dön",
+    "label": "dön:sağ",
+    "slot": 90,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "doksan derece sağa dön",
+    "template": "{n} derece sağa dön",
+    "label": "dön:sağ",
+    "slot": 90,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "yüz seksen derece sağa dön",
+    "template": "{n} derece sağa dön",
+    "label": "dön:sağ",
+    "slot": 180,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "yüz seksen derece sağa dön",
+    "template": "{n} derece sağa dön",
+    "label": "dön:sağ",
+    "slot": 180,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağa otuz derece dön",
+    "template": "sağa {n} derece dön",
+    "label": "dön:sağ",
+    "slot": 30,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağa otuz derece dön",
+    "template": "sağa {n} derece dön",
+    "label": "dön:sağ",
+    "slot": 30,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağa kırk beş derece dön",
+    "template": "sağa {n} derece dön",
+    "label": "dön:sağ",
+    "slot": 45,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağa kırk beş derece dön",
+    "template": "sağa {n} derece dön",
+    "label": "dön:sağ",
+    "slot": 45,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağa doksan derece dön",
+    "template": "sağa {n} derece dön",
+    "label": "dön:sağ",
+    "slot": 90,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağa doksan derece dön",
+    "template": "sağa {n} derece dön",
+    "label": "dön:sağ",
+    "slot": 90,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağa yüz seksen derece dön",
+    "template": "sağa {n} derece dön",
+    "label": "dön:sağ",
+    "slot": 180,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağa yüz seksen derece dön",
+    "template": "sağa {n} derece dön",
+    "label": "dön:sağ",
+    "slot": 180,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağa doğru otuz derece dön",
+    "template": "sağa doğru {n} derece dön",
+    "label": "dön:sağ",
+    "slot": 30,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağa doğru otuz derece dön",
+    "template": "sağa doğru {n} derece dön",
+    "label": "dön:sağ",
+    "slot": 30,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağa doğru kırk beş derece dön",
+    "template": "sağa doğru {n} derece dön",
+    "label": "dön:sağ",
+    "slot": 45,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağa doğru kırk beş derece dön",
+    "template": "sağa doğru {n} derece dön",
+    "label": "dön:sağ",
+    "slot": 45,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağa doğru doksan derece dön",
+    "template": "sağa doğru {n} derece dön",
+    "label": "dön:sağ",
+    "slot": 90,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağa doğru doksan derece dön",
+    "template": "sağa doğru {n} derece dön",
+    "label": "dön:sağ",
+    "slot": 90,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağa doğru yüz seksen derece dön",
+    "template": "sağa doğru {n} derece dön",
+    "label": "dön:sağ",
+    "slot": 180,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağa doğru yüz seksen derece dön",
+    "template": "sağa doğru {n} derece dön",
+    "label": "dön:sağ",
+    "slot": 180,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "otuz derece sağa çevir",
+    "template": "{n} derece sağa çevir",
+    "label": "dön:sağ",
+    "slot": 30,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "otuz derece sağa çevir",
+    "template": "{n} derece sağa çevir",
+    "label": "dön:sağ",
+    "slot": 30,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "kırk beş derece sağa çevir",
+    "template": "{n} derece sağa çevir",
+    "label": "dön:sağ",
+    "slot": 45,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "kırk beş derece sağa çevir",
+    "template": "{n} derece sağa çevir",
+    "label": "dön:sağ",
+    "slot": 45,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "doksan derece sağa çevir",
+    "template": "{n} derece sağa çevir",
+    "label": "dön:sağ",
+    "slot": 90,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "doksan derece sağa çevir",
+    "template": "{n} derece sağa çevir",
+    "label": "dön:sağ",
+    "slot": 90,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "yüz seksen derece sağa çevir",
+    "template": "{n} derece sağa çevir",
+    "label": "dön:sağ",
+    "slot": 180,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "yüz seksen derece sağa çevir",
+    "template": "{n} derece sağa çevir",
+    "label": "dön:sağ",
+    "slot": 180,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağ tarafa otuz derece dön",
+    "template": "sağ tarafa {n} derece dön",
+    "label": "dön:sağ",
+    "slot": 30,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağ tarafa otuz derece dön",
+    "template": "sağ tarafa {n} derece dön",
+    "label": "dön:sağ",
+    "slot": 30,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağ tarafa kırk beş derece dön",
+    "template": "sağ tarafa {n} derece dön",
+    "label": "dön:sağ",
+    "slot": 45,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağ tarafa kırk beş derece dön",
+    "template": "sağ tarafa {n} derece dön",
+    "label": "dön:sağ",
+    "slot": 45,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağ tarafa doksan derece dön",
+    "template": "sağ tarafa {n} derece dön",
+    "label": "dön:sağ",
+    "slot": 90,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağ tarafa doksan derece dön",
+    "template": "sağ tarafa {n} derece dön",
+    "label": "dön:sağ",
+    "slot": 90,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağ tarafa yüz seksen derece dön",
+    "template": "sağ tarafa {n} derece dön",
+    "label": "dön:sağ",
+    "slot": 180,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağ tarafa yüz seksen derece dön",
+    "template": "sağ tarafa {n} derece dön",
+    "label": "dön:sağ",
+    "slot": 180,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağa dönüş otuz derece",
+    "template": "sağa dönüş {n} derece",
+    "label": "dön:sağ",
+    "slot": 30,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağa dönüş otuz derece",
+    "template": "sağa dönüş {n} derece",
+    "label": "dön:sağ",
+    "slot": 30,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağa dönüş kırk beş derece",
+    "template": "sağa dönüş {n} derece",
+    "label": "dön:sağ",
+    "slot": 45,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağa dönüş kırk beş derece",
+    "template": "sağa dönüş {n} derece",
+    "label": "dön:sağ",
+    "slot": 45,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağa dönüş doksan derece",
+    "template": "sağa dönüş {n} derece",
+    "label": "dön:sağ",
+    "slot": 90,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağa dönüş doksan derece",
+    "template": "sağa dönüş {n} derece",
+    "label": "dön:sağ",
+    "slot": 90,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağa dönüş yüz seksen derece",
+    "template": "sağa dönüş {n} derece",
+    "label": "dön:sağ",
+    "slot": 180,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağa dönüş yüz seksen derece",
+    "template": "sağa dönüş {n} derece",
+    "label": "dön:sağ",
+    "slot": 180,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "otuz derece sola dön",
+    "template": "{n} derece sola dön",
+    "label": "dön:sol",
+    "slot": 30,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "otuz derece sola dön",
+    "template": "{n} derece sola dön",
+    "label": "dön:sol",
+    "slot": 30,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "kırk beş derece sola dön",
+    "template": "{n} derece sola dön",
+    "label": "dön:sol",
+    "slot": 45,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "kırk beş derece sola dön",
+    "template": "{n} derece sola dön",
+    "label": "dön:sol",
+    "slot": 45,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "doksan derece sola dön",
+    "template": "{n} derece sola dön",
+    "label": "dön:sol",
+    "slot": 90,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "doksan derece sola dön",
+    "template": "{n} derece sola dön",
+    "label": "dön:sol",
+    "slot": 90,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "yüz seksen derece sola dön",
+    "template": "{n} derece sola dön",
+    "label": "dön:sol",
+    "slot": 180,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "yüz seksen derece sola dön",
+    "template": "{n} derece sola dön",
+    "label": "dön:sol",
+    "slot": 180,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sola otuz derece dön",
+    "template": "sola {n} derece dön",
+    "label": "dön:sol",
+    "slot": 30,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sola otuz derece dön",
+    "template": "sola {n} derece dön",
+    "label": "dön:sol",
+    "slot": 30,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sola kırk beş derece dön",
+    "template": "sola {n} derece dön",
+    "label": "dön:sol",
+    "slot": 45,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sola kırk beş derece dön",
+    "template": "sola {n} derece dön",
+    "label": "dön:sol",
+    "slot": 45,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sola doksan derece dön",
+    "template": "sola {n} derece dön",
+    "label": "dön:sol",
+    "slot": 90,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sola doksan derece dön",
+    "template": "sola {n} derece dön",
+    "label": "dön:sol",
+    "slot": 90,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sola yüz seksen derece dön",
+    "template": "sola {n} derece dön",
+    "label": "dön:sol",
+    "slot": 180,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sola yüz seksen derece dön",
+    "template": "sola {n} derece dön",
+    "label": "dön:sol",
+    "slot": 180,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sola doğru otuz derece dön",
+    "template": "sola doğru {n} derece dön",
+    "label": "dön:sol",
+    "slot": 30,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sola doğru otuz derece dön",
+    "template": "sola doğru {n} derece dön",
+    "label": "dön:sol",
+    "slot": 30,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sola doğru kırk beş derece dön",
+    "template": "sola doğru {n} derece dön",
+    "label": "dön:sol",
+    "slot": 45,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sola doğru kırk beş derece dön",
+    "template": "sola doğru {n} derece dön",
+    "label": "dön:sol",
+    "slot": 45,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sola doğru doksan derece dön",
+    "template": "sola doğru {n} derece dön",
+    "label": "dön:sol",
+    "slot": 90,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sola doğru doksan derece dön",
+    "template": "sola doğru {n} derece dön",
+    "label": "dön:sol",
+    "slot": 90,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sola doğru yüz seksen derece dön",
+    "template": "sola doğru {n} derece dön",
+    "label": "dön:sol",
+    "slot": 180,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sola doğru yüz seksen derece dön",
+    "template": "sola doğru {n} derece dön",
+    "label": "dön:sol",
+    "slot": 180,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "otuz derece sola çevir",
+    "template": "{n} derece sola çevir",
+    "label": "dön:sol",
+    "slot": 30,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "otuz derece sola çevir",
+    "template": "{n} derece sola çevir",
+    "label": "dön:sol",
+    "slot": 30,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "kırk beş derece sola çevir",
+    "template": "{n} derece sola çevir",
+    "label": "dön:sol",
+    "slot": 45,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "kırk beş derece sola çevir",
+    "template": "{n} derece sola çevir",
+    "label": "dön:sol",
+    "slot": 45,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "doksan derece sola çevir",
+    "template": "{n} derece sola çevir",
+    "label": "dön:sol",
+    "slot": 90,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "doksan derece sola çevir",
+    "template": "{n} derece sola çevir",
+    "label": "dön:sol",
+    "slot": 90,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "yüz seksen derece sola çevir",
+    "template": "{n} derece sola çevir",
+    "label": "dön:sol",
+    "slot": 180,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "yüz seksen derece sola çevir",
+    "template": "{n} derece sola çevir",
+    "label": "dön:sol",
+    "slot": 180,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sol tarafa otuz derece dön",
+    "template": "sol tarafa {n} derece dön",
+    "label": "dön:sol",
+    "slot": 30,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sol tarafa otuz derece dön",
+    "template": "sol tarafa {n} derece dön",
+    "label": "dön:sol",
+    "slot": 30,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sol tarafa kırk beş derece dön",
+    "template": "sol tarafa {n} derece dön",
+    "label": "dön:sol",
+    "slot": 45,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sol tarafa kırk beş derece dön",
+    "template": "sol tarafa {n} derece dön",
+    "label": "dön:sol",
+    "slot": 45,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sol tarafa doksan derece dön",
+    "template": "sol tarafa {n} derece dön",
+    "label": "dön:sol",
+    "slot": 90,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sol tarafa doksan derece dön",
+    "template": "sol tarafa {n} derece dön",
+    "label": "dön:sol",
+    "slot": 90,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sol tarafa yüz seksen derece dön",
+    "template": "sol tarafa {n} derece dön",
+    "label": "dön:sol",
+    "slot": 180,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sol tarafa yüz seksen derece dön",
+    "template": "sol tarafa {n} derece dön",
+    "label": "dön:sol",
+    "slot": 180,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sola dönüş otuz derece",
+    "template": "sola dönüş {n} derece",
+    "label": "dön:sol",
+    "slot": 30,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sola dönüş otuz derece",
+    "template": "sola dönüş {n} derece",
+    "label": "dön:sol",
+    "slot": 30,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sola dönüş kırk beş derece",
+    "template": "sola dönüş {n} derece",
+    "label": "dön:sol",
+    "slot": 45,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sola dönüş kırk beş derece",
+    "template": "sola dönüş {n} derece",
+    "label": "dön:sol",
+    "slot": 45,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sola dönüş doksan derece",
+    "template": "sola dönüş {n} derece",
+    "label": "dön:sol",
+    "slot": 90,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sola dönüş doksan derece",
+    "template": "sola dönüş {n} derece",
+    "label": "dön:sol",
+    "slot": 90,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sola dönüş yüz seksen derece",
+    "template": "sola dönüş {n} derece",
+    "label": "dön:sol",
+    "slot": 180,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sola dönüş yüz seksen derece",
+    "template": "sola dönüş {n} derece",
+    "label": "dön:sol",
+    "slot": 180,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "hızı saniyede bir metre yap",
+    "template": "hızı saniyede {n} metre yap",
+    "label": "hız",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "hızı saniyede bir metre yap",
+    "template": "hızı saniyede {n} metre yap",
+    "label": "hız",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "hızı saniyede iki metre yap",
+    "template": "hızı saniyede {n} metre yap",
+    "label": "hız",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "hızı saniyede iki metre yap",
+    "template": "hızı saniyede {n} metre yap",
+    "label": "hız",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "hızı saniyede üç metre yap",
+    "template": "hızı saniyede {n} metre yap",
+    "label": "hız",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "hızı saniyede üç metre yap",
+    "template": "hızı saniyede {n} metre yap",
+    "label": "hız",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "hız bir metre saniye",
+    "template": "hız {n} metre saniye",
+    "label": "hız",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "hız bir metre saniye",
+    "template": "hız {n} metre saniye",
+    "label": "hız",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "hız iki metre saniye",
+    "template": "hız {n} metre saniye",
+    "label": "hız",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "hız iki metre saniye",
+    "template": "hız {n} metre saniye",
+    "label": "hız",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "hız üç metre saniye",
+    "template": "hız {n} metre saniye",
+    "label": "hız",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "hız üç metre saniye",
+    "template": "hız {n} metre saniye",
+    "label": "hız",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "hızı bir yap",
+    "template": "hızı {n} yap",
+    "label": "hız",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "hızı bir yap",
+    "template": "hızı {n} yap",
+    "label": "hız",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "hızı iki yap",
+    "template": "hızı {n} yap",
+    "label": "hız",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "hızı iki yap",
+    "template": "hızı {n} yap",
+    "label": "hız",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "hızı üç yap",
+    "template": "hızı {n} yap",
+    "label": "hız",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "hızı üç yap",
+    "template": "hızı {n} yap",
+    "label": "hız",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "hızını bir yap",
+    "template": "hızını {n} yap",
+    "label": "hız",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "hızını bir yap",
+    "template": "hızını {n} yap",
+    "label": "hız",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "hızını iki yap",
+    "template": "hızını {n} yap",
+    "label": "hız",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "hızını iki yap",
+    "template": "hızını {n} yap",
+    "label": "hız",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "hızını üç yap",
+    "template": "hızını {n} yap",
+    "label": "hız",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "hızını üç yap",
+    "template": "hızını {n} yap",
+    "label": "hız",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "yavaşla",
+    "template": "yavaşla",
+    "label": "hız",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "yavaşla",
+    "template": "yavaşla",
+    "label": "hız",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "saniyede bir metre hız",
+    "template": "saniyede {n} metre hız",
+    "label": "hız",
+    "slot": 1,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "saniyede bir metre hız",
+    "template": "saniyede {n} metre hız",
+    "label": "hız",
+    "slot": 1,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "saniyede iki metre hız",
+    "template": "saniyede {n} metre hız",
+    "label": "hız",
+    "slot": 2,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "saniyede iki metre hız",
+    "template": "saniyede {n} metre hız",
+    "label": "hız",
+    "slot": 2,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "saniyede üç metre hız",
+    "template": "saniyede {n} metre hız",
+    "label": "hız",
+    "slot": 3,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "saniyede üç metre hız",
+    "template": "saniyede {n} metre hız",
+    "label": "hız",
+    "slot": 3,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "onayla",
+    "template": "onayla",
+    "label": "onay",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "onayla",
+    "template": "onayla",
+    "label": "onay",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "onay ver",
+    "template": "onay ver",
+    "label": "onay",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "onay ver",
+    "template": "onay ver",
+    "label": "onay",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "evet onayla",
+    "template": "evet onayla",
+    "label": "onay",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "evet onayla",
+    "template": "evet onayla",
+    "label": "onay",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "komutu onayla",
+    "template": "komutu onayla",
+    "label": "onay",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "komutu onayla",
+    "template": "komutu onayla",
+    "label": "onay",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "onaylıyorum",
+    "template": "onaylıyorum",
+    "label": "onay",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "onaylıyorum",
+    "template": "onaylıyorum",
+    "label": "onay",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "kabul et",
+    "template": "kabul et",
+    "label": "onay",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "kabul et",
+    "template": "kabul et",
+    "label": "onay",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "iptal",
+    "template": "iptal",
+    "label": "iptal",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "iptal",
+    "template": "iptal",
+    "label": "iptal",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "iptal et",
+    "template": "iptal et",
+    "label": "iptal",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "iptal et",
+    "template": "iptal et",
+    "label": "iptal",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "komutu iptal et",
+    "template": "komutu iptal et",
+    "label": "iptal",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "komutu iptal et",
+    "template": "komutu iptal et",
+    "label": "iptal",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "vazgeç",
+    "template": "vazgeç",
+    "label": "iptal",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "vazgeç",
+    "template": "vazgeç",
+    "label": "iptal",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "işlemi iptal et",
+    "template": "işlemi iptal et",
+    "label": "iptal",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "işlemi iptal et",
+    "template": "işlemi iptal et",
+    "label": "iptal",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "reddet",
+    "template": "reddet",
+    "label": "iptal",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "reddet",
+    "template": "reddet",
+    "label": "iptal",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "merhaba",
+    "template": "merhaba",
+    "label": "reddet",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "merhaba",
+    "template": "merhaba",
+    "label": "reddet",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "hava güzel",
+    "template": "hava güzel",
+    "label": "reddet",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "hava güzel",
+    "template": "hava güzel",
+    "label": "reddet",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "nasılsın",
+    "template": "nasılsın",
+    "label": "reddet",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "nasılsın",
+    "template": "nasılsın",
+    "label": "reddet",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "bugün günlerden ne",
+    "template": "bugün günlerden ne",
+    "label": "reddet",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "bugün günlerden ne",
+    "template": "bugün günlerden ne",
+    "label": "reddet",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "kahve içelim",
+    "template": "kahve içelim",
+    "label": "reddet",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "kahve içelim",
+    "template": "kahve içelim",
+    "label": "reddet",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "uçak nedir",
+    "template": "uçak nedir",
+    "label": "reddet",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "uçak nedir",
+    "template": "uçak nedir",
+    "label": "reddet",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "motoru çalıştır",
+    "template": "motoru çalıştır",
+    "label": "reddet",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "motoru çalıştır",
+    "template": "motoru çalıştır",
+    "label": "reddet",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "kalkma",
+    "template": "kalkma",
+    "label": "reddet",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "kalkma",
+    "template": "kalkma",
+    "label": "reddet",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "ileri gitme",
+    "template": "ileri gitme",
+    "label": "reddet",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "ileri gitme",
+    "template": "ileri gitme",
+    "label": "reddet",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "iki metre",
+    "template": "iki metre",
+    "label": "reddet",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "iki metre",
+    "template": "iki metre",
+    "label": "reddet",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "sağa dönme",
+    "template": "sağa dönme",
+    "label": "reddet",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "sağa dönme",
+    "template": "sağa dönme",
+    "label": "reddet",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "kalk ve in",
+    "template": "kalk ve in",
+    "label": "reddet",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "kalk ve in",
+    "template": "kalk ve in",
+    "label": "reddet",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "eve dönme",
+    "template": "eve dönme",
+    "label": "reddet",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "eve dönme",
+    "template": "eve dönme",
+    "label": "reddet",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  },
+  {
+    "text": "bu bir deneme",
+    "template": "bu bir deneme",
+    "label": "reddet",
+    "slot": null,
+    "speed": 138,
+    "pitch": 44
+  },
+  {
+    "text": "bu bir deneme",
+    "template": "bu bir deneme",
+    "label": "reddet",
+    "slot": null,
+    "speed": 162,
+    "pitch": 56
+  }
+]

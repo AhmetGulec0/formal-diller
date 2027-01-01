@@ -1,0 +1,5032 @@
+[
+  {
+    "text": "bir metre kalkış yap",
+    "template": "{n} metre kalkış yap",
+    "label": "kalk",
+    "slot": 1,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "kalk",
+      "irtifa": 1
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 1,
+    "intent_margin": 0.018426,
+    "slot_margin": 0.632414,
+    "similarity": 0.496912,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.705
+  },
+  {
+    "text": "bir metre kalkış yap",
+    "template": "{n} metre kalkış yap",
+    "label": "kalk",
+    "slot": 1,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "kalk",
+      "irtifa": 1
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": 1
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 1,
+    "intent_margin": 0.138739,
+    "slot_margin": 0.536978,
+    "similarity": 0.480138,
+    "reason": "",
+    "latency_ms": 1.398
+  },
+  {
+    "text": "iki metre kalkış yap",
+    "template": "{n} metre kalkış yap",
+    "label": "kalk",
+    "slot": 2,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "kalk",
+      "irtifa": 2
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 2,
+    "intent_margin": 0.069233,
+    "slot_margin": 0.652143,
+    "similarity": 0.546458,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.489
+  },
+  {
+    "text": "iki metre kalkış yap",
+    "template": "{n} metre kalkış yap",
+    "label": "kalk",
+    "slot": 2,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "kalk",
+      "irtifa": 2
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": 2
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 2,
+    "intent_margin": 0.121152,
+    "slot_margin": 0.383476,
+    "similarity": 0.544138,
+    "reason": "",
+    "latency_ms": 1.126
+  },
+  {
+    "text": "üç metre kalkış yap",
+    "template": "{n} metre kalkış yap",
+    "label": "kalk",
+    "slot": 3,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "kalk",
+      "irtifa": 3
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 3,
+    "intent_margin": 0.007006,
+    "slot_margin": 0.524513,
+    "similarity": 0.479346,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.116
+  },
+  {
+    "text": "üç metre kalkış yap",
+    "template": "{n} metre kalkış yap",
+    "label": "kalk",
+    "slot": 3,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "kalk",
+      "irtifa": 3
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": 3
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 3,
+    "intent_margin": 0.148181,
+    "slot_margin": 0.631361,
+    "similarity": 0.507857,
+    "reason": "",
+    "latency_ms": 1.031
+  },
+  {
+    "text": "dört metre kalkış yap",
+    "template": "{n} metre kalkış yap",
+    "label": "kalk",
+    "slot": 4,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "kalk",
+      "irtifa": 4
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 4,
+    "intent_margin": 0.047905,
+    "slot_margin": 0.529094,
+    "similarity": 0.544759,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.129
+  },
+  {
+    "text": "dört metre kalkış yap",
+    "template": "{n} metre kalkış yap",
+    "label": "kalk",
+    "slot": 4,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "kalk",
+      "irtifa": 4
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": 4
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 4,
+    "intent_margin": 0.107146,
+    "slot_margin": 0.62761,
+    "similarity": 0.574687,
+    "reason": "",
+    "latency_ms": 1.155
+  },
+  {
+    "text": "beş metre kalkış yap",
+    "template": "{n} metre kalkış yap",
+    "label": "kalk",
+    "slot": 5,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "kalk",
+      "irtifa": 5
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 5,
+    "intent_margin": 0.019314,
+    "slot_margin": 1.057117,
+    "similarity": 0.502929,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.225
+  },
+  {
+    "text": "beş metre kalkış yap",
+    "template": "{n} metre kalkış yap",
+    "label": "kalk",
+    "slot": 5,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "kalk",
+      "irtifa": 5
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": 5
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 5,
+    "intent_margin": 0.14349,
+    "slot_margin": 0.963643,
+    "similarity": 0.489629,
+    "reason": "",
+    "latency_ms": 1.1
+  },
+  {
+    "text": "havaya kalk",
+    "template": "havaya kalk",
+    "label": "kalk",
+    "slot": null,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "kalk",
+      "irtifa": 3
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "git:sağ",
+    "raw_slot": 4,
+    "intent_margin": 0.0112,
+    "slot_margin": 0.079054,
+    "similarity": 0.243816,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 0.931
+  },
+  {
+    "text": "havaya kalk",
+    "template": "havaya kalk",
+    "label": "kalk",
+    "slot": null,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "kalk",
+      "irtifa": 3
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "kalk",
+    "raw_slot": null,
+    "intent_margin": 0.007377,
+    "slot_margin": 0.403789,
+    "similarity": 0.251836,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 0.865
+  },
+  {
+    "text": "kalk ve yüksel",
+    "template": "kalk ve yüksel",
+    "label": "reddet",
+    "slot": null,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "reddet"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 1,
+    "intent_margin": 0.279204,
+    "slot_margin": 0.060785,
+    "similarity": 0.490028,
+    "reason": "ambiguous numeric slot",
+    "latency_ms": 0.98
+  },
+  {
+    "text": "kalk ve yüksel",
+    "template": "kalk ve yüksel",
+    "label": "reddet",
+    "slot": null,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "reddet"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 1,
+    "intent_margin": 0.324068,
+    "slot_margin": 0.054051,
+    "similarity": 0.503821,
+    "reason": "ambiguous numeric slot",
+    "latency_ms": 0.924
+  },
+  {
+    "text": "hemen iniş yap",
+    "template": "hemen iniş yap",
+    "label": "in",
+    "slot": null,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "in"
+    },
+    "predicted": {
+      "eylem": "in"
+    },
+    "raw_label": "in",
+    "raw_slot": null,
+    "intent_margin": 0.090141,
+    "slot_margin": 1.0,
+    "similarity": 0.420821,
+    "reason": "",
+    "latency_ms": 1.265
+  },
+  {
+    "text": "hemen iniş yap",
+    "template": "hemen iniş yap",
+    "label": "in",
+    "slot": null,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "in"
+    },
+    "predicted": {
+      "eylem": "in"
+    },
+    "raw_label": "in",
+    "raw_slot": null,
+    "intent_margin": 0.158224,
+    "slot_margin": 1.0,
+    "similarity": 0.50776,
+    "reason": "",
+    "latency_ms": 0.951
+  },
+  {
+    "text": "yere alçal ve in",
+    "template": "yere alçal ve in",
+    "label": "reddet",
+    "slot": null,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "reddet"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 1,
+    "intent_margin": 0.026595,
+    "slot_margin": 0.335117,
+    "similarity": 0.234964,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.189
+  },
+  {
+    "text": "yere alçal ve in",
+    "template": "yere alçal ve in",
+    "label": "reddet",
+    "slot": null,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "reddet"
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": -1
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 1,
+    "intent_margin": 0.087893,
+    "slot_margin": 0.383081,
+    "similarity": 0.269539,
+    "reason": "",
+    "latency_ms": 1.083
+  },
+  {
+    "text": "in lütfen",
+    "template": "in lütfen",
+    "label": "in",
+    "slot": null,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "in"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "git:ileri",
+    "raw_slot": 2,
+    "intent_margin": 0.018244,
+    "slot_margin": 0.052719,
+    "similarity": 0.115205,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 0.999
+  },
+  {
+    "text": "in lütfen",
+    "template": "in lütfen",
+    "label": "in",
+    "slot": null,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "in"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "git:ileri",
+    "raw_slot": 3,
+    "intent_margin": 0.036672,
+    "slot_margin": 0.017899,
+    "similarity": 0.148179,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 0.918
+  },
+  {
+    "text": "kalktığın yere dön",
+    "template": "kalktığın yere dön",
+    "label": "eve_dön",
+    "slot": null,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "eve_dön"
+    },
+    "predicted": {
+      "eylem": "eve_dön"
+    },
+    "raw_label": "eve_dön",
+    "raw_slot": null,
+    "intent_margin": 0.090372,
+    "slot_margin": 1.0,
+    "similarity": 0.42991,
+    "reason": "",
+    "latency_ms": 1.228
+  },
+  {
+    "text": "kalktığın yere dön",
+    "template": "kalktığın yere dön",
+    "label": "eve_dön",
+    "slot": null,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "eve_dön"
+    },
+    "predicted": {
+      "eylem": "eve_dön"
+    },
+    "raw_label": "eve_dön",
+    "raw_slot": null,
+    "intent_margin": 0.158489,
+    "slot_margin": 1.0,
+    "similarity": 0.456106,
+    "reason": "",
+    "latency_ms": 1.102
+  },
+  {
+    "text": "eve dön lütfen",
+    "template": "eve dön lütfen",
+    "label": "eve_dön",
+    "slot": null,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "eve_dön"
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 4
+    },
+    "raw_label": "git:ileri",
+    "raw_slot": 4,
+    "intent_margin": 0.088903,
+    "slot_margin": 0.235128,
+    "similarity": 0.229827,
+    "reason": "",
+    "latency_ms": 1.052
+  },
+  {
+    "text": "eve dön lütfen",
+    "template": "eve dön lütfen",
+    "label": "eve_dön",
+    "slot": null,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "eve_dön"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 4,
+    "intent_margin": 0.017162,
+    "slot_margin": 0.295788,
+    "similarity": 0.269041,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.306
+  },
+  {
+    "text": "yerinde bekle",
+    "template": "yerinde bekle",
+    "label": "bekle",
+    "slot": null,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "bekle"
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 5
+    },
+    "raw_label": "git:ileri",
+    "raw_slot": 5,
+    "intent_margin": 0.220772,
+    "slot_margin": 0.127257,
+    "similarity": 0.299808,
+    "reason": "",
+    "latency_ms": 0.975
+  },
+  {
+    "text": "yerinde bekle",
+    "template": "yerinde bekle",
+    "label": "bekle",
+    "slot": null,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "bekle"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "git:ileri",
+    "raw_slot": 1,
+    "intent_margin": 0.145567,
+    "slot_margin": 0.032975,
+    "similarity": 0.323696,
+    "reason": "ambiguous numeric slot",
+    "latency_ms": 1.019
+  },
+  {
+    "text": "burada dur lütfen",
+    "template": "burada dur lütfen",
+    "label": "bekle",
+    "slot": null,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "bekle"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 4,
+    "intent_margin": 0.031981,
+    "slot_margin": 0.058421,
+    "similarity": 0.339063,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.1
+  },
+  {
+    "text": "burada dur lütfen",
+    "template": "burada dur lütfen",
+    "label": "bekle",
+    "slot": null,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "bekle"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 4,
+    "intent_margin": 0.088792,
+    "slot_margin": 0.052396,
+    "similarity": 0.348258,
+    "reason": "ambiguous numeric slot",
+    "latency_ms": 1.038
+  },
+  {
+    "text": "ileri bir metre ilerle",
+    "template": "ileri {n} metre ilerle",
+    "label": "git:ileri",
+    "slot": 1,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 1
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 2
+    },
+    "raw_label": "git:ileri",
+    "raw_slot": 2,
+    "intent_margin": 0.471374,
+    "slot_margin": 0.087808,
+    "similarity": 0.385158,
+    "reason": "",
+    "latency_ms": 1.326
+  },
+  {
+    "text": "ileri bir metre ilerle",
+    "template": "ileri {n} metre ilerle",
+    "label": "git:ileri",
+    "slot": 1,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 1
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 1
+    },
+    "raw_label": "git:ileri",
+    "raw_slot": 1,
+    "intent_margin": 0.397238,
+    "slot_margin": 0.19303,
+    "similarity": 0.383944,
+    "reason": "",
+    "latency_ms": 1.15
+  },
+  {
+    "text": "ileri iki metre ilerle",
+    "template": "ileri {n} metre ilerle",
+    "label": "git:ileri",
+    "slot": 2,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 2
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 2
+    },
+    "raw_label": "git:ileri",
+    "raw_slot": 2,
+    "intent_margin": 0.380677,
+    "slot_margin": 0.567261,
+    "similarity": 0.312484,
+    "reason": "",
+    "latency_ms": 1.233
+  },
+  {
+    "text": "ileri iki metre ilerle",
+    "template": "ileri {n} metre ilerle",
+    "label": "git:ileri",
+    "slot": 2,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 2
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 2
+    },
+    "raw_label": "git:ileri",
+    "raw_slot": 2,
+    "intent_margin": 0.254906,
+    "slot_margin": 0.301076,
+    "similarity": 0.360718,
+    "reason": "",
+    "latency_ms": 1.155
+  },
+  {
+    "text": "ileri üç metre ilerle",
+    "template": "ileri {n} metre ilerle",
+    "label": "git:ileri",
+    "slot": 3,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 3
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 2
+    },
+    "raw_label": "git:ileri",
+    "raw_slot": 2,
+    "intent_margin": 0.63844,
+    "slot_margin": 0.082839,
+    "similarity": 0.411743,
+    "reason": "",
+    "latency_ms": 1.136
+  },
+  {
+    "text": "ileri üç metre ilerle",
+    "template": "ileri {n} metre ilerle",
+    "label": "git:ileri",
+    "slot": 3,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 3
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 3
+    },
+    "raw_label": "git:ileri",
+    "raw_slot": 3,
+    "intent_margin": 0.574807,
+    "slot_margin": 0.104644,
+    "similarity": 0.409665,
+    "reason": "",
+    "latency_ms": 1.037
+  },
+  {
+    "text": "ileri dört metre ilerle",
+    "template": "ileri {n} metre ilerle",
+    "label": "git:ileri",
+    "slot": 4,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 4
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 4
+    },
+    "raw_label": "git:ileri",
+    "raw_slot": 4,
+    "intent_margin": 0.476535,
+    "slot_margin": 0.1653,
+    "similarity": 0.377009,
+    "reason": "",
+    "latency_ms": 1.179
+  },
+  {
+    "text": "ileri dört metre ilerle",
+    "template": "ileri {n} metre ilerle",
+    "label": "git:ileri",
+    "slot": 4,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 4
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 4
+    },
+    "raw_label": "git:ileri",
+    "raw_slot": 4,
+    "intent_margin": 0.292885,
+    "slot_margin": 0.425861,
+    "similarity": 0.371315,
+    "reason": "",
+    "latency_ms": 1.126
+  },
+  {
+    "text": "ileri beş metre ilerle",
+    "template": "ileri {n} metre ilerle",
+    "label": "git:ileri",
+    "slot": 5,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 5
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 2
+    },
+    "raw_label": "git:ileri",
+    "raw_slot": 2,
+    "intent_margin": 0.380787,
+    "slot_margin": 0.071375,
+    "similarity": 0.335086,
+    "reason": "",
+    "latency_ms": 1.136
+  },
+  {
+    "text": "ileri beş metre ilerle",
+    "template": "ileri {n} metre ilerle",
+    "label": "git:ileri",
+    "slot": 5,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 5
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "git:ileri",
+    "raw_slot": 5,
+    "intent_margin": 0.141534,
+    "slot_margin": 0.002257,
+    "similarity": 0.337314,
+    "reason": "ambiguous numeric slot",
+    "latency_ms": 1.096
+  },
+  {
+    "text": "bir metre öne doğru git",
+    "template": "{n} metre öne doğru git",
+    "label": "git:ileri",
+    "slot": 1,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 1
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 90,
+    "intent_margin": 0.024636,
+    "slot_margin": 0.026831,
+    "similarity": 0.482698,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.565
+  },
+  {
+    "text": "bir metre öne doğru git",
+    "template": "{n} metre öne doğru git",
+    "label": "git:ileri",
+    "slot": 1,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 1
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 1,
+    "intent_margin": 0.03382,
+    "slot_margin": 0.507403,
+    "similarity": 0.486117,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.339
+  },
+  {
+    "text": "iki metre öne doğru git",
+    "template": "{n} metre öne doğru git",
+    "label": "git:ileri",
+    "slot": 2,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 2
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "git:ileri",
+    "raw_slot": 2,
+    "intent_margin": 0.039099,
+    "slot_margin": 0.576792,
+    "similarity": 0.502854,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.229
+  },
+  {
+    "text": "iki metre öne doğru git",
+    "template": "{n} metre öne doğru git",
+    "label": "git:ileri",
+    "slot": 2,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 2
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 2,
+    "intent_margin": 0.037868,
+    "slot_margin": 0.32368,
+    "similarity": 0.523151,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.201
+  },
+  {
+    "text": "üç metre öne doğru git",
+    "template": "{n} metre öne doğru git",
+    "label": "git:ileri",
+    "slot": 3,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 3
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 180,
+    "intent_margin": 0.07747,
+    "slot_margin": 0.023404,
+    "similarity": 0.462506,
+    "reason": "ambiguous numeric slot",
+    "latency_ms": 1.501
+  },
+  {
+    "text": "üç metre öne doğru git",
+    "template": "{n} metre öne doğru git",
+    "label": "git:ileri",
+    "slot": 3,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 3
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 3,
+    "intent_margin": 0.003365,
+    "slot_margin": 0.611666,
+    "similarity": 0.472073,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.361
+  },
+  {
+    "text": "dört metre öne doğru git",
+    "template": "{n} metre öne doğru git",
+    "label": "git:ileri",
+    "slot": 4,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 4
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "git:ileri",
+    "raw_slot": 4,
+    "intent_margin": 0.051382,
+    "slot_margin": 0.575035,
+    "similarity": 0.477843,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.788
+  },
+  {
+    "text": "dört metre öne doğru git",
+    "template": "{n} metre öne doğru git",
+    "label": "git:ileri",
+    "slot": 4,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 4
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 4,
+    "intent_margin": 0.011244,
+    "slot_margin": 0.727186,
+    "similarity": 0.509121,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.414
+  },
+  {
+    "text": "beş metre öne doğru git",
+    "template": "{n} metre öne doğru git",
+    "label": "git:ileri",
+    "slot": 5,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 5
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 90,
+    "intent_margin": 0.056923,
+    "slot_margin": 0.056293,
+    "similarity": 0.46129,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.424
+  },
+  {
+    "text": "beş metre öne doğru git",
+    "template": "{n} metre öne doğru git",
+    "label": "git:ileri",
+    "slot": 5,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 5
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 90,
+    "intent_margin": 0.00067,
+    "slot_margin": 0.037108,
+    "similarity": 0.535678,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.161
+  },
+  {
+    "text": "geri bir metre ilerle",
+    "template": "geri {n} metre ilerle",
+    "label": "git:geri",
+    "slot": 1,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 1
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 2
+    },
+    "raw_label": "git:ileri",
+    "raw_slot": 2,
+    "intent_margin": 0.188689,
+    "slot_margin": 0.345435,
+    "similarity": 0.509252,
+    "reason": "",
+    "latency_ms": 1.214
+  },
+  {
+    "text": "geri bir metre ilerle",
+    "template": "geri {n} metre ilerle",
+    "label": "git:geri",
+    "slot": 1,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 1
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "git:ileri",
+    "raw_slot": 2,
+    "intent_margin": 0.000305,
+    "slot_margin": 0.053624,
+    "similarity": 0.510224,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.069
+  },
+  {
+    "text": "geri iki metre ilerle",
+    "template": "geri {n} metre ilerle",
+    "label": "git:geri",
+    "slot": 2,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 2
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 2
+    },
+    "raw_label": "git:ileri",
+    "raw_slot": 2,
+    "intent_margin": 0.087298,
+    "slot_margin": 0.615078,
+    "similarity": 0.435177,
+    "reason": "",
+    "latency_ms": 1.234
+  },
+  {
+    "text": "geri iki metre ilerle",
+    "template": "geri {n} metre ilerle",
+    "label": "git:geri",
+    "slot": 2,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 2
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "git:geri",
+    "raw_slot": 2,
+    "intent_margin": 0.042975,
+    "slot_margin": 0.485404,
+    "similarity": 0.458714,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.144
+  },
+  {
+    "text": "geri üç metre ilerle",
+    "template": "geri {n} metre ilerle",
+    "label": "git:geri",
+    "slot": 3,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 3
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 2
+    },
+    "raw_label": "git:ileri",
+    "raw_slot": 2,
+    "intent_margin": 0.281067,
+    "slot_margin": 0.123085,
+    "similarity": 0.500556,
+    "reason": "",
+    "latency_ms": 1.24
+  },
+  {
+    "text": "geri üç metre ilerle",
+    "template": "geri {n} metre ilerle",
+    "label": "git:geri",
+    "slot": 3,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 3
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "git:ileri",
+    "raw_slot": 3,
+    "intent_margin": 0.049286,
+    "slot_margin": 0.013962,
+    "similarity": 0.47228,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.981
+  },
+  {
+    "text": "geri dört metre ilerle",
+    "template": "geri {n} metre ilerle",
+    "label": "git:geri",
+    "slot": 4,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 4
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "git:geri",
+    "raw_slot": 4,
+    "intent_margin": 0.064464,
+    "slot_margin": 0.058489,
+    "similarity": 0.402316,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.418
+  },
+  {
+    "text": "geri dört metre ilerle",
+    "template": "geri {n} metre ilerle",
+    "label": "git:geri",
+    "slot": 4,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 4
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 4
+    },
+    "raw_label": "git:geri",
+    "raw_slot": 4,
+    "intent_margin": 0.219388,
+    "slot_margin": 0.275003,
+    "similarity": 0.36465,
+    "reason": "",
+    "latency_ms": 1.129
+  },
+  {
+    "text": "geri beş metre ilerle",
+    "template": "geri {n} metre ilerle",
+    "label": "git:geri",
+    "slot": 5,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 5
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "git:geri",
+    "raw_slot": 2,
+    "intent_margin": 0.010386,
+    "slot_margin": 0.007806,
+    "similarity": 0.41124,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.222
+  },
+  {
+    "text": "geri beş metre ilerle",
+    "template": "geri {n} metre ilerle",
+    "label": "git:geri",
+    "slot": 5,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 5
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 5
+    },
+    "raw_label": "git:geri",
+    "raw_slot": 5,
+    "intent_margin": 0.104963,
+    "slot_margin": 0.085551,
+    "similarity": 0.455236,
+    "reason": "",
+    "latency_ms": 1.097
+  },
+  {
+    "text": "bir metre arkaya doğru git",
+    "template": "{n} metre arkaya doğru git",
+    "label": "git:geri",
+    "slot": 1,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 1
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 1,
+    "intent_margin": 0.03924,
+    "slot_margin": 0.84982,
+    "similarity": 0.535387,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.431
+  },
+  {
+    "text": "bir metre arkaya doğru git",
+    "template": "{n} metre arkaya doğru git",
+    "label": "git:geri",
+    "slot": 1,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 1
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "git:sağ",
+    "raw_slot": 1,
+    "intent_margin": 0.004195,
+    "slot_margin": 0.72429,
+    "similarity": 0.526026,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.384
+  },
+  {
+    "text": "iki metre arkaya doğru git",
+    "template": "{n} metre arkaya doğru git",
+    "label": "git:geri",
+    "slot": 2,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 2
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": -2
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 2,
+    "intent_margin": 0.10826,
+    "slot_margin": 0.339172,
+    "similarity": 0.494174,
+    "reason": "",
+    "latency_ms": 1.299
+  },
+  {
+    "text": "iki metre arkaya doğru git",
+    "template": "{n} metre arkaya doğru git",
+    "label": "git:geri",
+    "slot": 2,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 2
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "git:geri",
+    "raw_slot": 1,
+    "intent_margin": 0.012281,
+    "slot_margin": 0.100762,
+    "similarity": 0.481277,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.174
+  },
+  {
+    "text": "üç metre arkaya doğru git",
+    "template": "{n} metre arkaya doğru git",
+    "label": "git:geri",
+    "slot": 3,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 3
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": -3
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 3,
+    "intent_margin": 0.080788,
+    "slot_margin": 0.323187,
+    "similarity": 0.506688,
+    "reason": "",
+    "latency_ms": 1.257
+  },
+  {
+    "text": "üç metre arkaya doğru git",
+    "template": "{n} metre arkaya doğru git",
+    "label": "git:geri",
+    "slot": 3,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 3
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "git:sağ",
+    "raw_slot": 3,
+    "intent_margin": 0.013667,
+    "slot_margin": 0.360438,
+    "similarity": 0.554763,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.423
+  },
+  {
+    "text": "dört metre arkaya doğru git",
+    "template": "{n} metre arkaya doğru git",
+    "label": "git:geri",
+    "slot": 4,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 4
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": -4
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 4,
+    "intent_margin": 0.110562,
+    "slot_margin": 0.520121,
+    "similarity": 0.478752,
+    "reason": "",
+    "latency_ms": 1.299
+  },
+  {
+    "text": "dört metre arkaya doğru git",
+    "template": "{n} metre arkaya doğru git",
+    "label": "git:geri",
+    "slot": 4,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 4
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 4,
+    "intent_margin": 0.026148,
+    "slot_margin": 0.633185,
+    "similarity": 0.491311,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.295
+  },
+  {
+    "text": "beş metre arkaya doğru git",
+    "template": "{n} metre arkaya doğru git",
+    "label": "git:geri",
+    "slot": 5,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 5
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": -5
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 5,
+    "intent_margin": 0.085413,
+    "slot_margin": 0.583388,
+    "similarity": 0.494864,
+    "reason": "",
+    "latency_ms": 1.657
+  },
+  {
+    "text": "beş metre arkaya doğru git",
+    "template": "{n} metre arkaya doğru git",
+    "label": "git:geri",
+    "slot": 5,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 5
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 5,
+    "intent_margin": 0.01086,
+    "slot_margin": 0.524066,
+    "similarity": 0.523273,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.318
+  },
+  {
+    "text": "sola bir metre ilerle",
+    "template": "sola {n} metre ilerle",
+    "label": "git:sol",
+    "slot": 1,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 1
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 90,
+    "intent_margin": 0.138987,
+    "slot_margin": 0.062794,
+    "similarity": 0.377318,
+    "reason": "ambiguous numeric slot",
+    "latency_ms": 1.145
+  },
+  {
+    "text": "sola bir metre ilerle",
+    "template": "sola {n} metre ilerle",
+    "label": "git:sol",
+    "slot": 1,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 1
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 45
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 45,
+    "intent_margin": 0.169413,
+    "slot_margin": 0.094671,
+    "similarity": 0.415797,
+    "reason": "",
+    "latency_ms": 1.351
+  },
+  {
+    "text": "sola iki metre ilerle",
+    "template": "sola {n} metre ilerle",
+    "label": "git:sol",
+    "slot": 2,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 2
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 180
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 180,
+    "intent_margin": 0.287477,
+    "slot_margin": 0.118951,
+    "similarity": 0.35649,
+    "reason": "",
+    "latency_ms": 1.244
+  },
+  {
+    "text": "sola iki metre ilerle",
+    "template": "sola {n} metre ilerle",
+    "label": "git:sol",
+    "slot": 2,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 2
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 180,
+    "intent_margin": 0.382528,
+    "slot_margin": 0.008178,
+    "similarity": 0.39673,
+    "reason": "ambiguous numeric slot",
+    "latency_ms": 1.116
+  },
+  {
+    "text": "sola üç metre ilerle",
+    "template": "sola {n} metre ilerle",
+    "label": "git:sol",
+    "slot": 3,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 3
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 90,
+    "intent_margin": 0.318406,
+    "slot_margin": 0.067978,
+    "similarity": 0.444773,
+    "reason": "ambiguous numeric slot",
+    "latency_ms": 1.229
+  },
+  {
+    "text": "sola üç metre ilerle",
+    "template": "sola {n} metre ilerle",
+    "label": "git:sol",
+    "slot": 3,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 3
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 45
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 45,
+    "intent_margin": 0.357527,
+    "slot_margin": 0.126667,
+    "similarity": 0.494921,
+    "reason": "",
+    "latency_ms": 1.245
+  },
+  {
+    "text": "sola dört metre ilerle",
+    "template": "sola {n} metre ilerle",
+    "label": "git:sol",
+    "slot": 4,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 4
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 90,
+    "intent_margin": 0.448229,
+    "slot_margin": 0.049374,
+    "similarity": 0.475678,
+    "reason": "ambiguous numeric slot",
+    "latency_ms": 1.194
+  },
+  {
+    "text": "sola dört metre ilerle",
+    "template": "sola {n} metre ilerle",
+    "label": "git:sol",
+    "slot": 4,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 4
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 45
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 45,
+    "intent_margin": 0.507515,
+    "slot_margin": 0.17983,
+    "similarity": 0.514618,
+    "reason": "",
+    "latency_ms": 1.15
+  },
+  {
+    "text": "sola beş metre ilerle",
+    "template": "sola {n} metre ilerle",
+    "label": "git:sol",
+    "slot": 5,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 5
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 90
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 90,
+    "intent_margin": 0.433501,
+    "slot_margin": 0.088368,
+    "similarity": 0.447719,
+    "reason": "",
+    "latency_ms": 1.29
+  },
+  {
+    "text": "sola beş metre ilerle",
+    "template": "sola {n} metre ilerle",
+    "label": "git:sol",
+    "slot": 5,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 5
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 45
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 45,
+    "intent_margin": 0.589358,
+    "slot_margin": 0.119218,
+    "similarity": 0.490754,
+    "reason": "",
+    "latency_ms": 1.068
+  },
+  {
+    "text": "bir metre sol tarafa kay",
+    "template": "{n} metre sol tarafa kay",
+    "label": "git:sol",
+    "slot": 1,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 1
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 1
+    },
+    "raw_label": "git:sol",
+    "raw_slot": 1,
+    "intent_margin": 0.352214,
+    "slot_margin": 0.767926,
+    "similarity": 0.654631,
+    "reason": "",
+    "latency_ms": 1.122
+  },
+  {
+    "text": "bir metre sol tarafa kay",
+    "template": "{n} metre sol tarafa kay",
+    "label": "git:sol",
+    "slot": 1,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 1
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 1
+    },
+    "raw_label": "git:sol",
+    "raw_slot": 1,
+    "intent_margin": 0.254964,
+    "slot_margin": 0.670991,
+    "similarity": 0.631975,
+    "reason": "",
+    "latency_ms": 1.478
+  },
+  {
+    "text": "iki metre sol tarafa kay",
+    "template": "{n} metre sol tarafa kay",
+    "label": "git:sol",
+    "slot": 2,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 2
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 2
+    },
+    "raw_label": "git:sol",
+    "raw_slot": 2,
+    "intent_margin": 0.461436,
+    "slot_margin": 0.773428,
+    "similarity": 0.697695,
+    "reason": "",
+    "latency_ms": 1.216
+  },
+  {
+    "text": "iki metre sol tarafa kay",
+    "template": "{n} metre sol tarafa kay",
+    "label": "git:sol",
+    "slot": 2,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 2
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 2
+    },
+    "raw_label": "git:sol",
+    "raw_slot": 2,
+    "intent_margin": 0.502033,
+    "slot_margin": 0.471501,
+    "similarity": 0.664423,
+    "reason": "",
+    "latency_ms": 1.26
+  },
+  {
+    "text": "üç metre sol tarafa kay",
+    "template": "{n} metre sol tarafa kay",
+    "label": "git:sol",
+    "slot": 3,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 3
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 3
+    },
+    "raw_label": "git:sol",
+    "raw_slot": 3,
+    "intent_margin": 0.355973,
+    "slot_margin": 0.699892,
+    "similarity": 0.656011,
+    "reason": "",
+    "latency_ms": 1.239
+  },
+  {
+    "text": "üç metre sol tarafa kay",
+    "template": "{n} metre sol tarafa kay",
+    "label": "git:sol",
+    "slot": 3,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 3
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 3
+    },
+    "raw_label": "git:sol",
+    "raw_slot": 3,
+    "intent_margin": 0.314567,
+    "slot_margin": 0.804269,
+    "similarity": 0.661807,
+    "reason": "",
+    "latency_ms": 1.085
+  },
+  {
+    "text": "dört metre sol tarafa kay",
+    "template": "{n} metre sol tarafa kay",
+    "label": "git:sol",
+    "slot": 4,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 4
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 4
+    },
+    "raw_label": "git:sol",
+    "raw_slot": 4,
+    "intent_margin": 0.454674,
+    "slot_margin": 0.641013,
+    "similarity": 0.67574,
+    "reason": "",
+    "latency_ms": 1.173
+  },
+  {
+    "text": "dört metre sol tarafa kay",
+    "template": "{n} metre sol tarafa kay",
+    "label": "git:sol",
+    "slot": 4,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 4
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 4
+    },
+    "raw_label": "git:sol",
+    "raw_slot": 4,
+    "intent_margin": 0.478869,
+    "slot_margin": 0.685447,
+    "similarity": 0.661298,
+    "reason": "",
+    "latency_ms": 1.219
+  },
+  {
+    "text": "beş metre sol tarafa kay",
+    "template": "{n} metre sol tarafa kay",
+    "label": "git:sol",
+    "slot": 5,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 5
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 5
+    },
+    "raw_label": "git:sol",
+    "raw_slot": 5,
+    "intent_margin": 0.383293,
+    "slot_margin": 0.811622,
+    "similarity": 0.649392,
+    "reason": "",
+    "latency_ms": 1.138
+  },
+  {
+    "text": "beş metre sol tarafa kay",
+    "template": "{n} metre sol tarafa kay",
+    "label": "git:sol",
+    "slot": 5,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 5
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 5
+    },
+    "raw_label": "git:sol",
+    "raw_slot": 5,
+    "intent_margin": 0.386681,
+    "slot_margin": 0.874135,
+    "similarity": 0.658859,
+    "reason": "",
+    "latency_ms": 1.041
+  },
+  {
+    "text": "sağa bir metre ilerle",
+    "template": "sağa {n} metre ilerle",
+    "label": "git:sağ",
+    "slot": 1,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 1
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "git:sağ",
+    "raw_slot": 2,
+    "intent_margin": 0.044439,
+    "slot_margin": 0.015634,
+    "similarity": 0.391786,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.056
+  },
+  {
+    "text": "sağa bir metre ilerle",
+    "template": "sağa {n} metre ilerle",
+    "label": "git:sağ",
+    "slot": 1,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 1
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "dön:sağ",
+    "raw_slot": 90,
+    "intent_margin": 0.096865,
+    "slot_margin": 0.011902,
+    "similarity": 0.426772,
+    "reason": "ambiguous numeric slot",
+    "latency_ms": 0.987
+  },
+  {
+    "text": "sağa iki metre ilerle",
+    "template": "sağa {n} metre ilerle",
+    "label": "git:sağ",
+    "slot": 2,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 2
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 180
+    },
+    "raw_label": "dön:sağ",
+    "raw_slot": 180,
+    "intent_margin": 0.100563,
+    "slot_margin": 0.125729,
+    "similarity": 0.369885,
+    "reason": "",
+    "latency_ms": 1.052
+  },
+  {
+    "text": "sağa iki metre ilerle",
+    "template": "sağa {n} metre ilerle",
+    "label": "git:sağ",
+    "slot": 2,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 2
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 180
+    },
+    "raw_label": "dön:sağ",
+    "raw_slot": 180,
+    "intent_margin": 0.098282,
+    "slot_margin": 0.07989,
+    "similarity": 0.406946,
+    "reason": "",
+    "latency_ms": 0.962
+  },
+  {
+    "text": "sağa üç metre ilerle",
+    "template": "sağa {n} metre ilerle",
+    "label": "git:sağ",
+    "slot": 3,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 3
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 180
+    },
+    "raw_label": "dön:sağ",
+    "raw_slot": 180,
+    "intent_margin": 0.267872,
+    "slot_margin": 0.127585,
+    "similarity": 0.431275,
+    "reason": "",
+    "latency_ms": 1.095
+  },
+  {
+    "text": "sağa üç metre ilerle",
+    "template": "sağa {n} metre ilerle",
+    "label": "git:sağ",
+    "slot": 3,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 3
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 180
+    },
+    "raw_label": "dön:sağ",
+    "raw_slot": 180,
+    "intent_margin": 0.337964,
+    "slot_margin": 0.191298,
+    "similarity": 0.472373,
+    "reason": "",
+    "latency_ms": 0.945
+  },
+  {
+    "text": "sağa dört metre ilerle",
+    "template": "sağa {n} metre ilerle",
+    "label": "git:sağ",
+    "slot": 4,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 4
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "dön:sağ",
+    "raw_slot": 90,
+    "intent_margin": 0.156032,
+    "slot_margin": 0.012944,
+    "similarity": 0.418443,
+    "reason": "ambiguous numeric slot",
+    "latency_ms": 1.114
+  },
+  {
+    "text": "sağa dört metre ilerle",
+    "template": "sağa {n} metre ilerle",
+    "label": "git:sağ",
+    "slot": 4,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 4
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 45
+    },
+    "raw_label": "dön:sağ",
+    "raw_slot": 45,
+    "intent_margin": 0.256514,
+    "slot_margin": 0.223865,
+    "similarity": 0.522433,
+    "reason": "",
+    "latency_ms": 0.945
+  },
+  {
+    "text": "sağa beş metre ilerle",
+    "template": "sağa {n} metre ilerle",
+    "label": "git:sağ",
+    "slot": 5,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 5
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 90
+    },
+    "raw_label": "dön:sağ",
+    "raw_slot": 90,
+    "intent_margin": 0.16456,
+    "slot_margin": 0.139961,
+    "similarity": 0.41735,
+    "reason": "",
+    "latency_ms": 1.014
+  },
+  {
+    "text": "sağa beş metre ilerle",
+    "template": "sağa {n} metre ilerle",
+    "label": "git:sağ",
+    "slot": 5,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 5
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 45
+    },
+    "raw_label": "dön:sağ",
+    "raw_slot": 45,
+    "intent_margin": 0.140114,
+    "slot_margin": 0.086213,
+    "similarity": 0.481699,
+    "reason": "",
+    "latency_ms": 0.928
+  },
+  {
+    "text": "bir metre sağ tarafa kay",
+    "template": "{n} metre sağ tarafa kay",
+    "label": "git:sağ",
+    "slot": 1,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 1
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 1
+    },
+    "raw_label": "git:sağ",
+    "raw_slot": 1,
+    "intent_margin": 0.656292,
+    "slot_margin": 0.626835,
+    "similarity": 0.645861,
+    "reason": "",
+    "latency_ms": 1.196
+  },
+  {
+    "text": "bir metre sağ tarafa kay",
+    "template": "{n} metre sağ tarafa kay",
+    "label": "git:sağ",
+    "slot": 1,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 1
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 1
+    },
+    "raw_label": "git:sağ",
+    "raw_slot": 1,
+    "intent_margin": 0.659278,
+    "slot_margin": 0.496622,
+    "similarity": 0.634892,
+    "reason": "",
+    "latency_ms": 1.254
+  },
+  {
+    "text": "iki metre sağ tarafa kay",
+    "template": "{n} metre sağ tarafa kay",
+    "label": "git:sağ",
+    "slot": 2,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 2
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 2
+    },
+    "raw_label": "git:sağ",
+    "raw_slot": 2,
+    "intent_margin": 0.658295,
+    "slot_margin": 0.673326,
+    "similarity": 0.688906,
+    "reason": "",
+    "latency_ms": 1.165
+  },
+  {
+    "text": "iki metre sağ tarafa kay",
+    "template": "{n} metre sağ tarafa kay",
+    "label": "git:sağ",
+    "slot": 2,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 2
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 2
+    },
+    "raw_label": "git:sağ",
+    "raw_slot": 2,
+    "intent_margin": 0.706703,
+    "slot_margin": 0.441615,
+    "similarity": 0.676722,
+    "reason": "",
+    "latency_ms": 1.134
+  },
+  {
+    "text": "üç metre sağ tarafa kay",
+    "template": "{n} metre sağ tarafa kay",
+    "label": "git:sağ",
+    "slot": 3,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 3
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 3
+    },
+    "raw_label": "git:sağ",
+    "raw_slot": 3,
+    "intent_margin": 0.67283,
+    "slot_margin": 0.658682,
+    "similarity": 0.648136,
+    "reason": "",
+    "latency_ms": 1.166
+  },
+  {
+    "text": "üç metre sağ tarafa kay",
+    "template": "{n} metre sağ tarafa kay",
+    "label": "git:sağ",
+    "slot": 3,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 3
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 3
+    },
+    "raw_label": "git:sağ",
+    "raw_slot": 3,
+    "intent_margin": 0.647376,
+    "slot_margin": 0.657245,
+    "similarity": 0.638982,
+    "reason": "",
+    "latency_ms": 1.192
+  },
+  {
+    "text": "dört metre sağ tarafa kay",
+    "template": "{n} metre sağ tarafa kay",
+    "label": "git:sağ",
+    "slot": 4,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 4
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 4
+    },
+    "raw_label": "git:sağ",
+    "raw_slot": 4,
+    "intent_margin": 0.698482,
+    "slot_margin": 0.678106,
+    "similarity": 0.663921,
+    "reason": "",
+    "latency_ms": 1.31
+  },
+  {
+    "text": "dört metre sağ tarafa kay",
+    "template": "{n} metre sağ tarafa kay",
+    "label": "git:sağ",
+    "slot": 4,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 4
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 4
+    },
+    "raw_label": "git:sağ",
+    "raw_slot": 4,
+    "intent_margin": 0.581753,
+    "slot_margin": 0.806295,
+    "similarity": 0.678084,
+    "reason": "",
+    "latency_ms": 1.081
+  },
+  {
+    "text": "beş metre sağ tarafa kay",
+    "template": "{n} metre sağ tarafa kay",
+    "label": "git:sağ",
+    "slot": 5,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 5
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 5
+    },
+    "raw_label": "git:sağ",
+    "raw_slot": 5,
+    "intent_margin": 0.661777,
+    "slot_margin": 0.775675,
+    "similarity": 0.647512,
+    "reason": "",
+    "latency_ms": 1.156
+  },
+  {
+    "text": "beş metre sağ tarafa kay",
+    "template": "{n} metre sağ tarafa kay",
+    "label": "git:sağ",
+    "slot": 5,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 5
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 5
+    },
+    "raw_label": "git:sağ",
+    "raw_slot": 5,
+    "intent_margin": 0.637826,
+    "slot_margin": 0.744425,
+    "similarity": 0.63731,
+    "reason": "",
+    "latency_ms": 1.039
+  },
+  {
+    "text": "yukarıya bir metre çık",
+    "template": "yukarıya {n} metre çık",
+    "label": "irtifa:artır",
+    "slot": 1,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": 1
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 2,
+    "intent_margin": 0.628531,
+    "slot_margin": 0.016092,
+    "similarity": 0.671285,
+    "reason": "ambiguous numeric slot",
+    "latency_ms": 1.08
+  },
+  {
+    "text": "yukarıya bir metre çık",
+    "template": "yukarıya {n} metre çık",
+    "label": "irtifa:artır",
+    "slot": 1,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": 1
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": 1
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 1,
+    "intent_margin": 0.83181,
+    "slot_margin": 0.241137,
+    "similarity": 0.694089,
+    "reason": "",
+    "latency_ms": 1.106
+  },
+  {
+    "text": "yukarıya iki metre çık",
+    "template": "yukarıya {n} metre çık",
+    "label": "irtifa:artır",
+    "slot": 2,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": 2
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": 2
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 2,
+    "intent_margin": 0.521008,
+    "slot_margin": 0.847876,
+    "similarity": 0.632496,
+    "reason": "",
+    "latency_ms": 1.061
+  },
+  {
+    "text": "yukarıya iki metre çık",
+    "template": "yukarıya {n} metre çık",
+    "label": "irtifa:artır",
+    "slot": 2,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": 2
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": 2
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 2,
+    "intent_margin": 0.756784,
+    "slot_margin": 0.564059,
+    "similarity": 0.710224,
+    "reason": "",
+    "latency_ms": 1.119
+  },
+  {
+    "text": "yukarıya üç metre çık",
+    "template": "yukarıya {n} metre çık",
+    "label": "irtifa:artır",
+    "slot": 3,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": 3
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": 3
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 3,
+    "intent_margin": 0.713381,
+    "slot_margin": 0.19479,
+    "similarity": 0.702894,
+    "reason": "",
+    "latency_ms": 1.192
+  },
+  {
+    "text": "yukarıya üç metre çık",
+    "template": "yukarıya {n} metre çık",
+    "label": "irtifa:artır",
+    "slot": 3,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": 3
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": 3
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 3,
+    "intent_margin": 0.869602,
+    "slot_margin": 0.302572,
+    "similarity": 0.724967,
+    "reason": "",
+    "latency_ms": 1.217
+  },
+  {
+    "text": "yukarıya dört metre çık",
+    "template": "yukarıya {n} metre çık",
+    "label": "irtifa:artır",
+    "slot": 4,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": 4
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": 4
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 4,
+    "intent_margin": 0.34734,
+    "slot_margin": 0.62513,
+    "similarity": 0.618126,
+    "reason": "",
+    "latency_ms": 1.103
+  },
+  {
+    "text": "yukarıya dört metre çık",
+    "template": "yukarıya {n} metre çık",
+    "label": "irtifa:artır",
+    "slot": 4,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": 4
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": 4
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 4,
+    "intent_margin": 0.616294,
+    "slot_margin": 0.777193,
+    "similarity": 0.753223,
+    "reason": "",
+    "latency_ms": 1.319
+  },
+  {
+    "text": "yukarıya beş metre çık",
+    "template": "yukarıya {n} metre çık",
+    "label": "irtifa:artır",
+    "slot": 5,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": 5
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": 5
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 5,
+    "intent_margin": 0.313021,
+    "slot_margin": 0.576722,
+    "similarity": 0.574271,
+    "reason": "",
+    "latency_ms": 1.18
+  },
+  {
+    "text": "yukarıya beş metre çık",
+    "template": "yukarıya {n} metre çık",
+    "label": "irtifa:artır",
+    "slot": 5,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": 5
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": 5
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 5,
+    "intent_margin": 0.612874,
+    "slot_margin": 0.559433,
+    "similarity": 0.702115,
+    "reason": "",
+    "latency_ms": 1.09
+  },
+  {
+    "text": "bir metre daha yüksel",
+    "template": "{n} metre daha yüksel",
+    "label": "irtifa:artır",
+    "slot": 1,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": 1
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 1,
+    "intent_margin": 0.041591,
+    "slot_margin": 0.466804,
+    "similarity": 0.35046,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.109
+  },
+  {
+    "text": "bir metre daha yüksel",
+    "template": "{n} metre daha yüksel",
+    "label": "irtifa:artır",
+    "slot": 1,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": 1
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "git:geri",
+    "raw_slot": 1,
+    "intent_margin": 0.028677,
+    "slot_margin": 0.358151,
+    "similarity": 0.404086,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.027
+  },
+  {
+    "text": "iki metre daha yüksel",
+    "template": "{n} metre daha yüksel",
+    "label": "irtifa:artır",
+    "slot": 2,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": 2
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 2
+    },
+    "raw_label": "git:geri",
+    "raw_slot": 2,
+    "intent_margin": 0.075776,
+    "slot_margin": 0.588877,
+    "similarity": 0.375603,
+    "reason": "",
+    "latency_ms": 1.121
+  },
+  {
+    "text": "iki metre daha yüksel",
+    "template": "{n} metre daha yüksel",
+    "label": "irtifa:artır",
+    "slot": 2,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": 2
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 2
+    },
+    "raw_label": "git:geri",
+    "raw_slot": 2,
+    "intent_margin": 0.121664,
+    "slot_margin": 0.477191,
+    "similarity": 0.420387,
+    "reason": "",
+    "latency_ms": 1.05
+  },
+  {
+    "text": "üç metre daha yüksel",
+    "template": "{n} metre daha yüksel",
+    "label": "irtifa:artır",
+    "slot": 3,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": 3
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 3
+    },
+    "raw_label": "git:geri",
+    "raw_slot": 3,
+    "intent_margin": 0.094859,
+    "slot_margin": 0.52301,
+    "similarity": 0.344368,
+    "reason": "",
+    "latency_ms": 1.079
+  },
+  {
+    "text": "üç metre daha yüksel",
+    "template": "{n} metre daha yüksel",
+    "label": "irtifa:artır",
+    "slot": 3,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": 3
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 3
+    },
+    "raw_label": "git:geri",
+    "raw_slot": 3,
+    "intent_margin": 0.109838,
+    "slot_margin": 0.597501,
+    "similarity": 0.412157,
+    "reason": "",
+    "latency_ms": 0.97
+  },
+  {
+    "text": "dört metre daha yüksel",
+    "template": "{n} metre daha yüksel",
+    "label": "irtifa:artır",
+    "slot": 4,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": 4
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "git:geri",
+    "raw_slot": 4,
+    "intent_margin": 0.046758,
+    "slot_margin": 0.621196,
+    "similarity": 0.377391,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.109
+  },
+  {
+    "text": "dört metre daha yüksel",
+    "template": "{n} metre daha yüksel",
+    "label": "irtifa:artır",
+    "slot": 4,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": 4
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 4
+    },
+    "raw_label": "git:geri",
+    "raw_slot": 4,
+    "intent_margin": 0.074124,
+    "slot_margin": 0.822243,
+    "similarity": 0.431071,
+    "reason": "",
+    "latency_ms": 1.068
+  },
+  {
+    "text": "beş metre daha yüksel",
+    "template": "{n} metre daha yüksel",
+    "label": "irtifa:artır",
+    "slot": 5,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": 5
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 5
+    },
+    "raw_label": "git:geri",
+    "raw_slot": 5,
+    "intent_margin": 0.106906,
+    "slot_margin": 0.751914,
+    "similarity": 0.358349,
+    "reason": "",
+    "latency_ms": 1.31
+  },
+  {
+    "text": "beş metre daha yüksel",
+    "template": "{n} metre daha yüksel",
+    "label": "irtifa:artır",
+    "slot": 5,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": 5
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 5
+    },
+    "raw_label": "git:geri",
+    "raw_slot": 5,
+    "intent_margin": 0.095044,
+    "slot_margin": 0.639886,
+    "similarity": 0.38209,
+    "reason": "",
+    "latency_ms": 1.182
+  },
+  {
+    "text": "aşağıya bir metre in",
+    "template": "aşağıya {n} metre in",
+    "label": "irtifa:azalt",
+    "slot": 1,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": -1
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": -2
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 2,
+    "intent_margin": 0.511548,
+    "slot_margin": 0.248161,
+    "similarity": 0.591549,
+    "reason": "",
+    "latency_ms": 1.129
+  },
+  {
+    "text": "aşağıya bir metre in",
+    "template": "aşağıya {n} metre in",
+    "label": "irtifa:azalt",
+    "slot": 1,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": -1
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 2,
+    "intent_margin": 0.57536,
+    "slot_margin": 0.051538,
+    "similarity": 0.662968,
+    "reason": "ambiguous numeric slot",
+    "latency_ms": 1.049
+  },
+  {
+    "text": "aşağıya iki metre in",
+    "template": "aşağıya {n} metre in",
+    "label": "irtifa:azalt",
+    "slot": 2,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": -2
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": -2
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 2,
+    "intent_margin": 0.55616,
+    "slot_margin": 0.575788,
+    "similarity": 0.673317,
+    "reason": "",
+    "latency_ms": 1.105
+  },
+  {
+    "text": "aşağıya iki metre in",
+    "template": "aşağıya {n} metre in",
+    "label": "irtifa:azalt",
+    "slot": 2,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": -2
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": -2
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 2,
+    "intent_margin": 0.490934,
+    "slot_margin": 0.420898,
+    "similarity": 0.624466,
+    "reason": "",
+    "latency_ms": 1.09
+  },
+  {
+    "text": "aşağıya üç metre in",
+    "template": "aşağıya {n} metre in",
+    "label": "irtifa:azalt",
+    "slot": 3,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": -3
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": -4
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 4,
+    "intent_margin": 0.560504,
+    "slot_margin": 0.077893,
+    "similarity": 0.655279,
+    "reason": "",
+    "latency_ms": 1.29
+  },
+  {
+    "text": "aşağıya üç metre in",
+    "template": "aşağıya {n} metre in",
+    "label": "irtifa:azalt",
+    "slot": 3,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": -3
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": -3
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 3,
+    "intent_margin": 0.670933,
+    "slot_margin": 0.125891,
+    "similarity": 0.733142,
+    "reason": "",
+    "latency_ms": 1.348
+  },
+  {
+    "text": "aşağıya dört metre in",
+    "template": "aşağıya {n} metre in",
+    "label": "irtifa:azalt",
+    "slot": 4,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": -4
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": -4
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 4,
+    "intent_margin": 0.32655,
+    "slot_margin": 0.446291,
+    "similarity": 0.677143,
+    "reason": "",
+    "latency_ms": 1.435
+  },
+  {
+    "text": "aşağıya dört metre in",
+    "template": "aşağıya {n} metre in",
+    "label": "irtifa:azalt",
+    "slot": 4,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": -4
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": -4
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 4,
+    "intent_margin": 0.418242,
+    "slot_margin": 0.547083,
+    "similarity": 0.766555,
+    "reason": "",
+    "latency_ms": 1.144
+  },
+  {
+    "text": "aşağıya beş metre in",
+    "template": "aşağıya {n} metre in",
+    "label": "irtifa:azalt",
+    "slot": 5,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": -5
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": -5
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 5,
+    "intent_margin": 0.447193,
+    "slot_margin": 0.398046,
+    "similarity": 0.632133,
+    "reason": "",
+    "latency_ms": 1.199
+  },
+  {
+    "text": "aşağıya beş metre in",
+    "template": "aşağıya {n} metre in",
+    "label": "irtifa:azalt",
+    "slot": 5,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": -5
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": -5
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 5,
+    "intent_margin": 0.453021,
+    "slot_margin": 0.528611,
+    "similarity": 0.62571,
+    "reason": "",
+    "latency_ms": 1.152
+  },
+  {
+    "text": "bir metre daha alçal",
+    "template": "{n} metre daha alçal",
+    "label": "irtifa:azalt",
+    "slot": 1,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": -1
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": -1
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 1,
+    "intent_margin": 0.205959,
+    "slot_margin": 0.475708,
+    "similarity": 0.431443,
+    "reason": "",
+    "latency_ms": 1.213
+  },
+  {
+    "text": "bir metre daha alçal",
+    "template": "{n} metre daha alçal",
+    "label": "irtifa:azalt",
+    "slot": 1,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": -1
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": -1
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 1,
+    "intent_margin": 0.268804,
+    "slot_margin": 0.437914,
+    "similarity": 0.481433,
+    "reason": "",
+    "latency_ms": 1.306
+  },
+  {
+    "text": "iki metre daha alçal",
+    "template": "{n} metre daha alçal",
+    "label": "irtifa:azalt",
+    "slot": 2,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": -2
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": -2
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 2,
+    "intent_margin": 0.234664,
+    "slot_margin": 0.634965,
+    "similarity": 0.48685,
+    "reason": "",
+    "latency_ms": 1.155
+  },
+  {
+    "text": "iki metre daha alçal",
+    "template": "{n} metre daha alçal",
+    "label": "irtifa:azalt",
+    "slot": 2,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": -2
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": -2
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 2,
+    "intent_margin": 0.253325,
+    "slot_margin": 0.60109,
+    "similarity": 0.480394,
+    "reason": "",
+    "latency_ms": 1.062
+  },
+  {
+    "text": "üç metre daha alçal",
+    "template": "{n} metre daha alçal",
+    "label": "irtifa:azalt",
+    "slot": 3,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": -3
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": -3
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 3,
+    "intent_margin": 0.156627,
+    "slot_margin": 0.475776,
+    "similarity": 0.447628,
+    "reason": "",
+    "latency_ms": 1.091
+  },
+  {
+    "text": "üç metre daha alçal",
+    "template": "{n} metre daha alçal",
+    "label": "irtifa:azalt",
+    "slot": 3,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": -3
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": -3
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 3,
+    "intent_margin": 0.23212,
+    "slot_margin": 0.518607,
+    "similarity": 0.445604,
+    "reason": "",
+    "latency_ms": 1.034
+  },
+  {
+    "text": "dört metre daha alçal",
+    "template": "{n} metre daha alçal",
+    "label": "irtifa:azalt",
+    "slot": 4,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": -4
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": -4
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 4,
+    "intent_margin": 0.262801,
+    "slot_margin": 0.722073,
+    "similarity": 0.474675,
+    "reason": "",
+    "latency_ms": 1.13
+  },
+  {
+    "text": "dört metre daha alçal",
+    "template": "{n} metre daha alçal",
+    "label": "irtifa:azalt",
+    "slot": 4,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": -4
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": -4
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 4,
+    "intent_margin": 0.306925,
+    "slot_margin": 0.845641,
+    "similarity": 0.475185,
+    "reason": "",
+    "latency_ms": 1.053
+  },
+  {
+    "text": "beş metre daha alçal",
+    "template": "{n} metre daha alçal",
+    "label": "irtifa:azalt",
+    "slot": 5,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": -5
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": -5
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 5,
+    "intent_margin": 0.149333,
+    "slot_margin": 0.697661,
+    "similarity": 0.455488,
+    "reason": "",
+    "latency_ms": 1.158
+  },
+  {
+    "text": "beş metre daha alçal",
+    "template": "{n} metre daha alçal",
+    "label": "irtifa:azalt",
+    "slot": 5,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": -5
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": -5
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 5,
+    "intent_margin": 0.189372,
+    "slot_margin": 0.581446,
+    "similarity": 0.458061,
+    "reason": "",
+    "latency_ms": 1.042
+  },
+  {
+    "text": "otuz derece sağa doğru dön",
+    "template": "{n} derece sağa doğru dön",
+    "label": "dön:sağ",
+    "slot": 30,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 30
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 30,
+    "intent_margin": 0.305393,
+    "slot_margin": 0.061158,
+    "similarity": 0.410245,
+    "reason": "ambiguous numeric slot",
+    "latency_ms": 1.628
+  },
+  {
+    "text": "otuz derece sağa doğru dön",
+    "template": "{n} derece sağa doğru dön",
+    "label": "dön:sağ",
+    "slot": 30,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 30
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 30
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 30,
+    "intent_margin": 0.462817,
+    "slot_margin": 0.149665,
+    "similarity": 0.418249,
+    "reason": "",
+    "latency_ms": 1.257
+  },
+  {
+    "text": "kırk beş derece sağa doğru dön",
+    "template": "{n} derece sağa doğru dön",
+    "label": "dön:sağ",
+    "slot": 45,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 45
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 45
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 45,
+    "intent_margin": 0.300359,
+    "slot_margin": 0.226792,
+    "similarity": 0.528867,
+    "reason": "",
+    "latency_ms": 1.438
+  },
+  {
+    "text": "kırk beş derece sağa doğru dön",
+    "template": "{n} derece sağa doğru dön",
+    "label": "dön:sağ",
+    "slot": 45,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 45
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 45
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 45,
+    "intent_margin": 0.441158,
+    "slot_margin": 0.407242,
+    "similarity": 0.573541,
+    "reason": "",
+    "latency_ms": 1.316
+  },
+  {
+    "text": "doksan derece sağa doğru dön",
+    "template": "{n} derece sağa doğru dön",
+    "label": "dön:sağ",
+    "slot": 90,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 90
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 90
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 90,
+    "intent_margin": 0.312597,
+    "slot_margin": 0.619176,
+    "similarity": 0.528127,
+    "reason": "",
+    "latency_ms": 1.243
+  },
+  {
+    "text": "doksan derece sağa doğru dön",
+    "template": "{n} derece sağa doğru dön",
+    "label": "dön:sağ",
+    "slot": 90,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 90
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 90
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 90,
+    "intent_margin": 0.433746,
+    "slot_margin": 0.529624,
+    "similarity": 0.531282,
+    "reason": "",
+    "latency_ms": 1.141
+  },
+  {
+    "text": "yüz seksen derece sağa doğru dön",
+    "template": "{n} derece sağa doğru dön",
+    "label": "dön:sağ",
+    "slot": 180,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 180
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 180
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 180,
+    "intent_margin": 0.131128,
+    "slot_margin": 0.30384,
+    "similarity": 0.475046,
+    "reason": "",
+    "latency_ms": 1.395
+  },
+  {
+    "text": "yüz seksen derece sağa doğru dön",
+    "template": "{n} derece sağa doğru dön",
+    "label": "dön:sağ",
+    "slot": 180,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 180
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 180
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 180,
+    "intent_margin": 0.263581,
+    "slot_margin": 0.420669,
+    "similarity": 0.503327,
+    "reason": "",
+    "latency_ms": 1.315
+  },
+  {
+    "text": "sağa otuz derece çevir",
+    "template": "sağa {n} derece çevir",
+    "label": "dön:sağ",
+    "slot": 30,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 30
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "dön:sağ",
+    "raw_slot": 90,
+    "intent_margin": 0.371455,
+    "slot_margin": 0.036822,
+    "similarity": 0.433226,
+    "reason": "ambiguous numeric slot",
+    "latency_ms": 1.159
+  },
+  {
+    "text": "sağa otuz derece çevir",
+    "template": "sağa {n} derece çevir",
+    "label": "dön:sağ",
+    "slot": 30,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 30
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "dön:sağ",
+    "raw_slot": 45,
+    "intent_margin": 0.327708,
+    "slot_margin": 0.004717,
+    "similarity": 0.417962,
+    "reason": "ambiguous numeric slot",
+    "latency_ms": 1.248
+  },
+  {
+    "text": "sağa kırk beş derece çevir",
+    "template": "sağa {n} derece çevir",
+    "label": "dön:sağ",
+    "slot": 45,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 45
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "dön:sağ",
+    "raw_slot": 45,
+    "intent_margin": 0.486857,
+    "slot_margin": 0.056283,
+    "similarity": 0.468385,
+    "reason": "ambiguous numeric slot",
+    "latency_ms": 1.519
+  },
+  {
+    "text": "sağa kırk beş derece çevir",
+    "template": "sağa {n} derece çevir",
+    "label": "dön:sağ",
+    "slot": 45,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 45
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 45
+    },
+    "raw_label": "dön:sağ",
+    "raw_slot": 45,
+    "intent_margin": 0.331726,
+    "slot_margin": 0.211905,
+    "similarity": 0.441087,
+    "reason": "",
+    "latency_ms": 1.192
+  },
+  {
+    "text": "sağa doksan derece çevir",
+    "template": "sağa {n} derece çevir",
+    "label": "dön:sağ",
+    "slot": 90,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 90
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "dön:sağ",
+    "raw_slot": 90,
+    "intent_margin": 0.622588,
+    "slot_margin": 0.066529,
+    "similarity": 0.456583,
+    "reason": "ambiguous numeric slot",
+    "latency_ms": 1.163
+  },
+  {
+    "text": "sağa doksan derece çevir",
+    "template": "sağa {n} derece çevir",
+    "label": "dön:sağ",
+    "slot": 90,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 90
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 45
+    },
+    "raw_label": "dön:sağ",
+    "raw_slot": 45,
+    "intent_margin": 0.70717,
+    "slot_margin": 0.185762,
+    "similarity": 0.451778,
+    "reason": "",
+    "latency_ms": 1.059
+  },
+  {
+    "text": "sağa yüz seksen derece çevir",
+    "template": "sağa {n} derece çevir",
+    "label": "dön:sağ",
+    "slot": 180,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 180
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 180
+    },
+    "raw_label": "dön:sağ",
+    "raw_slot": 180,
+    "intent_margin": 0.350944,
+    "slot_margin": 0.354073,
+    "similarity": 0.52419,
+    "reason": "",
+    "latency_ms": 1.235
+  },
+  {
+    "text": "sağa yüz seksen derece çevir",
+    "template": "sağa {n} derece çevir",
+    "label": "dön:sağ",
+    "slot": 180,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 180
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 180
+    },
+    "raw_label": "dön:sağ",
+    "raw_slot": 180,
+    "intent_margin": 0.362659,
+    "slot_margin": 0.100773,
+    "similarity": 0.450378,
+    "reason": "",
+    "latency_ms": 1.172
+  },
+  {
+    "text": "otuz derece sola doğru dön",
+    "template": "{n} derece sola doğru dön",
+    "label": "dön:sol",
+    "slot": 30,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 30
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 30
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 30,
+    "intent_margin": 0.583993,
+    "slot_margin": 0.151684,
+    "similarity": 0.421152,
+    "reason": "",
+    "latency_ms": 1.232
+  },
+  {
+    "text": "otuz derece sola doğru dön",
+    "template": "{n} derece sola doğru dön",
+    "label": "dön:sol",
+    "slot": 30,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 30
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 30
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 30,
+    "intent_margin": 0.647091,
+    "slot_margin": 0.28535,
+    "similarity": 0.432381,
+    "reason": "",
+    "latency_ms": 1.052
+  },
+  {
+    "text": "kırk beş derece sola doğru dön",
+    "template": "{n} derece sola doğru dön",
+    "label": "dön:sol",
+    "slot": 45,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 45
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 45
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 45,
+    "intent_margin": 0.589856,
+    "slot_margin": 0.261317,
+    "similarity": 0.553816,
+    "reason": "",
+    "latency_ms": 1.252
+  },
+  {
+    "text": "kırk beş derece sola doğru dön",
+    "template": "{n} derece sola doğru dön",
+    "label": "dön:sol",
+    "slot": 45,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 45
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 45
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 45,
+    "intent_margin": 0.596866,
+    "slot_margin": 0.298357,
+    "similarity": 0.54751,
+    "reason": "",
+    "latency_ms": 1.124
+  },
+  {
+    "text": "doksan derece sola doğru dön",
+    "template": "{n} derece sola doğru dön",
+    "label": "dön:sol",
+    "slot": 90,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 90
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 90
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 90,
+    "intent_margin": 0.561421,
+    "slot_margin": 0.348105,
+    "similarity": 0.480019,
+    "reason": "",
+    "latency_ms": 1.348
+  },
+  {
+    "text": "doksan derece sola doğru dön",
+    "template": "{n} derece sola doğru dön",
+    "label": "dön:sol",
+    "slot": 90,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 90
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 90
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 90,
+    "intent_margin": 0.641031,
+    "slot_margin": 0.250225,
+    "similarity": 0.493382,
+    "reason": "",
+    "latency_ms": 1.25
+  },
+  {
+    "text": "yüz seksen derece sola doğru dön",
+    "template": "{n} derece sola doğru dön",
+    "label": "dön:sol",
+    "slot": 180,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 180
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 180
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 180,
+    "intent_margin": 0.450794,
+    "slot_margin": 0.22964,
+    "similarity": 0.503978,
+    "reason": "",
+    "latency_ms": 1.458
+  },
+  {
+    "text": "yüz seksen derece sola doğru dön",
+    "template": "{n} derece sola doğru dön",
+    "label": "dön:sol",
+    "slot": 180,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 180
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 180
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 180,
+    "intent_margin": 0.548586,
+    "slot_margin": 0.349515,
+    "similarity": 0.536709,
+    "reason": "",
+    "latency_ms": 1.249
+  },
+  {
+    "text": "sola otuz derece çevir",
+    "template": "sola {n} derece çevir",
+    "label": "dön:sol",
+    "slot": 30,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 30
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 90,
+    "intent_margin": 0.147175,
+    "slot_margin": 0.069593,
+    "similarity": 0.443741,
+    "reason": "ambiguous numeric slot",
+    "latency_ms": 1.149
+  },
+  {
+    "text": "sola otuz derece çevir",
+    "template": "sola {n} derece çevir",
+    "label": "dön:sol",
+    "slot": 30,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 30
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 45,
+    "intent_margin": 0.150202,
+    "slot_margin": 0.019769,
+    "similarity": 0.438358,
+    "reason": "ambiguous numeric slot",
+    "latency_ms": 1.059
+  },
+  {
+    "text": "sola kırk beş derece çevir",
+    "template": "sola {n} derece çevir",
+    "label": "dön:sol",
+    "slot": 45,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 45
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 45
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 45,
+    "intent_margin": 0.567458,
+    "slot_margin": 0.082776,
+    "similarity": 0.482793,
+    "reason": "",
+    "latency_ms": 1.22
+  },
+  {
+    "text": "sola kırk beş derece çevir",
+    "template": "sola {n} derece çevir",
+    "label": "dön:sol",
+    "slot": 45,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 45
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 45
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 45,
+    "intent_margin": 0.452392,
+    "slot_margin": 0.304351,
+    "similarity": 0.528852,
+    "reason": "",
+    "latency_ms": 1.158
+  },
+  {
+    "text": "sola doksan derece çevir",
+    "template": "sola {n} derece çevir",
+    "label": "dön:sol",
+    "slot": 90,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 90
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 90
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 90,
+    "intent_margin": 0.311371,
+    "slot_margin": 0.313104,
+    "similarity": 0.499215,
+    "reason": "",
+    "latency_ms": 1.352
+  },
+  {
+    "text": "sola doksan derece çevir",
+    "template": "sola {n} derece çevir",
+    "label": "dön:sol",
+    "slot": 90,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 90
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 90
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 90,
+    "intent_margin": 0.378791,
+    "slot_margin": 0.129869,
+    "similarity": 0.526317,
+    "reason": "",
+    "latency_ms": 1.265
+  },
+  {
+    "text": "sola yüz seksen derece çevir",
+    "template": "sola {n} derece çevir",
+    "label": "dön:sol",
+    "slot": 180,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 180
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 180
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 180,
+    "intent_margin": 0.498206,
+    "slot_margin": 0.519042,
+    "similarity": 0.567315,
+    "reason": "",
+    "latency_ms": 1.252
+  },
+  {
+    "text": "sola yüz seksen derece çevir",
+    "template": "sola {n} derece çevir",
+    "label": "dön:sol",
+    "slot": 180,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 180
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 180
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 180,
+    "intent_margin": 0.527103,
+    "slot_margin": 0.519976,
+    "similarity": 0.617595,
+    "reason": "",
+    "latency_ms": 1.135
+  },
+  {
+    "text": "hızı saniyede bir metreye ayarla",
+    "template": "hızı saniyede {n} metreye ayarla",
+    "label": "hız",
+    "slot": 1,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "hız",
+      "deger": 1
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "hız",
+    "raw_slot": 2,
+    "intent_margin": 0.31829,
+    "slot_margin": 0.001518,
+    "similarity": 0.485943,
+    "reason": "ambiguous numeric slot",
+    "latency_ms": 1.343
+  },
+  {
+    "text": "hızı saniyede bir metreye ayarla",
+    "template": "hızı saniyede {n} metreye ayarla",
+    "label": "hız",
+    "slot": 1,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "hız",
+      "deger": 1
+    },
+    "predicted": {
+      "eylem": "hız",
+      "deger": 1
+    },
+    "raw_label": "hız",
+    "raw_slot": 1,
+    "intent_margin": 0.372996,
+    "slot_margin": 0.11299,
+    "similarity": 0.511928,
+    "reason": "",
+    "latency_ms": 1.196
+  },
+  {
+    "text": "hızı saniyede iki metreye ayarla",
+    "template": "hızı saniyede {n} metreye ayarla",
+    "label": "hız",
+    "slot": 2,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "hız",
+      "deger": 2
+    },
+    "predicted": {
+      "eylem": "hız",
+      "deger": 2
+    },
+    "raw_label": "hız",
+    "raw_slot": 2,
+    "intent_margin": 0.319701,
+    "slot_margin": 0.604238,
+    "similarity": 0.493389,
+    "reason": "",
+    "latency_ms": 1.324
+  },
+  {
+    "text": "hızı saniyede iki metreye ayarla",
+    "template": "hızı saniyede {n} metreye ayarla",
+    "label": "hız",
+    "slot": 2,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "hız",
+      "deger": 2
+    },
+    "predicted": {
+      "eylem": "hız",
+      "deger": 2
+    },
+    "raw_label": "hız",
+    "raw_slot": 2,
+    "intent_margin": 0.414539,
+    "slot_margin": 0.413014,
+    "similarity": 0.537514,
+    "reason": "",
+    "latency_ms": 1.241
+  },
+  {
+    "text": "hızı saniyede üç metreye ayarla",
+    "template": "hızı saniyede {n} metreye ayarla",
+    "label": "hız",
+    "slot": 3,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "hız",
+      "deger": 3
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "hız",
+    "raw_slot": 3,
+    "intent_margin": 0.321903,
+    "slot_margin": 0.015391,
+    "similarity": 0.491737,
+    "reason": "ambiguous numeric slot",
+    "latency_ms": 1.249
+  },
+  {
+    "text": "hızı saniyede üç metreye ayarla",
+    "template": "hızı saniyede {n} metreye ayarla",
+    "label": "hız",
+    "slot": 3,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "hız",
+      "deger": 3
+    },
+    "predicted": {
+      "eylem": "hız",
+      "deger": 3
+    },
+    "raw_label": "hız",
+    "raw_slot": 3,
+    "intent_margin": 0.37286,
+    "slot_margin": 0.278709,
+    "similarity": 0.515414,
+    "reason": "",
+    "latency_ms": 1.163
+  },
+  {
+    "text": "hız bir olsun",
+    "template": "hız {n} olsun",
+    "label": "hız",
+    "slot": 1,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "hız",
+      "deger": 1
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 30,
+    "intent_margin": 0.040019,
+    "slot_margin": 0.15007,
+    "similarity": 0.156449,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.008
+  },
+  {
+    "text": "hız bir olsun",
+    "template": "hız {n} olsun",
+    "label": "hız",
+    "slot": 1,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "hız",
+      "deger": 1
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 30
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 30,
+    "intent_margin": 0.085851,
+    "slot_margin": 0.108737,
+    "similarity": 0.149264,
+    "reason": "",
+    "latency_ms": 1.167
+  },
+  {
+    "text": "hız iki olsun",
+    "template": "hız {n} olsun",
+    "label": "hız",
+    "slot": 2,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "hız",
+      "deger": 2
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 2,
+    "intent_margin": 0.018443,
+    "slot_margin": 0.444795,
+    "similarity": 0.175242,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 0.95
+  },
+  {
+    "text": "hız iki olsun",
+    "template": "hız {n} olsun",
+    "label": "hız",
+    "slot": 2,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "hız",
+      "deger": 2
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 30,
+    "intent_margin": 0.051758,
+    "slot_margin": 0.054409,
+    "similarity": 0.164065,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 0.908
+  },
+  {
+    "text": "hız üç olsun",
+    "template": "hız {n} olsun",
+    "label": "hız",
+    "slot": 3,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "hız",
+      "deger": 3
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 3,
+    "intent_margin": 0.024069,
+    "slot_margin": 0.191459,
+    "similarity": 0.172069,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.09
+  },
+  {
+    "text": "hız üç olsun",
+    "template": "hız {n} olsun",
+    "label": "hız",
+    "slot": 3,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "hız",
+      "deger": 3
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 30,
+    "intent_margin": 0.026463,
+    "slot_margin": 0.189088,
+    "similarity": 0.168984,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.159
+  },
+  {
+    "text": "onay ver lütfen",
+    "template": "onay ver lütfen",
+    "label": "onay",
+    "slot": null,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "onay"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "git:ileri",
+    "raw_slot": 4,
+    "intent_margin": 0.020724,
+    "slot_margin": 0.098184,
+    "similarity": 0.260128,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.068
+  },
+  {
+    "text": "onay ver lütfen",
+    "template": "onay ver lütfen",
+    "label": "onay",
+    "slot": null,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "onay"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "git:sağ",
+    "raw_slot": 4,
+    "intent_margin": 0.019754,
+    "slot_margin": 0.145451,
+    "similarity": 0.285976,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 0.938
+  },
+  {
+    "text": "işlemi onayla",
+    "template": "işlemi onayla",
+    "label": "onay",
+    "slot": null,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "onay"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "iptal",
+    "raw_slot": null,
+    "intent_margin": 0.042873,
+    "slot_margin": 1.0,
+    "similarity": 0.312505,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 0.952
+  },
+  {
+    "text": "işlemi onayla",
+    "template": "işlemi onayla",
+    "label": "onay",
+    "slot": null,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "onay"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "onay",
+    "raw_slot": null,
+    "intent_margin": 0.026279,
+    "slot_margin": 1.0,
+    "similarity": 0.291283,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 0.921
+  },
+  {
+    "text": "iptal et lütfen",
+    "template": "iptal et lütfen",
+    "label": "iptal",
+    "slot": null,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "iptal"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "kalk",
+    "raw_slot": 1,
+    "intent_margin": 0.006516,
+    "slot_margin": 0.021857,
+    "similarity": 0.238773,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 0.977
+  },
+  {
+    "text": "iptal et lütfen",
+    "template": "iptal et lütfen",
+    "label": "iptal",
+    "slot": null,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "iptal"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 4,
+    "intent_margin": 0.047051,
+    "slot_margin": 0.006968,
+    "similarity": 0.295328,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 0.998
+  },
+  {
+    "text": "komuttan vazgeç",
+    "template": "komuttan vazgeç",
+    "label": "iptal",
+    "slot": null,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "iptal"
+    },
+    "predicted": {
+      "eylem": "iptal"
+    },
+    "raw_label": "iptal",
+    "raw_slot": null,
+    "intent_margin": 0.092043,
+    "slot_margin": 1.0,
+    "similarity": 0.271427,
+    "reason": "",
+    "latency_ms": 1.052
+  },
+  {
+    "text": "komuttan vazgeç",
+    "template": "komuttan vazgeç",
+    "label": "iptal",
+    "slot": null,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "iptal"
+    },
+    "predicted": {
+      "eylem": "iptal"
+    },
+    "raw_label": "iptal",
+    "raw_slot": null,
+    "intent_margin": 0.086477,
+    "slot_margin": 1.0,
+    "similarity": 0.281275,
+    "reason": "",
+    "latency_ms": 0.984
+  },
+  {
+    "text": "günaydın",
+    "template": "günaydın",
+    "label": "reddet",
+    "slot": null,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "reddet"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "eve_dön",
+    "raw_slot": null,
+    "intent_margin": 0.019563,
+    "slot_margin": 1.0,
+    "similarity": 0.1476,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 0.981
+  },
+  {
+    "text": "günaydın",
+    "template": "günaydın",
+    "label": "reddet",
+    "slot": null,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "reddet"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 2,
+    "intent_margin": 0.022485,
+    "slot_margin": 0.033778,
+    "similarity": 0.157859,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 0.779
+  },
+  {
+    "text": "ders kaçta",
+    "template": "ders kaçta",
+    "label": "reddet",
+    "slot": null,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "reddet"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "hız",
+    "raw_slot": null,
+    "intent_margin": 0.016492,
+    "slot_margin": 0.179084,
+    "similarity": 0.125366,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 0.944
+  },
+  {
+    "text": "ders kaçta",
+    "template": "ders kaçta",
+    "label": "reddet",
+    "slot": null,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "reddet"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "hız",
+    "raw_slot": null,
+    "intent_margin": 0.032679,
+    "slot_margin": 0.132141,
+    "similarity": 0.110445,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 0.851
+  },
+  {
+    "text": "drone nasıl çalışıyor",
+    "template": "drone nasıl çalışıyor",
+    "label": "reddet",
+    "slot": null,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "reddet"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 4,
+    "intent_margin": 0.034548,
+    "slot_margin": 0.093693,
+    "similarity": 0.265128,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.099
+  },
+  {
+    "text": "drone nasıl çalışıyor",
+    "template": "drone nasıl çalışıyor",
+    "label": "reddet",
+    "slot": null,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "reddet"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 4,
+    "intent_margin": 0.000256,
+    "slot_margin": 0.095065,
+    "similarity": 0.268891,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 7.384
+  },
+  {
+    "text": "beş metre",
+    "template": "beş metre",
+    "label": "reddet",
+    "slot": null,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "reddet"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "git:ileri",
+    "raw_slot": 5,
+    "intent_margin": 0.024697,
+    "slot_margin": 0.398387,
+    "similarity": 0.157501,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 11.269
+  },
+  {
+    "text": "beş metre",
+    "template": "beş metre",
+    "label": "reddet",
+    "slot": null,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "reddet"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "reddet",
+    "raw_slot": null,
+    "intent_margin": 0.031549,
+    "slot_margin": 1.0,
+    "similarity": 0.147907,
+    "reason": "reject intent",
+    "latency_ms": 4.677
+  },
+  {
+    "text": "motoru durdur",
+    "template": "motoru durdur",
+    "label": "reddet",
+    "slot": null,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "reddet"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "bekle",
+    "raw_slot": null,
+    "intent_margin": 0.053231,
+    "slot_margin": 1.0,
+    "similarity": 0.247922,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.224
+  },
+  {
+    "text": "motoru durdur",
+    "template": "motoru durdur",
+    "label": "reddet",
+    "slot": null,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "reddet"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "bekle",
+    "raw_slot": null,
+    "intent_margin": 0.046143,
+    "slot_margin": 1.0,
+    "similarity": 0.238886,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.098
+  },
+  {
+    "text": "merhaba arkadaşım",
+    "template": "merhaba arkadaşım",
+    "label": "reddet",
+    "slot": null,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "reddet"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 4,
+    "intent_margin": 0.029884,
+    "slot_margin": 0.068006,
+    "similarity": 0.269262,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.058
+  },
+  {
+    "text": "merhaba arkadaşım",
+    "template": "merhaba arkadaşım",
+    "label": "reddet",
+    "slot": null,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "reddet"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 4,
+    "intent_margin": 0.070965,
+    "slot_margin": 0.050122,
+    "similarity": 0.302068,
+    "reason": "ambiguous numeric slot",
+    "latency_ms": 1.424
+  },
+  {
+    "text": "inme",
+    "template": "inme",
+    "label": "reddet",
+    "slot": null,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "reddet"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "git:ileri",
+    "raw_slot": 2,
+    "intent_margin": 0.003105,
+    "slot_margin": 0.089983,
+    "similarity": 0.090043,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 0.764
+  },
+  {
+    "text": "inme",
+    "template": "inme",
+    "label": "reddet",
+    "slot": null,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "reddet"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "reddet",
+    "raw_slot": null,
+    "intent_margin": 0.042667,
+    "slot_margin": 1.0,
+    "similarity": 0.137229,
+    "reason": "reject intent",
+    "latency_ms": 0.674
+  },
+  {
+    "text": "ileri git ve sola dön",
+    "template": "ileri git ve sola dön",
+    "label": "reddet",
+    "slot": null,
+    "speed": 148,
+    "pitch": 62,
+    "expected": {
+      "eylem": "reddet"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 30,
+    "intent_margin": 0.027563,
+    "slot_margin": 0.025689,
+    "similarity": 0.303268,
+    "reason": "ambiguous acoustic intent",
+    "latency_ms": 1.318
+  },
+  {
+    "text": "ileri git ve sola dön",
+    "template": "ileri git ve sola dön",
+    "label": "reddet",
+    "slot": null,
+    "speed": 176,
+    "pitch": 40,
+    "expected": {
+      "eylem": "reddet"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "dön:sol",
+    "raw_slot": 30,
+    "intent_margin": 0.134401,
+    "slot_margin": 0.034202,
+    "similarity": 0.357891,
+    "reason": "ambiguous numeric slot",
+    "latency_ms": 1.118
+  }
+]

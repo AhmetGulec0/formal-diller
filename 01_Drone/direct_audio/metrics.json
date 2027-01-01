@@ -1,0 +1,83 @@
+{
+  "architecture": "MFCC + log-mel / RBF kernel ridge intent & numeric-slot heads; not Whisper encoder",
+  "source": "eSpeak-NG tr synthetic speech only",
+  "train_phrases": 306,
+  "test_phrases": 108,
+  "train_templates": 104,
+  "test_templates": 40,
+  "train_examples": 612,
+  "train_variants": [
+    [
+      138,
+      44
+    ],
+    [
+      162,
+      56
+    ]
+  ],
+  "test_variants": [
+    [
+      148,
+      62
+    ],
+    [
+      176,
+      40
+    ]
+  ],
+  "phrase_template_overlap": 0,
+  "phrase_text_overlap": 0,
+  "train_manifest_hash": "ac7f1b988538f80fc974edb78d4e20e46ab99fb62d9f2d89a04989dba48c73ad",
+  "train_seconds": 2.981,
+  "feature_dim": 769,
+  "support_examples": 612,
+  "learned_head_weights": 15912,
+  "heldout": {
+    "n": 216,
+    "exact": 100,
+    "exact_rate": 0.462963,
+    "raw_intent_correct": 109,
+    "raw_intent_rate": 0.50463,
+    "true_reject": 19,
+    "negative_examples": 20,
+    "false_accept": 1,
+    "accepted_positive": 129,
+    "positive_examples": 196,
+    "median_latency_ms": 1.155
+  },
+  "shared_smoke": {
+    "n": 12,
+    "exact": 12,
+    "exact_rate": 1.0,
+    "raw_intent_correct": 11,
+    "raw_intent_rate": 0.916667,
+    "true_reject": 2,
+    "negative_examples": 2,
+    "false_accept": 0,
+    "accepted_positive": 10,
+    "positive_examples": 10,
+    "median_latency_ms": 0.862,
+    "train_phrase_overlap": 11,
+    "warning": "Common smoke set, not held-out; not equivalent to template-disjoint test."
+  },
+  "same_wav_comparison": {
+    "source": "same 16 Turkish eSpeak-NG synthetic WAV files; one seeded template-disjoint phrase per intent, unseen speed/pitch pairs; no human-recorded audio",
+    "n": 16,
+    "train_template_overlap": 0,
+    "train_phrase_overlap": 0,
+    "ab_exact": 1,
+    "ab_exact_rate": 0.0625,
+    "ab_median_ms": 622.58,
+    "ab_wer": 1.0175438596491229,
+    "ab_cer": 0.5728813559322034,
+    "ab_false_accepts": 0,
+    "direct_exact": 4,
+    "direct_exact_rate": 0.25,
+    "direct_median_ms": 1.3112,
+    "negative_examples": 1,
+    "direct_false_accepts": 1,
+    "scope": "small stratified synthetic comparison; not a field accuracy measurement; model C acoustic baseline is not frozen Whisper encoder",
+    "details": "comparison/comparison.json"
+  }
+}

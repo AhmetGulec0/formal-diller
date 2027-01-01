@@ -1,0 +1,212 @@
+[
+  {
+    "file": "sample_01.wav",
+    "text": "üç metreye kalk",
+    "label": "kalk",
+    "expected": {
+      "eylem": "kalk",
+      "irtifa": 3
+    },
+    "predicted": {
+      "eylem": "kalk",
+      "irtifa": 3
+    },
+    "raw_label": "kalk",
+    "raw_slot": 3,
+    "reason": "",
+    "shared_with_train": true,
+    "latency_ms": 1.198
+  },
+  {
+    "file": "sample_02.wav",
+    "text": "onayla",
+    "label": "onay",
+    "expected": {
+      "eylem": "onay"
+    },
+    "predicted": {
+      "eylem": "onay"
+    },
+    "raw_label": "onay",
+    "raw_slot": null,
+    "reason": "",
+    "shared_with_train": true,
+    "latency_ms": 0.793
+  },
+  {
+    "file": "sample_03.wav",
+    "text": "iki metre ileri git",
+    "label": "git:ileri",
+    "expected": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 2
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 2
+    },
+    "raw_label": "git:ileri",
+    "raw_slot": 2,
+    "reason": "",
+    "shared_with_train": true,
+    "latency_ms": 0.893
+  },
+  {
+    "file": "sample_04.wav",
+    "text": "üç metre sola kay",
+    "label": "git:sol",
+    "expected": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 3
+    },
+    "predicted": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 3
+    },
+    "raw_label": "git:sol",
+    "raw_slot": 3,
+    "reason": "",
+    "shared_with_train": true,
+    "latency_ms": 0.941
+  },
+  {
+    "file": "sample_05.wav",
+    "text": "bir metre yüksel",
+    "label": "irtifa:artır",
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": 1
+    },
+    "predicted": {
+      "eylem": "irtifa",
+      "degisim": 1
+    },
+    "raw_label": "irtifa:artır",
+    "raw_slot": 1,
+    "reason": "",
+    "shared_with_train": true,
+    "latency_ms": 1.11
+  },
+  {
+    "file": "sample_06.wav",
+    "text": "doksan derece sağa dön",
+    "label": "dön:sağ",
+    "expected": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 90
+    },
+    "predicted": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 90
+    },
+    "raw_label": "dön:sağ",
+    "raw_slot": 90,
+    "reason": "",
+    "shared_with_train": true,
+    "latency_ms": 1.046
+  },
+  {
+    "file": "sample_07.wav",
+    "text": "hızını bir yap",
+    "label": "hız",
+    "expected": {
+      "eylem": "hız",
+      "deger": 1
+    },
+    "predicted": {
+      "eylem": "hız",
+      "deger": 1
+    },
+    "raw_label": "hız",
+    "raw_slot": 1,
+    "reason": "",
+    "shared_with_train": true,
+    "latency_ms": 0.857
+  },
+  {
+    "file": "sample_08.wav",
+    "text": "bekle",
+    "label": "bekle",
+    "expected": {
+      "eylem": "bekle"
+    },
+    "predicted": {
+      "eylem": "bekle"
+    },
+    "raw_label": "bekle",
+    "raw_slot": null,
+    "reason": "",
+    "shared_with_train": true,
+    "latency_ms": 0.686
+  },
+  {
+    "file": "sample_09.wav",
+    "text": "eve dön",
+    "label": "eve_dön",
+    "expected": {
+      "eylem": "eve_dön"
+    },
+    "predicted": {
+      "eylem": "eve_dön"
+    },
+    "raw_label": "eve_dön",
+    "raw_slot": null,
+    "reason": "",
+    "shared_with_train": true,
+    "latency_ms": 0.747
+  },
+  {
+    "file": "sample_10.wav",
+    "text": "iptal et",
+    "label": "iptal",
+    "expected": {
+      "eylem": "iptal"
+    },
+    "predicted": {
+      "eylem": "iptal"
+    },
+    "raw_label": "iptal",
+    "raw_slot": null,
+    "reason": "",
+    "shared_with_train": true,
+    "latency_ms": 0.728
+  },
+  {
+    "file": "sample_11.wav",
+    "text": "bugün hava güzel",
+    "label": "reddet",
+    "expected": {
+      "eylem": "reddet"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "irtifa:azalt",
+    "raw_slot": 2,
+    "reason": "ambiguous acoustic intent",
+    "shared_with_train": false,
+    "latency_ms": 0.867
+  },
+  {
+    "file": "sample_12.wav",
+    "text": "motoru çalıştır",
+    "label": "reddet",
+    "expected": {
+      "eylem": "reddet"
+    },
+    "predicted": {
+      "eylem": "reddet"
+    },
+    "raw_label": "reddet",
+    "raw_slot": null,
+    "reason": "reject intent",
+    "shared_with_train": true,
+    "latency_ms": 0.795
+  }
+]

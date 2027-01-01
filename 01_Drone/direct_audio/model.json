@@ -1,0 +1,35 @@
+{
+  "architecture": "MFCC-logmel/RBF-kernel-ridge direct audio multi-head",
+  "gamma": 0.0013003901170351106,
+  "labels": [
+    "bekle",
+    "dön:sağ",
+    "dön:sol",
+    "eve_dön",
+    "git:geri",
+    "git:ileri",
+    "git:sağ",
+    "git:sol",
+    "hız",
+    "in",
+    "iptal",
+    "irtifa:artır",
+    "irtifa:azalt",
+    "kalk",
+    "onay",
+    "reddet"
+  ],
+  "slots": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    30,
+    45,
+    90,
+    180,
+    null
+  ],
+  "feature_dim": 769
+}
