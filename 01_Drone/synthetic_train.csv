@@ -1,0 +1,565 @@
+metin,etiket,sayi
+kalk,kalk,
+1 metreye kalk,kalk,1
+bir metreye kalk,kalk,1
+2 metreye kalk,kalk,2
+iki metreye kalk,kalk,2
+3 metreye kalk,kalk,3
+üç metreye kalk,kalk,3
+4 metreye kalk,kalk,4
+dört metreye kalk,kalk,4
+5 metreye kalk,kalk,5
+beş metreye kalk,kalk,5
+1 metre yükselerek kalk,kalk,1
+bir metre yükselerek kalk,kalk,1
+2 metre yükselerek kalk,kalk,2
+iki metre yükselerek kalk,kalk,2
+3 metre yükselerek kalk,kalk,3
+üç metre yükselerek kalk,kalk,3
+4 metre yükselerek kalk,kalk,4
+dört metre yükselerek kalk,kalk,4
+5 metre yükselerek kalk,kalk,5
+beş metre yükselerek kalk,kalk,5
+kalkış yap,kalk,
+havalan,kalk,
+irtifa 1 metre kalk,kalk,1
+irtifa bir metre kalk,kalk,1
+irtifa 2 metre kalk,kalk,2
+irtifa iki metre kalk,kalk,2
+irtifa 3 metre kalk,kalk,3
+irtifa üç metre kalk,kalk,3
+irtifa 4 metre kalk,kalk,4
+irtifa dört metre kalk,kalk,4
+irtifa 5 metre kalk,kalk,5
+irtifa beş metre kalk,kalk,5
+in,in,
+iniş yap,in,
+yere in,in,
+in aşağı,in,
+yere iniş yap,in,
+drone iniş yapsın,in,
+eve dön,eve_dön,
+başlangıca dön,eve_dön,
+kalkış yerine dön,eve_dön,
+eve geri dön,eve_dön,
+başlangıç noktasına dön,eve_dön,
+üsse dön,eve_dön,
+dur,bekle,
+bekle,bekle,
+olduğun yerde bekle,bekle,
+hareket etmeden dur,bekle,
+burada bekle,bekle,
+konumunu koru,bekle,
+1 metre ileri git,git:ileri,1
+bir metre ileri git,git:ileri,1
+2 metre ileri git,git:ileri,2
+iki metre ileri git,git:ileri,2
+3 metre ileri git,git:ileri,3
+üç metre ileri git,git:ileri,3
+4 metre ileri git,git:ileri,4
+dört metre ileri git,git:ileri,4
+5 metre ileri git,git:ileri,5
+beş metre ileri git,git:ileri,5
+ileri 1 metre git,git:ileri,1
+ileri bir metre git,git:ileri,1
+ileri 2 metre git,git:ileri,2
+ileri iki metre git,git:ileri,2
+ileri 3 metre git,git:ileri,3
+ileri üç metre git,git:ileri,3
+ileri 4 metre git,git:ileri,4
+ileri dört metre git,git:ileri,4
+ileri 5 metre git,git:ileri,5
+ileri beş metre git,git:ileri,5
+1 metre ileri ilerle,git:ileri,1
+bir metre ileri ilerle,git:ileri,1
+2 metre ileri ilerle,git:ileri,2
+iki metre ileri ilerle,git:ileri,2
+3 metre ileri ilerle,git:ileri,3
+üç metre ileri ilerle,git:ileri,3
+4 metre ileri ilerle,git:ileri,4
+dört metre ileri ilerle,git:ileri,4
+5 metre ileri ilerle,git:ileri,5
+beş metre ileri ilerle,git:ileri,5
+ileri doğru 1 metre,git:ileri,1
+ileri doğru bir metre,git:ileri,1
+ileri doğru 2 metre,git:ileri,2
+ileri doğru iki metre,git:ileri,2
+ileri doğru 3 metre,git:ileri,3
+ileri doğru üç metre,git:ileri,3
+ileri doğru 4 metre,git:ileri,4
+ileri doğru dört metre,git:ileri,4
+ileri doğru 5 metre,git:ileri,5
+ileri doğru beş metre,git:ileri,5
+1 metre öne git,git:ileri,1
+bir metre öne git,git:ileri,1
+2 metre öne git,git:ileri,2
+iki metre öne git,git:ileri,2
+3 metre öne git,git:ileri,3
+üç metre öne git,git:ileri,3
+4 metre öne git,git:ileri,4
+dört metre öne git,git:ileri,4
+5 metre öne git,git:ileri,5
+beş metre öne git,git:ileri,5
+öne 1 metre,git:ileri,1
+öne bir metre,git:ileri,1
+öne 2 metre,git:ileri,2
+öne iki metre,git:ileri,2
+öne 3 metre,git:ileri,3
+öne üç metre,git:ileri,3
+öne 4 metre,git:ileri,4
+öne dört metre,git:ileri,4
+öne 5 metre,git:ileri,5
+öne beş metre,git:ileri,5
+1 metre geri git,git:geri,1
+bir metre geri git,git:geri,1
+2 metre geri git,git:geri,2
+iki metre geri git,git:geri,2
+3 metre geri git,git:geri,3
+üç metre geri git,git:geri,3
+4 metre geri git,git:geri,4
+dört metre geri git,git:geri,4
+5 metre geri git,git:geri,5
+beş metre geri git,git:geri,5
+geri 1 metre git,git:geri,1
+geri bir metre git,git:geri,1
+geri 2 metre git,git:geri,2
+geri iki metre git,git:geri,2
+geri 3 metre git,git:geri,3
+geri üç metre git,git:geri,3
+geri 4 metre git,git:geri,4
+geri dört metre git,git:geri,4
+geri 5 metre git,git:geri,5
+geri beş metre git,git:geri,5
+1 metre geriye gel,git:geri,1
+bir metre geriye gel,git:geri,1
+2 metre geriye gel,git:geri,2
+iki metre geriye gel,git:geri,2
+3 metre geriye gel,git:geri,3
+üç metre geriye gel,git:geri,3
+4 metre geriye gel,git:geri,4
+dört metre geriye gel,git:geri,4
+5 metre geriye gel,git:geri,5
+beş metre geriye gel,git:geri,5
+geri doğru 1 metre,git:geri,1
+geri doğru bir metre,git:geri,1
+geri doğru 2 metre,git:geri,2
+geri doğru iki metre,git:geri,2
+geri doğru 3 metre,git:geri,3
+geri doğru üç metre,git:geri,3
+geri doğru 4 metre,git:geri,4
+geri doğru dört metre,git:geri,4
+geri doğru 5 metre,git:geri,5
+geri doğru beş metre,git:geri,5
+1 metre arkaya git,git:geri,1
+bir metre arkaya git,git:geri,1
+2 metre arkaya git,git:geri,2
+iki metre arkaya git,git:geri,2
+3 metre arkaya git,git:geri,3
+üç metre arkaya git,git:geri,3
+4 metre arkaya git,git:geri,4
+dört metre arkaya git,git:geri,4
+5 metre arkaya git,git:geri,5
+beş metre arkaya git,git:geri,5
+geriye 1 metre,git:geri,1
+geriye bir metre,git:geri,1
+geriye 2 metre,git:geri,2
+geriye iki metre,git:geri,2
+geriye 3 metre,git:geri,3
+geriye üç metre,git:geri,3
+geriye 4 metre,git:geri,4
+geriye dört metre,git:geri,4
+geriye 5 metre,git:geri,5
+geriye beş metre,git:geri,5
+1 metre sola git,git:sol,1
+bir metre sola git,git:sol,1
+2 metre sola git,git:sol,2
+iki metre sola git,git:sol,2
+3 metre sola git,git:sol,3
+üç metre sola git,git:sol,3
+4 metre sola git,git:sol,4
+dört metre sola git,git:sol,4
+5 metre sola git,git:sol,5
+beş metre sola git,git:sol,5
+sola 1 metre git,git:sol,1
+sola bir metre git,git:sol,1
+sola 2 metre git,git:sol,2
+sola iki metre git,git:sol,2
+sola 3 metre git,git:sol,3
+sola üç metre git,git:sol,3
+sola 4 metre git,git:sol,4
+sola dört metre git,git:sol,4
+sola 5 metre git,git:sol,5
+sola beş metre git,git:sol,5
+1 metre sola kay,git:sol,1
+bir metre sola kay,git:sol,1
+2 metre sola kay,git:sol,2
+iki metre sola kay,git:sol,2
+3 metre sola kay,git:sol,3
+üç metre sola kay,git:sol,3
+4 metre sola kay,git:sol,4
+dört metre sola kay,git:sol,4
+5 metre sola kay,git:sol,5
+beş metre sola kay,git:sol,5
+sola doğru 1 metre,git:sol,1
+sola doğru bir metre,git:sol,1
+sola doğru 2 metre,git:sol,2
+sola doğru iki metre,git:sol,2
+sola doğru 3 metre,git:sol,3
+sola doğru üç metre,git:sol,3
+sola doğru 4 metre,git:sol,4
+sola doğru dört metre,git:sol,4
+sola doğru 5 metre,git:sol,5
+sola doğru beş metre,git:sol,5
+1 metre sol tarafa git,git:sol,1
+bir metre sol tarafa git,git:sol,1
+2 metre sol tarafa git,git:sol,2
+iki metre sol tarafa git,git:sol,2
+3 metre sol tarafa git,git:sol,3
+üç metre sol tarafa git,git:sol,3
+4 metre sol tarafa git,git:sol,4
+dört metre sol tarafa git,git:sol,4
+5 metre sol tarafa git,git:sol,5
+beş metre sol tarafa git,git:sol,5
+sola 1 metre kay,git:sol,1
+sola bir metre kay,git:sol,1
+sola 2 metre kay,git:sol,2
+sola iki metre kay,git:sol,2
+sola 3 metre kay,git:sol,3
+sola üç metre kay,git:sol,3
+sola 4 metre kay,git:sol,4
+sola dört metre kay,git:sol,4
+sola 5 metre kay,git:sol,5
+sola beş metre kay,git:sol,5
+1 metre sağa git,git:sağ,1
+bir metre sağa git,git:sağ,1
+2 metre sağa git,git:sağ,2
+iki metre sağa git,git:sağ,2
+3 metre sağa git,git:sağ,3
+üç metre sağa git,git:sağ,3
+4 metre sağa git,git:sağ,4
+dört metre sağa git,git:sağ,4
+5 metre sağa git,git:sağ,5
+beş metre sağa git,git:sağ,5
+sağa 1 metre git,git:sağ,1
+sağa bir metre git,git:sağ,1
+sağa 2 metre git,git:sağ,2
+sağa iki metre git,git:sağ,2
+sağa 3 metre git,git:sağ,3
+sağa üç metre git,git:sağ,3
+sağa 4 metre git,git:sağ,4
+sağa dört metre git,git:sağ,4
+sağa 5 metre git,git:sağ,5
+sağa beş metre git,git:sağ,5
+1 metre sağa kay,git:sağ,1
+bir metre sağa kay,git:sağ,1
+2 metre sağa kay,git:sağ,2
+iki metre sağa kay,git:sağ,2
+3 metre sağa kay,git:sağ,3
+üç metre sağa kay,git:sağ,3
+4 metre sağa kay,git:sağ,4
+dört metre sağa kay,git:sağ,4
+5 metre sağa kay,git:sağ,5
+beş metre sağa kay,git:sağ,5
+sağa doğru 1 metre,git:sağ,1
+sağa doğru bir metre,git:sağ,1
+sağa doğru 2 metre,git:sağ,2
+sağa doğru iki metre,git:sağ,2
+sağa doğru 3 metre,git:sağ,3
+sağa doğru üç metre,git:sağ,3
+sağa doğru 4 metre,git:sağ,4
+sağa doğru dört metre,git:sağ,4
+sağa doğru 5 metre,git:sağ,5
+sağa doğru beş metre,git:sağ,5
+1 metre sağ tarafa git,git:sağ,1
+bir metre sağ tarafa git,git:sağ,1
+2 metre sağ tarafa git,git:sağ,2
+iki metre sağ tarafa git,git:sağ,2
+3 metre sağ tarafa git,git:sağ,3
+üç metre sağ tarafa git,git:sağ,3
+4 metre sağ tarafa git,git:sağ,4
+dört metre sağ tarafa git,git:sağ,4
+5 metre sağ tarafa git,git:sağ,5
+beş metre sağ tarafa git,git:sağ,5
+sağa 1 metre kay,git:sağ,1
+sağa bir metre kay,git:sağ,1
+sağa 2 metre kay,git:sağ,2
+sağa iki metre kay,git:sağ,2
+sağa 3 metre kay,git:sağ,3
+sağa üç metre kay,git:sağ,3
+sağa 4 metre kay,git:sağ,4
+sağa dört metre kay,git:sağ,4
+sağa 5 metre kay,git:sağ,5
+sağa beş metre kay,git:sağ,5
+1 metre yüksel,irtifa:artır,1
+bir metre yüksel,irtifa:artır,1
+2 metre yüksel,irtifa:artır,2
+iki metre yüksel,irtifa:artır,2
+3 metre yüksel,irtifa:artır,3
+üç metre yüksel,irtifa:artır,3
+4 metre yüksel,irtifa:artır,4
+dört metre yüksel,irtifa:artır,4
+5 metre yüksel,irtifa:artır,5
+beş metre yüksel,irtifa:artır,5
+1 metre yukarı çık,irtifa:artır,1
+bir metre yukarı çık,irtifa:artır,1
+2 metre yukarı çık,irtifa:artır,2
+iki metre yukarı çık,irtifa:artır,2
+3 metre yukarı çık,irtifa:artır,3
+üç metre yukarı çık,irtifa:artır,3
+4 metre yukarı çık,irtifa:artır,4
+dört metre yukarı çık,irtifa:artır,4
+5 metre yukarı çık,irtifa:artır,5
+beş metre yukarı çık,irtifa:artır,5
+yukarı 1 metre çık,irtifa:artır,1
+yukarı bir metre çık,irtifa:artır,1
+yukarı 2 metre çık,irtifa:artır,2
+yukarı iki metre çık,irtifa:artır,2
+yukarı 3 metre çık,irtifa:artır,3
+yukarı üç metre çık,irtifa:artır,3
+yukarı 4 metre çık,irtifa:artır,4
+yukarı dört metre çık,irtifa:artır,4
+yukarı 5 metre çık,irtifa:artır,5
+yukarı beş metre çık,irtifa:artır,5
+irtifayı 1 metre artır,irtifa:artır,1
+irtifayı bir metre artır,irtifa:artır,1
+irtifayı 2 metre artır,irtifa:artır,2
+irtifayı iki metre artır,irtifa:artır,2
+irtifayı 3 metre artır,irtifa:artır,3
+irtifayı üç metre artır,irtifa:artır,3
+irtifayı 4 metre artır,irtifa:artır,4
+irtifayı dört metre artır,irtifa:artır,4
+irtifayı 5 metre artır,irtifa:artır,5
+irtifayı beş metre artır,irtifa:artır,5
+1 metre yükselir misin,irtifa:artır,1
+bir metre yükselir misin,irtifa:artır,1
+2 metre yükselir misin,irtifa:artır,2
+iki metre yükselir misin,irtifa:artır,2
+3 metre yükselir misin,irtifa:artır,3
+üç metre yükselir misin,irtifa:artır,3
+4 metre yükselir misin,irtifa:artır,4
+dört metre yükselir misin,irtifa:artır,4
+5 metre yükselir misin,irtifa:artır,5
+beş metre yükselir misin,irtifa:artır,5
+1 metre yukarı git,irtifa:artır,1
+bir metre yukarı git,irtifa:artır,1
+2 metre yukarı git,irtifa:artır,2
+iki metre yukarı git,irtifa:artır,2
+3 metre yukarı git,irtifa:artır,3
+üç metre yukarı git,irtifa:artır,3
+4 metre yukarı git,irtifa:artır,4
+dört metre yukarı git,irtifa:artır,4
+5 metre yukarı git,irtifa:artır,5
+beş metre yukarı git,irtifa:artır,5
+1 metre alçal,irtifa:azalt,1
+bir metre alçal,irtifa:azalt,1
+2 metre alçal,irtifa:azalt,2
+iki metre alçal,irtifa:azalt,2
+3 metre alçal,irtifa:azalt,3
+üç metre alçal,irtifa:azalt,3
+4 metre alçal,irtifa:azalt,4
+dört metre alçal,irtifa:azalt,4
+5 metre alçal,irtifa:azalt,5
+beş metre alçal,irtifa:azalt,5
+1 metre aşağı in,irtifa:azalt,1
+bir metre aşağı in,irtifa:azalt,1
+2 metre aşağı in,irtifa:azalt,2
+iki metre aşağı in,irtifa:azalt,2
+3 metre aşağı in,irtifa:azalt,3
+üç metre aşağı in,irtifa:azalt,3
+4 metre aşağı in,irtifa:azalt,4
+dört metre aşağı in,irtifa:azalt,4
+5 metre aşağı in,irtifa:azalt,5
+beş metre aşağı in,irtifa:azalt,5
+aşağı 1 metre in,irtifa:azalt,1
+aşağı bir metre in,irtifa:azalt,1
+aşağı 2 metre in,irtifa:azalt,2
+aşağı iki metre in,irtifa:azalt,2
+aşağı 3 metre in,irtifa:azalt,3
+aşağı üç metre in,irtifa:azalt,3
+aşağı 4 metre in,irtifa:azalt,4
+aşağı dört metre in,irtifa:azalt,4
+aşağı 5 metre in,irtifa:azalt,5
+aşağı beş metre in,irtifa:azalt,5
+irtifayı 1 metre azalt,irtifa:azalt,1
+irtifayı bir metre azalt,irtifa:azalt,1
+irtifayı 2 metre azalt,irtifa:azalt,2
+irtifayı iki metre azalt,irtifa:azalt,2
+irtifayı 3 metre azalt,irtifa:azalt,3
+irtifayı üç metre azalt,irtifa:azalt,3
+irtifayı 4 metre azalt,irtifa:azalt,4
+irtifayı dört metre azalt,irtifa:azalt,4
+irtifayı 5 metre azalt,irtifa:azalt,5
+irtifayı beş metre azalt,irtifa:azalt,5
+1 metre alçalır mısın,irtifa:azalt,1
+bir metre alçalır mısın,irtifa:azalt,1
+2 metre alçalır mısın,irtifa:azalt,2
+iki metre alçalır mısın,irtifa:azalt,2
+3 metre alçalır mısın,irtifa:azalt,3
+üç metre alçalır mısın,irtifa:azalt,3
+4 metre alçalır mısın,irtifa:azalt,4
+dört metre alçalır mısın,irtifa:azalt,4
+5 metre alçalır mısın,irtifa:azalt,5
+beş metre alçalır mısın,irtifa:azalt,5
+1 metre aşağı git,irtifa:azalt,1
+bir metre aşağı git,irtifa:azalt,1
+2 metre aşağı git,irtifa:azalt,2
+iki metre aşağı git,irtifa:azalt,2
+3 metre aşağı git,irtifa:azalt,3
+üç metre aşağı git,irtifa:azalt,3
+4 metre aşağı git,irtifa:azalt,4
+dört metre aşağı git,irtifa:azalt,4
+5 metre aşağı git,irtifa:azalt,5
+beş metre aşağı git,irtifa:azalt,5
+30 derece sağa dön,dön:sağ,30
+otuz derece sağa dön,dön:sağ,30
+45 derece sağa dön,dön:sağ,45
+kırk beş derece sağa dön,dön:sağ,45
+90 derece sağa dön,dön:sağ,90
+doksan derece sağa dön,dön:sağ,90
+180 derece sağa dön,dön:sağ,180
+yüz seksen derece sağa dön,dön:sağ,180
+sağa 30 derece dön,dön:sağ,30
+sağa otuz derece dön,dön:sağ,30
+sağa 45 derece dön,dön:sağ,45
+sağa kırk beş derece dön,dön:sağ,45
+sağa 90 derece dön,dön:sağ,90
+sağa doksan derece dön,dön:sağ,90
+sağa 180 derece dön,dön:sağ,180
+sağa yüz seksen derece dön,dön:sağ,180
+sağa doğru 30 derece dön,dön:sağ,30
+sağa doğru otuz derece dön,dön:sağ,30
+sağa doğru 45 derece dön,dön:sağ,45
+sağa doğru kırk beş derece dön,dön:sağ,45
+sağa doğru 90 derece dön,dön:sağ,90
+sağa doğru doksan derece dön,dön:sağ,90
+sağa doğru 180 derece dön,dön:sağ,180
+sağa doğru yüz seksen derece dön,dön:sağ,180
+30 derece sağa çevir,dön:sağ,30
+otuz derece sağa çevir,dön:sağ,30
+45 derece sağa çevir,dön:sağ,45
+kırk beş derece sağa çevir,dön:sağ,45
+90 derece sağa çevir,dön:sağ,90
+doksan derece sağa çevir,dön:sağ,90
+180 derece sağa çevir,dön:sağ,180
+yüz seksen derece sağa çevir,dön:sağ,180
+sağ tarafa 30 derece dön,dön:sağ,30
+sağ tarafa otuz derece dön,dön:sağ,30
+sağ tarafa 45 derece dön,dön:sağ,45
+sağ tarafa kırk beş derece dön,dön:sağ,45
+sağ tarafa 90 derece dön,dön:sağ,90
+sağ tarafa doksan derece dön,dön:sağ,90
+sağ tarafa 180 derece dön,dön:sağ,180
+sağ tarafa yüz seksen derece dön,dön:sağ,180
+sağa dönüş 30 derece,dön:sağ,30
+sağa dönüş otuz derece,dön:sağ,30
+sağa dönüş 45 derece,dön:sağ,45
+sağa dönüş kırk beş derece,dön:sağ,45
+sağa dönüş 90 derece,dön:sağ,90
+sağa dönüş doksan derece,dön:sağ,90
+sağa dönüş 180 derece,dön:sağ,180
+sağa dönüş yüz seksen derece,dön:sağ,180
+30 derece sola dön,dön:sol,30
+otuz derece sola dön,dön:sol,30
+45 derece sola dön,dön:sol,45
+kırk beş derece sola dön,dön:sol,45
+90 derece sola dön,dön:sol,90
+doksan derece sola dön,dön:sol,90
+180 derece sola dön,dön:sol,180
+yüz seksen derece sola dön,dön:sol,180
+sola 30 derece dön,dön:sol,30
+sola otuz derece dön,dön:sol,30
+sola 45 derece dön,dön:sol,45
+sola kırk beş derece dön,dön:sol,45
+sola 90 derece dön,dön:sol,90
+sola doksan derece dön,dön:sol,90
+sola 180 derece dön,dön:sol,180
+sola yüz seksen derece dön,dön:sol,180
+sola doğru 30 derece dön,dön:sol,30
+sola doğru otuz derece dön,dön:sol,30
+sola doğru 45 derece dön,dön:sol,45
+sola doğru kırk beş derece dön,dön:sol,45
+sola doğru 90 derece dön,dön:sol,90
+sola doğru doksan derece dön,dön:sol,90
+sola doğru 180 derece dön,dön:sol,180
+sola doğru yüz seksen derece dön,dön:sol,180
+30 derece sola çevir,dön:sol,30
+otuz derece sola çevir,dön:sol,30
+45 derece sola çevir,dön:sol,45
+kırk beş derece sola çevir,dön:sol,45
+90 derece sola çevir,dön:sol,90
+doksan derece sola çevir,dön:sol,90
+180 derece sola çevir,dön:sol,180
+yüz seksen derece sola çevir,dön:sol,180
+sol tarafa 30 derece dön,dön:sol,30
+sol tarafa otuz derece dön,dön:sol,30
+sol tarafa 45 derece dön,dön:sol,45
+sol tarafa kırk beş derece dön,dön:sol,45
+sol tarafa 90 derece dön,dön:sol,90
+sol tarafa doksan derece dön,dön:sol,90
+sol tarafa 180 derece dön,dön:sol,180
+sol tarafa yüz seksen derece dön,dön:sol,180
+sola dönüş 30 derece,dön:sol,30
+sola dönüş otuz derece,dön:sol,30
+sola dönüş 45 derece,dön:sol,45
+sola dönüş kırk beş derece,dön:sol,45
+sola dönüş 90 derece,dön:sol,90
+sola dönüş doksan derece,dön:sol,90
+sola dönüş 180 derece,dön:sol,180
+sola dönüş yüz seksen derece,dön:sol,180
+hızı saniyede 1 metre yap,hız,1
+hızı saniyede bir metre yap,hız,1
+hızı saniyede 2 metre yap,hız,2
+hızı saniyede iki metre yap,hız,2
+hızı saniyede 3 metre yap,hız,3
+hızı saniyede üç metre yap,hız,3
+hız 1 metre saniye,hız,1
+hız bir metre saniye,hız,1
+hız 2 metre saniye,hız,2
+hız iki metre saniye,hız,2
+hız 3 metre saniye,hız,3
+hız üç metre saniye,hız,3
+hızı 1 yap,hız,1
+hızı bir yap,hız,1
+hızı 2 yap,hız,2
+hızı iki yap,hız,2
+hızı 3 yap,hız,3
+hızı üç yap,hız,3
+hızını 1 yap,hız,1
+hızını bir yap,hız,1
+hızını 2 yap,hız,2
+hızını iki yap,hız,2
+hızını 3 yap,hız,3
+hızını üç yap,hız,3
+yavaşla,hız,
+saniyede 1 metre hız,hız,1
+saniyede bir metre hız,hız,1
+saniyede 2 metre hız,hız,2
+saniyede iki metre hız,hız,2
+saniyede 3 metre hız,hız,3
+saniyede üç metre hız,hız,3
+onayla,onay,
+onay ver,onay,
+evet onayla,onay,
+komutu onayla,onay,
+onaylıyorum,onay,
+kabul et,onay,
+iptal,iptal,
+iptal et,iptal,
+komutu iptal et,iptal,
+vazgeç,iptal,
+işlemi iptal et,iptal,
+reddet,iptal,
+merhaba,reddet,
+hava güzel,reddet,
+nasılsın,reddet,
+bugün günlerden ne,reddet,
+kahve içelim,reddet,
+uçak nedir,reddet,
+motoru çalıştır,reddet,
+kalkma,reddet,
+ileri gitme,reddet,
+iki metre,reddet,
+sağa dönme,reddet,
+kalk ve in,reddet,
+eve dönme,reddet,
+bu bir deneme,reddet,

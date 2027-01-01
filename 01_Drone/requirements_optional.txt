@@ -1,0 +1,5 @@
+# Optional, only for real offline ASR + ArduPilot SITL + synthetic TTS.
+pywhispercpp==1.5.3
+pymavlink==2.4.50
+espeakng-loader==0.2.4
+scipy>=1.10,<2

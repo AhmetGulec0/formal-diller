@@ -1,0 +1,41 @@
+dur_AEMH_CKDPORL.wav 'Dur.' {'eylem': 'bekle'}
+dur_AHCG_NROWETH.wav 'Dur.' {'eylem': 'bekle'}
+dur_AKZI_CPIZGYV.wav 'Ne olur.' {'eylem': 'reddet'}
+dur_ALBG_CLGDFJH.wav 'bu.' {'eylem': 'reddet'}
+iptal_AMFB_ABNTPXF.wav 'itta.' {'eylem': 'reddet'}
+iptal_ANLM_EJFOAUY.wav 'İpile.' {'eylem': 'reddet'}
+iptal_APTE_IVOAPED.wav 'İpsel.' {'eylem': 'reddet'}
+iptal_ARJY_CUGOFZX.wav 'Yipet ol.' {'eylem': 'reddet'}
+ileri_AURP_ATMGPRV.wav 'ileri.' {'eylem': 'reddet'}
+ileri_AVRM_BEQMNWO.wav 'İleri.' {'eylem': 'reddet'}
+ileri_AXHC_BYPJTWK.wav 'ileri.' {'eylem': 'reddet'}
+ileri_AXVW_AIZUCQJ.wav 'Leri.' {'eylem': 'reddet'}
+geri_BEUS_ADGXJRZ.wav 'geri.' {'eylem': 'reddet'}
+geri_BJOY_CVTXDJB.wav 'Yedi.' {'eylem': 'reddet'}
+geri_BKUQ_ANIKHXM.wav 'Gece.' {'eylem': 'reddet'}
+geri_BKYJ_EKQUWSZ.wav 'Geli.' {'eylem': 'reddet'}
+ac_BLOP_GBINTHQ.wav 'Aç.' {'eylem': 'reddet'}
+ac_BMTO_AZEBNWT.wav 'Aç!' {'eylem': 'reddet'}
+ac_BOGH_GDYXMQV.wav 'Aç.' {'eylem': 'reddet'}
+ac_BOKR_AZBNQKS.wav 'Aç.' {'eylem': 'reddet'}
+{
+  "source": "Murat Kurtkaya, Turkish speech command dataset, Kaggle, https://www.kaggle.com/datasets/muratkurtkaya/turkish-speech-command-dataset",
+  "data_license": "CC BY-NC-SA 4.0 (source dataset, educational noncommercial evaluation only; WAVs not redistributed)",
+  "version": 1,
+  "selection": "Before inference: sorted filenames from archive central directory, fixed class order dur/iptal/ileri/geri/ac; first four records per class with speaker tags not used in any previous selected row. dur -> bekle and iptal -> iptal; isolated ileri/geri without distance and ac unsupported -> reject. 20 distinct source-provided speaker tags, no identities inferred.",
+  "planned_examples": 20,
+  "examples": 20,
+  "positive_examples": 8,
+  "negative_examples": 12,
+  "positive_exact_json": 2,
+  "negative_rejections": 12,
+  "false_accepts": 0,
+  "exact_matches": 14,
+  "exact_accuracy": 0.7,
+  "correct_transcripts": 10,
+  "wer": 0.6,
+  "median_asr_ms": 472.91,
+  "model_sha256": "be07e048e1e599ad46341c8d2a135645097a538221678b7acdd1b1919c6e1b21",
+  "asr": "Whisper tiny, multilingual pretrained CPU; language tr, no prompt, no fine-tune",
+  "evaluation": "isolated human words from public corpus; not participant recordings of this course; no flight or parameterized phrase evaluation"
+}

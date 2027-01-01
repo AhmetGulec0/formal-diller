@@ -1,0 +1,202 @@
+[
+  {
+    "girdi": "üç metreye kalk",
+    "komut": {
+      "eylem": "kalk",
+      "irtifa": 3
+    },
+    "guven": 0.99997,
+    "durum": "onay bekliyor",
+    "neden": "",
+    "mavlink_taslak": null,
+    "state": {
+      "x": 0,
+      "y": 0,
+      "altitude": 0,
+      "heading": 0,
+      "speed": 1,
+      "armed": true,
+      "pilot_override": false
+    }
+  },
+  {
+    "girdi": "onayla",
+    "komut": {
+      "eylem": "kalk",
+      "irtifa": 3
+    },
+    "guven": 0.99992,
+    "durum": "uygulandı",
+    "neden": "",
+    "mavlink_taslak": "MAV_CMD_NAV_TAKEOFF",
+    "state": {
+      "x": 0,
+      "y": 0,
+      "altitude": 3,
+      "heading": 0,
+      "speed": 1,
+      "armed": true,
+      "pilot_override": false
+    }
+  },
+  {
+    "girdi": "iki metre ileri git",
+    "komut": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 2
+    },
+    "guven": 0.99999,
+    "durum": "uygulandı",
+    "neden": "",
+    "mavlink_taslak": "SET_POSITION_TARGET_LOCAL_NED",
+    "state": {
+      "x": 2.0,
+      "y": 0.0,
+      "altitude": 3,
+      "heading": 0,
+      "speed": 1,
+      "armed": true,
+      "pilot_override": false
+    }
+  },
+  {
+    "girdi": "üç metre sola kay",
+    "komut": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 3
+    },
+    "guven": 1.0,
+    "durum": "uygulandı",
+    "neden": "",
+    "mavlink_taslak": "SET_POSITION_TARGET_LOCAL_NED",
+    "state": {
+      "x": 2.0,
+      "y": -3.0,
+      "altitude": 3,
+      "heading": 0,
+      "speed": 1,
+      "armed": true,
+      "pilot_override": false
+    }
+  },
+  {
+    "girdi": "bir metre yüksel",
+    "komut": {
+      "eylem": "irtifa",
+      "degisim": 1
+    },
+    "guven": 0.99996,
+    "durum": "uygulandı",
+    "neden": "",
+    "mavlink_taslak": "SET_POSITION_TARGET_LOCAL_NED",
+    "state": {
+      "x": 2.0,
+      "y": -3.0,
+      "altitude": 4,
+      "heading": 0,
+      "speed": 1,
+      "armed": true,
+      "pilot_override": false
+    }
+  },
+  {
+    "girdi": "doksan derece sağa dön",
+    "komut": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 90
+    },
+    "guven": 0.99998,
+    "durum": "uygulandı",
+    "neden": "",
+    "mavlink_taslak": "MAV_CMD_CONDITION_YAW",
+    "state": {
+      "x": 2.0,
+      "y": -3.0,
+      "altitude": 4,
+      "heading": 90,
+      "speed": 1,
+      "armed": true,
+      "pilot_override": false
+    }
+  },
+  {
+    "girdi": "hızı saniyede bir metre yap",
+    "komut": {
+      "eylem": "hız",
+      "deger": 1
+    },
+    "guven": 0.99999,
+    "durum": "uygulandı",
+    "neden": "",
+    "mavlink_taslak": "MAV_CMD_DO_CHANGE_SPEED",
+    "state": {
+      "x": 2.0,
+      "y": -3.0,
+      "altitude": 4,
+      "heading": 90,
+      "speed": 1,
+      "armed": true,
+      "pilot_override": false
+    }
+  },
+  {
+    "girdi": "bekle",
+    "komut": {
+      "eylem": "bekle"
+    },
+    "guven": 0.99992,
+    "durum": "uygulandı",
+    "neden": "",
+    "mavlink_taslak": "MAV_CMD_NAV_LOITER_UNLIM",
+    "state": {
+      "x": 2.0,
+      "y": -3.0,
+      "altitude": 4,
+      "heading": 90,
+      "speed": 1,
+      "armed": true,
+      "pilot_override": false
+    }
+  },
+  {
+    "girdi": "eve dön",
+    "komut": {
+      "eylem": "eve_dön"
+    },
+    "guven": 0.99969,
+    "durum": "onay bekliyor",
+    "neden": "",
+    "mavlink_taslak": null,
+    "state": {
+      "x": 2.0,
+      "y": -3.0,
+      "altitude": 4,
+      "heading": 90,
+      "speed": 1,
+      "armed": true,
+      "pilot_override": false
+    }
+  },
+  {
+    "girdi": "onayla",
+    "komut": {
+      "eylem": "eve_dön"
+    },
+    "guven": 0.99992,
+    "durum": "uygulandı",
+    "neden": "",
+    "mavlink_taslak": "MAV_CMD_NAV_RETURN_TO_LAUNCH",
+    "state": {
+      "x": 0,
+      "y": 0,
+      "altitude": 0,
+      "heading": 90,
+      "speed": 1,
+      "armed": false,
+      "pilot_override": false
+    }
+  }
+]

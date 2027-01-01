@@ -1,0 +1,9 @@
+test_audio_requires_written_confirm (test_asr_pipeline.TestASRPipeline.test_audio_requires_written_confirm) ... ok
+test_invalid_wav_format (test_asr_pipeline.TestASRPipeline.test_invalid_wav_format) ... ok
+test_pcm_and_manifest (test_asr_pipeline.TestASRPipeline.test_pcm_and_manifest) ... ok
+test_word_metric (test_asr_pipeline.TestASRPipeline.test_word_metric) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.012s
+
+OK

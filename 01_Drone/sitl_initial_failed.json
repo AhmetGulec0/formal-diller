@@ -1,0 +1,27 @@
+{
+  "scope": "pinned official ArduPilot Copter binary, local SITL subprocess only",
+  "simulated": true,
+  "physical_hardware": false,
+  "commands": [],
+  "speech_demo": {
+    "file": "asr_samples/sample_08.wav",
+    "asr": "Whisper tiny",
+    "transcript": "Bekle.",
+    "manual_written_confirmation": true
+  },
+  "simulator_sha256": "37e8502e9dd7ed19f4e825c37e2992f4128d41f1cc92837c1dc07a172b62cb1e",
+  "command_line": [
+    "/tmp/odev_sitl/arducopter",
+    "-w",
+    "--model",
+    "quad",
+    "--speedup",
+    "4",
+    "--home",
+    "41.000000,32.000000,10,0",
+    "--serial0",
+    "tcp:39849:wait"
+  ],
+  "status": "FAIL",
+  "error": "RuntimeError: MAVLink command 400 rejected: 4"
+}

@@ -1,0 +1,390 @@
+{
+  "scope": "pinned official ArduPilot Copter binary, local SITL subprocess only",
+  "simulated": true,
+  "physical_hardware": false,
+  "commands": [
+    {
+      "input": "üç metreye kalk",
+      "audio_source": false,
+      "controller": {
+        "girdi": "üç metreye kalk",
+        "komut": {
+          "eylem": "kalk",
+          "irtifa": 3
+        },
+        "guven": 0.99997,
+        "durum": "onay bekliyor",
+        "neden": "",
+        "mavlink_taslak": null,
+        "state": {
+          "x": 0,
+          "y": 0,
+          "altitude": 0,
+          "heading": 0,
+          "speed": 1,
+          "armed": true,
+          "pilot_override": false
+        }
+      }
+    },
+    {
+      "input": "onayla",
+      "audio_source": false,
+      "controller": {
+        "girdi": "onayla",
+        "komut": {
+          "eylem": "kalk",
+          "irtifa": 3
+        },
+        "guven": 0.99992,
+        "durum": "uygulandı",
+        "neden": "",
+        "mavlink_taslak": "MAV_CMD_NAV_TAKEOFF",
+        "state": {
+          "x": 0,
+          "y": 0,
+          "altitude": 3,
+          "heading": 0,
+          "speed": 1,
+          "armed": true,
+          "pilot_override": false
+        }
+      },
+      "sitl_telemetry": {
+        "ack": 0,
+        "relative_alt_m": 2.436,
+        "target_alt_m": 3
+      }
+    },
+    {
+      "input": "iki metre ileri git",
+      "audio_source": false,
+      "controller": {
+        "girdi": "iki metre ileri git",
+        "komut": {
+          "eylem": "git",
+          "yon": "ileri",
+          "mesafe": 2
+        },
+        "guven": 0.99999,
+        "durum": "uygulandı",
+        "neden": "",
+        "mavlink_taslak": "SET_POSITION_TARGET_LOCAL_NED",
+        "state": {
+          "x": 2.0,
+          "y": 0.0,
+          "altitude": 3,
+          "heading": 0,
+          "speed": 1,
+          "armed": true,
+          "pilot_override": false
+        }
+      },
+      "sitl_telemetry": {
+        "target_ned_m": [
+          2.004,
+          -0.004,
+          -2.999
+        ],
+        "measured_ned_m": [
+          1.259,
+          -0.014,
+          -3.124
+        ],
+        "position_error_m": 0.756
+      }
+    },
+    {
+      "input": "üç metre sola kay",
+      "audio_source": false,
+      "controller": {
+        "girdi": "üç metre sola kay",
+        "komut": {
+          "eylem": "git",
+          "yon": "sol",
+          "mesafe": 3
+        },
+        "guven": 1.0,
+        "durum": "uygulandı",
+        "neden": "",
+        "mavlink_taslak": "SET_POSITION_TARGET_LOCAL_NED",
+        "state": {
+          "x": 2.0,
+          "y": -3.0,
+          "altitude": 3,
+          "heading": 0,
+          "speed": 1,
+          "armed": true,
+          "pilot_override": false
+        }
+      },
+      "sitl_telemetry": {
+        "target_ned_m": [
+          2.004,
+          -3.004,
+          -2.999
+        ],
+        "measured_ned_m": [
+          1.997,
+          -2.248,
+          -2.972
+        ],
+        "position_error_m": 0.756
+      }
+    },
+    {
+      "input": "bir metre yüksel",
+      "audio_source": false,
+      "controller": {
+        "girdi": "bir metre yüksel",
+        "komut": {
+          "eylem": "irtifa",
+          "degisim": 1
+        },
+        "guven": 0.99996,
+        "durum": "uygulandı",
+        "neden": "",
+        "mavlink_taslak": "SET_POSITION_TARGET_LOCAL_NED",
+        "state": {
+          "x": 2.0,
+          "y": -3.0,
+          "altitude": 4,
+          "heading": 0,
+          "speed": 1,
+          "armed": true,
+          "pilot_override": false
+        }
+      },
+      "sitl_telemetry": {
+        "target_ned_m": [
+          2.004,
+          -3.004,
+          -3.999
+        ],
+        "measured_ned_m": [
+          1.963,
+          -3.127,
+          -3.251
+        ],
+        "position_error_m": 0.759
+      }
+    },
+    {
+      "input": "doksan derece sağa dön",
+      "audio_source": false,
+      "controller": {
+        "girdi": "doksan derece sağa dön",
+        "komut": {
+          "eylem": "dön",
+          "yon": "sağ",
+          "aci": 90
+        },
+        "guven": 0.99998,
+        "durum": "uygulandı",
+        "neden": "",
+        "mavlink_taslak": "MAV_CMD_CONDITION_YAW",
+        "state": {
+          "x": 2.0,
+          "y": -3.0,
+          "altitude": 4,
+          "heading": 90,
+          "speed": 1,
+          "armed": true,
+          "pilot_override": false
+        }
+      },
+      "sitl_telemetry": {
+        "ack": 0,
+        "measured_yaw_deg": 84.91,
+        "target_yaw_deg": 90
+      }
+    },
+    {
+      "input": "hızı saniyede bir metre yap",
+      "audio_source": false,
+      "controller": {
+        "girdi": "hızı saniyede bir metre yap",
+        "komut": {
+          "eylem": "hız",
+          "deger": 1
+        },
+        "guven": 0.99999,
+        "durum": "uygulandı",
+        "neden": "",
+        "mavlink_taslak": "MAV_CMD_DO_CHANGE_SPEED",
+        "state": {
+          "x": 2.0,
+          "y": -3.0,
+          "altitude": 4,
+          "heading": 90,
+          "speed": 1,
+          "armed": true,
+          "pilot_override": false
+        }
+      },
+      "sitl_telemetry": {
+        "ack": 0,
+        "target_speed_m_s": 1,
+        "measurement": "command ACK only (hovering)"
+      }
+    },
+    {
+      "input": "Bekle.",
+      "audio_source": true,
+      "controller": {
+        "girdi": "Bekle.",
+        "komut": {
+          "eylem": "bekle"
+        },
+        "guven": 0.99992,
+        "durum": "onay bekliyor",
+        "neden": "",
+        "mavlink_taslak": null,
+        "state": {
+          "x": 2.0,
+          "y": -3.0,
+          "altitude": 4,
+          "heading": 90,
+          "speed": 1,
+          "armed": true,
+          "pilot_override": false
+        }
+      }
+    },
+    {
+      "input": "onayla",
+      "audio_source": false,
+      "controller": {
+        "girdi": "onayla",
+        "komut": {
+          "eylem": "bekle"
+        },
+        "guven": 0.99992,
+        "durum": "uygulandı",
+        "neden": "",
+        "mavlink_taslak": "MAV_CMD_NAV_LOITER_UNLIM",
+        "state": {
+          "x": 2.0,
+          "y": -3.0,
+          "altitude": 4,
+          "heading": 90,
+          "speed": 1,
+          "armed": true,
+          "pilot_override": false
+        }
+      },
+      "sitl_telemetry": {
+        "ack": 0,
+        "actual_mode": "LOITER"
+      }
+    },
+    {
+      "input": "eve dön",
+      "audio_source": false,
+      "controller": {
+        "girdi": "eve dön",
+        "komut": {
+          "eylem": "eve_dön"
+        },
+        "guven": 0.99969,
+        "durum": "onay bekliyor",
+        "neden": "",
+        "mavlink_taslak": null,
+        "state": {
+          "x": 2.0,
+          "y": -3.0,
+          "altitude": 4,
+          "heading": 90,
+          "speed": 1,
+          "armed": true,
+          "pilot_override": false
+        }
+      }
+    },
+    {
+      "input": "onayla",
+      "audio_source": false,
+      "controller": {
+        "girdi": "onayla",
+        "komut": {
+          "eylem": "eve_dön"
+        },
+        "guven": 0.99992,
+        "durum": "uygulandı",
+        "neden": "",
+        "mavlink_taslak": "MAV_CMD_NAV_RETURN_TO_LAUNCH",
+        "state": {
+          "x": 0,
+          "y": 0,
+          "altitude": 0,
+          "heading": 90,
+          "speed": 1,
+          "armed": false,
+          "pilot_override": false
+        }
+      },
+      "sitl_telemetry": {
+        "ack": 0,
+        "actual_mode": "RTL",
+        "armed": false,
+        "relative_alt_m": -0.004,
+        "home_horizontal_error_m": 0.028
+      }
+    }
+  ],
+  "speech_demo": {
+    "file": "asr_samples/sample_08.wav",
+    "asr": "Whisper tiny",
+    "transcript": "Bekle.",
+    "manual_written_confirmation": true
+  },
+  "simulator_sha256": "37e8502e9dd7ed19f4e825c37e2992f4128d41f1cc92837c1dc07a172b62cb1e",
+  "command_line": [
+    "/tmp/odev_sitl/arducopter",
+    "-w",
+    "--model",
+    "quad",
+    "--speedup",
+    "4",
+    "--home",
+    "41.000000,32.000000,10,0",
+    "--defaults",
+    "/workspace/scratch/607aae303b8b/Dort_Odev_Paketi/01_Drone/sitl_stock_copter.parm",
+    "--serial0",
+    "tcp:35149:wait"
+  ],
+  "pilot_arm_verified": true,
+  "status": "PASS",
+  "statustext": [
+    "RCInput: decoding UDP (Pulses)",
+    "Calibrating barometer",
+    "Barometer 1 calibration complete",
+    "Barometer 2 calibration complete",
+    "ArduPilot Ready",
+    "AHRS: DCM active",
+    "RC7: SaveWaypoint LOW",
+    "EKF3 IMU0 initialised",
+    "EKF3 IMU1 initialised",
+    "AHRS: EKF3 active",
+    "EKF3 IMU0 tilt alignment complete",
+    "EKF3 IMU1 tilt alignment complete",
+    "EKF3 IMU0 MAG0 initial yaw alignment complete",
+    "EKF3 IMU1 MAG0 initial yaw alignment complete",
+    "GPS 1: probing for u-blox at 230400 baud",
+    "GPS 1: detected u-blox",
+    "EKF3 IMU0 origin set",
+    "Field Elevation Set: 10m",
+    "EKF3 IMU1 origin set",
+    "EKF3 IMU0 is using GPS",
+    "Arming motors",
+    "EKF3 IMU1 is using GPS",
+    "EKF3 IMU0 MAG0 in-flight yaw alignment complete",
+    "EKF3 IMU1 MAG0 in-flight yaw alignment complete",
+    "SIM Hit ground at 0.499030 m/s",
+    "Disarming motors"
+  ],
+  "firmware_version": "ArduCopter V4.7.3 (official firmware-version.txt)",
+  "firmware_commit": "d9c5097c3d8333435712ffed86bca8ce00c4bb46",
+  "firmware_source": "https://firmware.ardupilot.org/Copter/stable-4.7.3/SITL_x86_64_linux_gnu/arducopter",
+  "stock_defaults_sha256": "5e01345b45d1c6190b28bece5638bbdd4cf1cce35e05bbbf480ab24d2b51aa0e"
+}

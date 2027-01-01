@@ -1,0 +1,90 @@
+dur_AEMH_CKDPORL.wav dur {'eylem': 'bekle'}
+dur_AHCG_NROWETH.wav dur {'eylem': 'reddet'}
+dur_AKZI_CPIZGYV.wav ileri {'eylem': 'reddet'}
+dur_ALBG_CLGDFJH.wav dur {'eylem': 'bekle'}
+iptal_AMFB_ABNTPXF.wav iptal {'eylem': 'iptal'}
+iptal_ANLM_EJFOAUY.wav iptal {'eylem': 'iptal'}
+iptal_APTE_IVOAPED.wav iptal {'eylem': 'iptal'}
+iptal_ARJY_CUGOFZX.wav iptal {'eylem': 'iptal'}
+ileri_AURP_ATMGPRV.wav ileri {'eylem': 'reddet'}
+ileri_AVRM_BEQMNWO.wav geri {'eylem': 'reddet'}
+ileri_AXHC_BYPJTWK.wav ileri {'eylem': 'reddet'}
+ileri_AXVW_AIZUCQJ.wav geri {'eylem': 'reddet'}
+geri_BEUS_ADGXJRZ.wav ileri {'eylem': 'reddet'}
+geri_BJOY_CVTXDJB.wav ileri {'eylem': 'reddet'}
+geri_BKUQ_ANIKHXM.wav geri {'eylem': 'reddet'}
+geri_BKYJ_EKQUWSZ.wav ileri {'eylem': 'reddet'}
+ac_BLOP_GBINTHQ.wav aç {'eylem': 'reddet'}
+ac_BMTO_AZEBNWT.wav aç {'eylem': 'reddet'}
+ac_BOGH_GDYXMQV.wav aç {'eylem': 'reddet'}
+ac_BOKR_AZBNQKS.wav aç {'eylem': 'reddet'}
+{
+  "source": "Murat Kurtkaya, Turkish speech command dataset; Kaggle v1",
+  "source_url": "https://www.kaggle.com/datasets/muratkurtkaya/turkish-speech-command-dataset",
+  "source_license": "CC BY-NC-SA 4.0",
+  "selection": "Fixed class order dur/iptal/ileri/geri/ac; sorted first 10 globally distinct new source speaker tags per class; every prior 20 holdout speaker excluded before acoustic features or model fit.",
+  "method": "MFCC/logmel temporal features + RBF kernel ridge, fixed Model C baseline settings; direct five-word classifier",
+  "train_manifest_sha256": "4bc85abda0610ed90d9b0248b8aa9ac1099dbee541063cef270858eeec3e0cdb",
+  "holdout_manifest_sha256": "52d9f139e1ee9f678607ad2b41c3fe63dbac7f926a191b259e0c959aab05c302",
+  "train_examples": 50,
+  "train_source_speaker_tags": 50,
+  "holdout_examples": 20,
+  "holdout_source_speaker_tags": 20,
+  "overlapping_source_speaker_tags": 0,
+  "classes": [
+    "aç",
+    "dur",
+    "geri",
+    "ileri",
+    "iptal"
+  ],
+  "feature_dim": 769,
+  "ridge": 0.08,
+  "gamma": 0.0013003901170351106,
+  "margin_floor": 0.07,
+  "similarity_floor": 0.06,
+  "raw_keyword_correct": 14,
+  "exact_matches": 18,
+  "exact_accuracy": 0.9,
+  "positive_examples": 8,
+  "positive_exact_json": 6,
+  "negative_examples": 12,
+  "negative_rejections": 12,
+  "false_accepts": 0,
+  "median_inference_ms": 0.781,
+  "feature_extraction_and_fit_ms_including_disk_reads": 47.76,
+  "per_class": {
+    "dur": {
+      "raw_correct": 3,
+      "exact_json": 2,
+      "count": 4
+    },
+    "iptal": {
+      "raw_correct": 4,
+      "exact_json": 4,
+      "count": 4
+    },
+    "ileri": {
+      "raw_correct": 2,
+      "exact_json": 4,
+      "count": 4
+    },
+    "geri": {
+      "raw_correct": 1,
+      "exact_json": 4,
+      "count": 4
+    },
+    "aç": {
+      "raw_correct": 4,
+      "exact_json": 4,
+      "count": 4
+    }
+  },
+  "prior_whisper_same_test": {
+    "exact_matches": 14,
+    "positive_exact_json": 2,
+    "negative_rejections": 12,
+    "false_accepts": 0
+  },
+  "limitations": "Single fixed closed-vocabulary experiment, no holdout tuning; anonymous source tags not individually verified; no out-of-vocabulary or phrase validation, no Whisper fine-tune, no physical vehicle control, no third-party audio or fitted weights distributed."
+}

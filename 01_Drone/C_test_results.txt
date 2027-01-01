@@ -1,0 +1,12 @@
+test_actual_head_learning_and_round_trip (__main__.DirectAudioTests.test_actual_head_learning_and_round_trip) ... ok
+test_features_deterministic (__main__.DirectAudioTests.test_features_deterministic) ... ok
+test_heldout_evidence_and_split (__main__.DirectAudioTests.test_heldout_evidence_and_split) ... ok
+test_same_wav_comparison (__main__.DirectAudioTests.test_same_wav_comparison) ... ok
+test_shared_smoke_raw_evidence (__main__.DirectAudioTests.test_shared_smoke_raw_evidence) ... ok
+test_silence_refuses (__main__.DirectAudioTests.test_silence_refuses) ... ok
+test_waveform_contract (__main__.DirectAudioTests.test_waveform_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.120s
+
+OK

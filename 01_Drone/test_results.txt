@@ -1,0 +1,12 @@
+test_boundaries (test_drone.TestDrone.test_boundaries) ... ok
+test_low_confidence_and_forbidden (test_drone.TestDrone.test_low_confidence_and_forbidden) ... ok
+test_manual_arm_and_confirmation (test_drone.TestDrone.test_manual_arm_and_confirmation) ... ok
+test_numeric_words (test_drone.TestDrone.test_numeric_words) ... ok
+test_out_of_domain_regression (test_drone.TestDrone.test_out_of_domain_regression) ... ok
+test_pilot_and_audio_confirmation (test_drone.TestDrone.test_pilot_and_audio_confirmation) ... ok
+test_scenario (test_drone.TestDrone.test_scenario) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.018s
+
+OK

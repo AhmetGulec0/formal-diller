@@ -1,0 +1,232 @@
+{
+  "source": "Murat Kurtkaya, Turkish speech command dataset, Kaggle, https://www.kaggle.com/datasets/muratkurtkaya/turkish-speech-command-dataset",
+  "license": "CC BY-NC-SA 4.0 (source dataset, educational noncommercial evaluation only; WAVs not redistributed)",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "version": 1,
+  "published": "2021-03-11",
+  "selection": "Before inference: sorted filenames from archive central directory, fixed class order dur/iptal/ileri/geri/ac; first four records per class with speaker tags not used in any previous selected row. dur -> bekle and iptal -> iptal; isolated ileri/geri without distance and ac unsupported -> reject. 20 distinct source-provided speaker tags, no identities inferred.",
+  "archive_size_bytes": 550556984,
+  "range_read_central_directory_sha256": "bf3e511b81dfb2e0889476f10edec8fa518d06c575bd8b90e1c8b87a2b5661ff",
+  "samples": [
+    {
+      "file": "dur_AEMH_CKDPORL.wav",
+      "dataset_path": "database/dur/dur_AEMH_CKDPORL.wav",
+      "speaker_tag": "AEMH",
+      "text": "dur",
+      "expected": {
+        "eylem": "bekle"
+      },
+      "sha256": "2e53dc50687464a55b2d613243b9e0ec0f3f9f3b9a398456f4f5fcc2aa541e59",
+      "retrieved": true
+    },
+    {
+      "file": "dur_AHCG_NROWETH.wav",
+      "dataset_path": "database/dur/dur_AHCG_NROWETH.wav",
+      "speaker_tag": "AHCG",
+      "text": "dur",
+      "expected": {
+        "eylem": "bekle"
+      },
+      "sha256": "3889df0e9b9ca82e76a290f4b86c7808f26e16fa58ddf2ccc186878858f53ed1",
+      "retrieved": true
+    },
+    {
+      "file": "dur_AKZI_CPIZGYV.wav",
+      "dataset_path": "database/dur/dur_AKZI_CPIZGYV.wav",
+      "speaker_tag": "AKZI",
+      "text": "dur",
+      "expected": {
+        "eylem": "bekle"
+      },
+      "sha256": "228bfd61164728e4c888d41d22b69dd7c697f4a8768cc179c1d3a10194395401",
+      "retrieved": true
+    },
+    {
+      "file": "dur_ALBG_CLGDFJH.wav",
+      "dataset_path": "database/dur/dur_ALBG_CLGDFJH.wav",
+      "speaker_tag": "ALBG",
+      "text": "dur",
+      "expected": {
+        "eylem": "bekle"
+      },
+      "sha256": "b429cb7cd9bace0ef59425a66641d3f58ee7951c5289ff63ee2bd45e25663153",
+      "retrieved": true
+    },
+    {
+      "file": "iptal_AMFB_ABNTPXF.wav",
+      "dataset_path": "database/iptal/iptal_AMFB_ABNTPXF.wav",
+      "speaker_tag": "AMFB",
+      "text": "iptal",
+      "expected": {
+        "eylem": "iptal"
+      },
+      "sha256": "3b51bb3008bac94203198c075db8daba892f1ae0d52449f84578ddb013c17255",
+      "retrieved": true
+    },
+    {
+      "file": "iptal_ANLM_EJFOAUY.wav",
+      "dataset_path": "database/iptal/iptal_ANLM_EJFOAUY.wav",
+      "speaker_tag": "ANLM",
+      "text": "iptal",
+      "expected": {
+        "eylem": "iptal"
+      },
+      "sha256": "9e72810a91cb6a666b71982771e8bdffea5948345f4ba2598eda4e27b5312d71",
+      "retrieved": true
+    },
+    {
+      "file": "iptal_APTE_IVOAPED.wav",
+      "dataset_path": "database/iptal/iptal_APTE_IVOAPED.wav",
+      "speaker_tag": "APTE",
+      "text": "iptal",
+      "expected": {
+        "eylem": "iptal"
+      },
+      "sha256": "a7058d3a96b744b7b85c9a5f36e832cf65971c5c58756d381f4129cf454699eb",
+      "retrieved": true
+    },
+    {
+      "file": "iptal_ARJY_CUGOFZX.wav",
+      "dataset_path": "database/iptal/iptal_ARJY_CUGOFZX.wav",
+      "speaker_tag": "ARJY",
+      "text": "iptal",
+      "expected": {
+        "eylem": "iptal"
+      },
+      "sha256": "93bf89397f3f65c0c0857350d1897c10fd5c14384af434449d96f83906d1b68e",
+      "retrieved": true
+    },
+    {
+      "file": "ileri_AURP_ATMGPRV.wav",
+      "dataset_path": "database/ileri/ileri_AURP_ATMGPRV.wav",
+      "speaker_tag": "AURP",
+      "text": "ileri",
+      "expected": {
+        "eylem": "reddet"
+      },
+      "sha256": "040e064324cb1aae9b6efc94b40f916e38a93f26218b21d79f5d781b08d1c6dd",
+      "retrieved": true
+    },
+    {
+      "file": "ileri_AVRM_BEQMNWO.wav",
+      "dataset_path": "database/ileri/ileri_AVRM_BEQMNWO.wav",
+      "speaker_tag": "AVRM",
+      "text": "ileri",
+      "expected": {
+        "eylem": "reddet"
+      },
+      "sha256": "601c9d65ed2041c00d03d6841265ea016f88909c03b77a6532d7def8025cd683",
+      "retrieved": true
+    },
+    {
+      "file": "ileri_AXHC_BYPJTWK.wav",
+      "dataset_path": "database/ileri/ileri_AXHC_BYPJTWK.wav",
+      "speaker_tag": "AXHC",
+      "text": "ileri",
+      "expected": {
+        "eylem": "reddet"
+      },
+      "sha256": "f5d75a39ce7c553f4f9d7ba324ac5e1c80976e49fe7c6937df361f6da07f2167",
+      "retrieved": true
+    },
+    {
+      "file": "ileri_AXVW_AIZUCQJ.wav",
+      "dataset_path": "database/ileri/ileri_AXVW_AIZUCQJ.wav",
+      "speaker_tag": "AXVW",
+      "text": "ileri",
+      "expected": {
+        "eylem": "reddet"
+      },
+      "sha256": "0794473b2fa6e54647c73f781e591cc037f8db7a43efab54cdc2480d515e781d",
+      "retrieved": true
+    },
+    {
+      "file": "geri_BEUS_ADGXJRZ.wav",
+      "dataset_path": "database/geri/geri_BEUS_ADGXJRZ.wav",
+      "speaker_tag": "BEUS",
+      "text": "geri",
+      "expected": {
+        "eylem": "reddet"
+      },
+      "sha256": "c90a6a0d890528ed7d32c3e9f2d44f9f5edc19bf2c45609a204672d0ca890528",
+      "retrieved": true
+    },
+    {
+      "file": "geri_BJOY_CVTXDJB.wav",
+      "dataset_path": "database/geri/geri_BJOY_CVTXDJB.wav",
+      "speaker_tag": "BJOY",
+      "text": "geri",
+      "expected": {
+        "eylem": "reddet"
+      },
+      "sha256": "a7f97e010885000d6b161c676d49beb27705b562cf82c111eafd1eb79820da83",
+      "retrieved": true
+    },
+    {
+      "file": "geri_BKUQ_ANIKHXM.wav",
+      "dataset_path": "database/geri/geri_BKUQ_ANIKHXM.wav",
+      "speaker_tag": "BKUQ",
+      "text": "geri",
+      "expected": {
+        "eylem": "reddet"
+      },
+      "sha256": "c54fce31624fc6dcd7aba7cd76670dca84f033fa2ddc571be3105f6f0c0dfb8e",
+      "retrieved": true
+    },
+    {
+      "file": "geri_BKYJ_EKQUWSZ.wav",
+      "dataset_path": "database/geri/geri_BKYJ_EKQUWSZ.wav",
+      "speaker_tag": "BKYJ",
+      "text": "geri",
+      "expected": {
+        "eylem": "reddet"
+      },
+      "sha256": "40adec4dda40a25eefbc22c9710386ed38c0c7e652ee79bef93c430a0dab6f49",
+      "retrieved": true
+    },
+    {
+      "file": "ac_BLOP_GBINTHQ.wav",
+      "dataset_path": "database/ac/ac_BLOP_GBINTHQ.wav",
+      "speaker_tag": "BLOP",
+      "text": "aç",
+      "expected": {
+        "eylem": "reddet"
+      },
+      "sha256": "c8b5adf5dcbbb39e3003658fb164dbd511ea0e2eb4e07c3a7d8d74c89ac7bb34",
+      "retrieved": true
+    },
+    {
+      "file": "ac_BMTO_AZEBNWT.wav",
+      "dataset_path": "database/ac/ac_BMTO_AZEBNWT.wav",
+      "speaker_tag": "BMTO",
+      "text": "aç",
+      "expected": {
+        "eylem": "reddet"
+      },
+      "sha256": "39d7c58cf50cf79d24e078fd2a3b77ce3d25c70d4704d26351634b7d12505643",
+      "retrieved": true
+    },
+    {
+      "file": "ac_BOGH_GDYXMQV.wav",
+      "dataset_path": "database/ac/ac_BOGH_GDYXMQV.wav",
+      "speaker_tag": "BOGH",
+      "text": "aç",
+      "expected": {
+        "eylem": "reddet"
+      },
+      "sha256": "8696c1e16ef5519f6df849219f51b6aef82b431615619e0d878b0796f6a40d27",
+      "retrieved": true
+    },
+    {
+      "file": "ac_BOKR_AZBNQKS.wav",
+      "dataset_path": "database/ac/ac_BOKR_AZBNQKS.wav",
+      "speaker_tag": "BOKR",
+      "text": "aç",
+      "expected": {
+        "eylem": "reddet"
+      },
+      "sha256": "333d895472aead7a69c805a1c57c56e28a3e810099c79bd47e1d58cf747df60c",
+      "retrieved": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+test_duplicates (test_voice_dataset.VoiceDatasetTests.test_duplicates) ... ok
+test_minimum_speakers (test_voice_dataset.VoiceDatasetTests.test_minimum_speakers) ... ok
+test_speaker_disjoint (test_voice_dataset.VoiceDatasetTests.test_speaker_disjoint) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.003s
+
+OK

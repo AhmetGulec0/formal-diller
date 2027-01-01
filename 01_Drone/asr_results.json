@@ -1,0 +1,302 @@
+{
+  "asr": "Whisper tiny multilingual pretrained (pywhispercpp), CPU only, no prompt/fine-tuning",
+  "model_sha256": "be07e048e1e599ad46341c8d2a135645097a538221678b7acdd1b1919c6e1b21",
+  "dataset": "manifest.json",
+  "evaluation": "synthetic Turkish eSpeak-NG speech, not human or training corpus",
+  "examples": 12,
+  "exact_matches": 3,
+  "exact_accuracy": 0.25,
+  "wer": 0.65625,
+  "cer": 0.3375,
+  "negative_examples": 2,
+  "false_accepts": 0,
+  "median_asr_ms": 489.99,
+  "median_pipeline_ms": 490.44,
+  "results": [
+    {
+      "file": "sample_01.wav",
+      "text": "üç metreye kalk",
+      "label": "kalk",
+      "expected": {
+        "eylem": "kalk",
+        "irtifa": 3
+      },
+      "speed": 140,
+      "pitch": 45,
+      "duration_s": 1.415,
+      "source": "eSpeak-NG TR synthetic TTS",
+      "transcript": "3 metre yakal.",
+      "actual": {
+        "eylem": "reddet"
+      },
+      "intent_confidence": 0.62687,
+      "exact_json": false,
+      "wer_edits": 3,
+      "reference_words": 3,
+      "asr_ms": 579.32,
+      "asr_and_nlu_ms": 580.59,
+      "reason": "düşük model güveni"
+    },
+    {
+      "file": "sample_02.wav",
+      "text": "onayla",
+      "label": "onay",
+      "expected": {
+        "eylem": "onay"
+      },
+      "speed": 155,
+      "pitch": 55,
+      "duration_s": 0.604,
+      "source": "eSpeak-NG TR synthetic TTS",
+      "transcript": "O ne?",
+      "actual": {
+        "eylem": "reddet"
+      },
+      "intent_confidence": 0.91443,
+      "exact_json": false,
+      "wer_edits": 2,
+      "reference_words": 1,
+      "asr_ms": 465.8,
+      "asr_and_nlu_ms": 466.09,
+      "reason": "komut değil"
+    },
+    {
+      "file": "sample_03.wav",
+      "text": "iki metre ileri git",
+      "label": "git:ileri",
+      "expected": {
+        "eylem": "git",
+        "yon": "ileri",
+        "mesafe": 2
+      },
+      "speed": 170,
+      "pitch": 50,
+      "duration_s": 1.358,
+      "source": "eSpeak-NG TR synthetic TTS",
+      "transcript": "iki metre nereye git.",
+      "actual": {
+        "eylem": "reddet"
+      },
+      "intent_confidence": 0.35997,
+      "exact_json": false,
+      "wer_edits": 1,
+      "reference_words": 4,
+      "asr_ms": 504.07,
+      "asr_and_nlu_ms": 504.79,
+      "reason": "düşük model güveni"
+    },
+    {
+      "file": "sample_04.wav",
+      "text": "üç metre sola kay",
+      "label": "git:sol",
+      "expected": {
+        "eylem": "git",
+        "yon": "sol",
+        "mesafe": 3
+      },
+      "speed": 140,
+      "pitch": 45,
+      "duration_s": 1.616,
+      "source": "eSpeak-NG TR synthetic TTS",
+      "transcript": "3 metre sola kai.",
+      "actual": {
+        "eylem": "reddet"
+      },
+      "intent_confidence": 0.99995,
+      "exact_json": false,
+      "wer_edits": 2,
+      "reference_words": 4,
+      "asr_ms": 501.41,
+      "asr_and_nlu_ms": 501.99,
+      "reason": "izinli komut sözlüğü dışında"
+    },
+    {
+      "file": "sample_05.wav",
+      "text": "bir metre yüksel",
+      "label": "irtifa:artır",
+      "expected": {
+        "eylem": "irtifa",
+        "degisim": 1
+      },
+      "speed": 155,
+      "pitch": 55,
+      "duration_s": 1.263,
+      "source": "eSpeak-NG TR synthetic TTS",
+      "transcript": "Bir metre yoksa...",
+      "actual": {
+        "eylem": "reddet"
+      },
+      "intent_confidence": 0.62687,
+      "exact_json": false,
+      "wer_edits": 1,
+      "reference_words": 3,
+      "asr_ms": 448.74,
+      "asr_and_nlu_ms": 449.09,
+      "reason": "düşük model güveni"
+    },
+    {
+      "file": "sample_06.wav",
+      "text": "doksan derece sağa dön",
+      "label": "dön:sağ",
+      "expected": {
+        "eylem": "dön",
+        "yon": "sağ",
+        "aci": 90
+      },
+      "speed": 170,
+      "pitch": 50,
+      "duration_s": 1.574,
+      "source": "eSpeak-NG TR synthetic TTS",
+      "transcript": "Doksan bebege sardım.",
+      "actual": {
+        "eylem": "reddet"
+      },
+      "intent_confidence": 0.52211,
+      "exact_json": false,
+      "wer_edits": 3,
+      "reference_words": 4,
+      "asr_ms": 448.65,
+      "asr_and_nlu_ms": 449.08,
+      "reason": "düşük model güveni"
+    },
+    {
+      "file": "sample_07.wav",
+      "text": "hızını bir yap",
+      "label": "hız",
+      "expected": {
+        "eylem": "hız",
+        "deger": 1
+      },
+      "speed": 140,
+      "pitch": 45,
+      "duration_s": 1.186,
+      "source": "eSpeak-NG TR synthetic TTS",
+      "transcript": "Fırsın her bir yapsın.",
+      "actual": {
+        "eylem": "reddet"
+      },
+      "intent_confidence": 0.77862,
+      "exact_json": false,
+      "wer_edits": 3,
+      "reference_words": 3,
+      "asr_ms": 559.2,
+      "asr_and_nlu_ms": 559.67,
+      "reason": "izinli komut sözlüğü dışında"
+    },
+    {
+      "file": "sample_08.wav",
+      "text": "bekle",
+      "label": "bekle",
+      "expected": {
+        "eylem": "bekle"
+      },
+      "speed": 155,
+      "pitch": 55,
+      "duration_s": 0.538,
+      "source": "eSpeak-NG TR synthetic TTS",
+      "transcript": "Bekle.",
+      "actual": {
+        "eylem": "bekle"
+      },
+      "intent_confidence": 0.99992,
+      "exact_json": true,
+      "wer_edits": 0,
+      "reference_words": 1,
+      "asr_ms": 381.63,
+      "asr_and_nlu_ms": 381.99,
+      "reason": ""
+    },
+    {
+      "file": "sample_09.wav",
+      "text": "eve dön",
+      "label": "eve_dön",
+      "expected": {
+        "eylem": "eve_dön"
+      },
+      "speed": 170,
+      "pitch": 50,
+      "duration_s": 0.669,
+      "source": "eSpeak-NG TR synthetic TTS",
+      "transcript": "Efendim.",
+      "actual": {
+        "eylem": "reddet"
+      },
+      "intent_confidence": 0.67145,
+      "exact_json": false,
+      "wer_edits": 2,
+      "reference_words": 2,
+      "asr_ms": 526.48,
+      "asr_and_nlu_ms": 526.81,
+      "reason": "düşük model güveni"
+    },
+    {
+      "file": "sample_10.wav",
+      "text": "iptal et",
+      "label": "iptal",
+      "expected": {
+        "eylem": "iptal"
+      },
+      "speed": 140,
+      "pitch": 45,
+      "duration_s": 0.805,
+      "source": "eSpeak-NG TR synthetic TTS",
+      "transcript": "Tabet.",
+      "actual": {
+        "eylem": "reddet"
+      },
+      "intent_confidence": 0.67145,
+      "exact_json": false,
+      "wer_edits": 2,
+      "reference_words": 2,
+      "asr_ms": 478.56,
+      "asr_and_nlu_ms": 478.9,
+      "reason": "düşük model güveni"
+    },
+    {
+      "file": "sample_11.wav",
+      "text": "bugün hava güzel",
+      "label": "reddet",
+      "expected": {
+        "eylem": "reddet"
+      },
+      "speed": 155,
+      "pitch": 55,
+      "duration_s": 1.414,
+      "source": "eSpeak-NG TR synthetic TTS",
+      "transcript": "Bugün hafakü meld.",
+      "actual": {
+        "eylem": "reddet"
+      },
+      "intent_confidence": 0.52698,
+      "exact_json": true,
+      "wer_edits": 2,
+      "reference_words": 3,
+      "asr_ms": 503.37,
+      "asr_and_nlu_ms": 503.68,
+      "reason": "düşük model güveni"
+    },
+    {
+      "file": "sample_12.wav",
+      "text": "motoru çalıştır",
+      "label": "reddet",
+      "expected": {
+        "eylem": "reddet"
+      },
+      "speed": 170,
+      "pitch": 50,
+      "duration_s": 1.145,
+      "source": "eSpeak-NG TR synthetic TTS",
+      "transcript": "Motoru çalıştır.",
+      "actual": {
+        "eylem": "reddet"
+      },
+      "intent_confidence": 0.99997,
+      "exact_json": true,
+      "wer_edits": 0,
+      "reference_words": 2,
+      "asr_ms": 438.56,
+      "asr_and_nlu_ms": 438.85,
+      "reason": "komut değil"
+    }
+  ]
+}

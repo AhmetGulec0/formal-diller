@@ -1,0 +1,14 @@
+{
+  "train_examples": 564,
+  "test_examples": 195,
+  "exact_matches": 194,
+  "exact_accuracy": 0.9948717948717949,
+  "negative_examples": 10,
+  "false_accepts": 0,
+  "false_accept_rate": 0.0,
+  "parameters": 5464,
+  "training_seconds": 1.929,
+  "median_text_inference_ms": 0.058,
+  "rejected": 11,
+  "evaluation": "synthetic held-out text templates, not recorded speech or SITL"
+}

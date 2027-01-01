@@ -1,0 +1,27 @@
+{
+  "asr": "Whisper tiny multilingual pretrained (pywhispercpp), CPU only, no prompt/fine-tuning",
+  "model_sha256": "be07e048e1e599ad46341c8d2a135645097a538221678b7acdd1b1919c6e1b21",
+  "dataset": "manifest.json",
+  "evaluation": "synthetic Turkish eSpeak-NG speech, not human or training corpus",
+  "examples": 12,
+  "exact_matches": 3,
+  "exact_accuracy": 0.25,
+  "wer": 0.65625,
+  "cer": 0.3375,
+  "negative_examples": 2,
+  "false_accepts": 0,
+  "median_asr_ms": 489.99,
+  "median_pipeline_ms": 490.44
+}
+sample_01.wav üç metreye kalk => '3 metre yakal.' {'eylem': 'reddet'} FAIL
+sample_02.wav onayla => 'O ne?' {'eylem': 'reddet'} FAIL
+sample_03.wav iki metre ileri git => 'iki metre nereye git.' {'eylem': 'reddet'} FAIL
+sample_04.wav üç metre sola kay => '3 metre sola kai.' {'eylem': 'reddet'} FAIL
+sample_05.wav bir metre yüksel => 'Bir metre yoksa...' {'eylem': 'reddet'} FAIL
+sample_06.wav doksan derece sağa dön => 'Doksan bebege sardım.' {'eylem': 'reddet'} FAIL
+sample_07.wav hızını bir yap => 'Fırsın her bir yapsın.' {'eylem': 'reddet'} FAIL
+sample_08.wav bekle => 'Bekle.' {'eylem': 'bekle'} PASS
+sample_09.wav eve dön => 'Efendim.' {'eylem': 'reddet'} FAIL
+sample_10.wav iptal et => 'Tabet.' {'eylem': 'reddet'} FAIL
+sample_11.wav bugün hava güzel => 'Bugün hafakü meld.' {'eylem': 'reddet'} PASS
+sample_12.wav motoru çalıştır => 'Motoru çalıştır.' {'eylem': 'reddet'} PASS
