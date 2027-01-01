@@ -1,0 +1,54 @@
+{
+  "XOR": {
+    "1": {
+      "kind": "binate",
+      "rise_witness": {
+        "2": false
+      },
+      "fall_witness": {
+        "2": true
+      },
+      "syntactic_both_signs": true
+    },
+    "2": {
+      "kind": "binate",
+      "rise_witness": {
+        "1": false
+      },
+      "fall_witness": {
+        "1": true
+      },
+      "syntactic_both_signs": true
+    }
+  },
+  "Syntactic-but-independent": {
+    "1": {
+      "kind": "independent",
+      "rise_witness": null,
+      "fall_witness": null,
+      "syntactic_both_signs": true
+    },
+    "2": {
+      "kind": "positive_unate",
+      "rise_witness": {
+        "1": false
+      },
+      "fall_witness": null,
+      "syntactic_both_signs": false
+    }
+  },
+  "UNSAT-2": {
+    "1": {
+      "kind": "independent",
+      "rise_witness": null,
+      "fall_witness": null,
+      "syntactic_both_signs": true
+    },
+    "2": {
+      "kind": "independent",
+      "rise_witness": null,
+      "fall_witness": null,
+      "syntactic_both_signs": true
+    }
+  }
+}

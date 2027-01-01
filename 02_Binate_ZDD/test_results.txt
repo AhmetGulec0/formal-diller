@@ -1,0 +1,11 @@
+test_binate (test_zdd_sat.TestZDD.test_binate) ... ok
+test_empty_formula_and_empty_clause (test_zdd_sat.TestZDD.test_empty_formula_and_empty_clause) ... ok
+test_random_against_bruteforce (test_zdd_sat.TestZDD.test_random_against_bruteforce) ... ok
+test_terminals_and_canonical (test_zdd_sat.TestZDD.test_terminals_and_canonical) ... ok
+test_union (test_zdd_sat.TestZDD.test_union) ... ok
+test_unsat_and_tamper (test_zdd_sat.TestZDD.test_unsat_and_tamper) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.050s
+
+OK
