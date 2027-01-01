@@ -1,0 +1,163 @@
+
+=== 01_Drone ===
+test_boundaries (test_drone.TestDrone.test_boundaries) ... ok
+test_low_confidence_and_forbidden (test_drone.TestDrone.test_low_confidence_and_forbidden) ... ok
+test_manual_arm_and_confirmation (test_drone.TestDrone.test_manual_arm_and_confirmation) ... ok
+test_numeric_words (test_drone.TestDrone.test_numeric_words) ... ok
+test_out_of_domain_regression (test_drone.TestDrone.test_out_of_domain_regression) ... ok
+test_pilot_and_audio_confirmation (test_drone.TestDrone.test_pilot_and_audio_confirmation) ... ok
+test_scenario (test_drone.TestDrone.test_scenario) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.022s
+
+OK
+
+=== 01_Drone ===
+{"girdi": "üç metreye kalk", "komut": {"eylem": "kalk", "irtifa": 3}, "guven": 0.99997, "durum": "onay bekliyor", "neden": "", "mavlink_taslak": null, "state": {"x": 0, "y": 0, "altitude": 0, "heading": 0, "speed": 1, "armed": true, "pilot_override": false}}
+{"girdi": "onayla", "komut": {"eylem": "kalk", "irtifa": 3}, "guven": 0.99992, "durum": "uygulandı", "neden": "", "mavlink_taslak": "MAV_CMD_NAV_TAKEOFF", "state": {"x": 0, "y": 0, "altitude": 3, "heading": 0, "speed": 1, "armed": true, "pilot_override": false}}
+{"girdi": "iki metre ileri git", "komut": {"eylem": "git", "yon": "ileri", "mesafe": 2}, "guven": 0.99999, "durum": "uygulandı", "neden": "", "mavlink_taslak": "SET_POSITION_TARGET_LOCAL_NED", "state": {"x": 2.0, "y": 0.0, "altitude": 3, "heading": 0, "speed": 1, "armed": true, "pilot_override": false}}
+{"girdi": "üç metre sola kay", "komut": {"eylem": "git", "yon": "sol", "mesafe": 3}, "guven": 1.0, "durum": "uygulandı", "neden": "", "mavlink_taslak": "SET_POSITION_TARGET_LOCAL_NED", "state": {"x": 2.0, "y": -3.0, "altitude": 3, "heading": 0, "speed": 1, "armed": true, "pilot_override": false}}
+{"girdi": "bir metre yüksel", "komut": {"eylem": "irtifa", "degisim": 1}, "guven": 0.99996, "durum": "uygulandı", "neden": "", "mavlink_taslak": "SET_POSITION_TARGET_LOCAL_NED", "state": {"x": 2.0, "y": -3.0, "altitude": 4, "heading": 0, "speed": 1, "armed": true, "pilot_override": false}}
+{"girdi": "doksan derece sağa dön", "komut": {"eylem": "dön", "yon": "sağ", "aci": 90}, "guven": 0.99998, "durum": "uygulandı", "neden": "", "mavlink_taslak": "MAV_CMD_CONDITION_YAW", "state": {"x": 2.0, "y": -3.0, "altitude": 4, "heading": 90, "speed": 1, "armed": true, "pilot_override": false}}
+{"girdi": "hızı saniyede bir metre yap", "komut": {"eylem": "hız", "deger": 1}, "guven": 0.99999, "durum": "uygulandı", "neden": "", "mavlink_taslak": "MAV_CMD_DO_CHANGE_SPEED", "state": {"x": 2.0, "y": -3.0, "altitude": 4, "heading": 90, "speed": 1, "armed": true, "pilot_override": false}}
+{"girdi": "bekle", "komut": {"eylem": "bekle"}, "guven": 0.99992, "durum": "uygulandı", "neden": "", "mavlink_taslak": "MAV_CMD_NAV_LOITER_UNLIM", "state": {"x": 2.0, "y": -3.0, "altitude": 4, "heading": 90, "speed": 1, "armed": true, "pilot_override": false}}
+{"girdi": "eve dön", "komut": {"eylem": "eve_dön"}, "guven": 0.99969, "durum": "onay bekliyor", "neden": "", "mavlink_taslak": null, "state": {"x": 2.0, "y": -3.0, "altitude": 4, "heading": 90, "speed": 1, "armed": true, "pilot_override": false}}
+{"girdi": "onayla", "komut": {"eylem": "eve_dön"}, "guven": 0.99992, "durum": "uygulandı", "neden": "", "mavlink_taslak": "MAV_CMD_NAV_RETURN_TO_LAUNCH", "state": {"x": 0, "y": 0, "altitude": 0, "heading": 90, "speed": 1, "armed": false, "pilot_override": false}}
+
+=== 02_Binate_ZDD ===
+test_binate (test_zdd_sat.TestZDD.test_binate) ... ok
+test_empty_formula_and_empty_clause (test_zdd_sat.TestZDD.test_empty_formula_and_empty_clause) ... ok
+test_random_against_bruteforce (test_zdd_sat.TestZDD.test_random_against_bruteforce) ... ok
+test_terminals_and_canonical (test_zdd_sat.TestZDD.test_terminals_and_canonical) ... ok
+test_union (test_zdd_sat.TestZDD.test_union) ... ok
+test_unsat_and_tamper (test_zdd_sat.TestZDD.test_unsat_and_tamper) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.055s
+
+OK
+
+=== 02_Binate_ZDD ===
+{
+  "XOR": {
+    "1": {
+      "kind": "binate",
+      "rise_witness": {
+        "2": false
+      },
+      "fall_witness": {
+        "2": true
+      },
+      "syntactic_both_signs": true
+    },
+    "2": {
+      "kind": "binate",
+      "rise_witness": {
+        "1": false
+      },
+      "fall_witness": {
+        "1": true
+      },
+      "syntactic_both_signs": true
+    }
+  },
+  "Syntactic-but-independent": {
+    "1": {
+      "kind": "independent",
+      "rise_witness": null,
+      "fall_witness": null,
+      "syntactic_both_signs": true
+    },
+    "2": {
+      "kind": "positive_unate",
+      "rise_witness": {
+        "1": false
+      },
+      "fall_witness": null,
+      "syntactic_both_signs": false
+    }
+  },
+  "UNSAT-2": {
+    "1": {
+      "kind": "independent",
+      "rise_witness": null,
+      "fall_witness": null,
+      "syntactic_both_signs": true
+    },
+    "2": {
+      "kind": "independent",
+      "rise_witness": null,
+      "fall_witness": null,
+      "syntactic_both_signs": true
+    }
+  }
+}
+36 ölçüm: tamamı model veya ispat ile doğrulandı.
+
+=== 04_Isaguci_Bilgisayar ===
+test_alu_exhaustive (test_logic_cpu.TestLogicCPU.test_alu_exhaustive) ... ok
+test_barbara_and_celarent (test_logic_cpu.TestLogicCPU.test_barbara_and_celarent) ... ok
+test_existential_and_empty_classes (test_logic_cpu.TestLogicCPU.test_existential_and_empty_classes) ... ok
+test_five_predicables (test_logic_cpu.TestLogicCPU.test_five_predicables) ... ok
+test_full_adder (test_logic_cpu.TestLogicCPU.test_full_adder) ... ok
+test_inconsistency (test_logic_cpu.TestLogicCPU.test_inconsistency) ... ok
+test_memory_and_budget (test_logic_cpu.TestLogicCPU.test_memory_and_budget) ... ok
+test_virtual_cpu (test_logic_cpu.TestLogicCPU.test_virtual_cpu) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.660s
+
+OK
+
+=== 04_Isaguci_Bilgisayar ===
+8-bit 250+10 = 4 (carry 1 was recorded)
+Kıyas/çıkarım sonuç kodları: [1, 1, 1, 2] (1=kanıtlandı, 0=çürütüldü, 2=belirsiz, 3=çelişkili)
+['A', 'öğrenci', 'ölümlü'] entailed
+['E', 'öğrenci', 'metal'] entailed
+['A', 'bilgisayar', 'kod_yürütebilir'] entailed
+['A', 'bilgisayar', 'mavi'] unknown
+
+=== 01_Drone ===
+test_audio_requires_written_confirm (test_asr_pipeline.TestASRPipeline.test_audio_requires_written_confirm) ... ok
+test_invalid_wav_format (test_asr_pipeline.TestASRPipeline.test_invalid_wav_format) ... ok
+test_pcm_and_manifest (test_asr_pipeline.TestASRPipeline.test_pcm_and_manifest) ... ok
+test_word_metric (test_asr_pipeline.TestASRPipeline.test_word_metric) ... ok
+test_duplicates (test_voice_dataset.VoiceDatasetTests.test_duplicates) ... ok
+test_minimum_speakers (test_voice_dataset.VoiceDatasetTests.test_minimum_speakers) ... ok
+test_speaker_disjoint (test_voice_dataset.VoiceDatasetTests.test_speaker_disjoint) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.027s
+
+OK
+
+=== 01_Drone ===
+test_actual_head_learning_and_round_trip (__main__.DirectAudioTests.test_actual_head_learning_and_round_trip) ... ok
+test_features_deterministic (__main__.DirectAudioTests.test_features_deterministic) ... ok
+test_heldout_evidence_and_split (__main__.DirectAudioTests.test_heldout_evidence_and_split) ... ok
+test_same_wav_comparison (__main__.DirectAudioTests.test_same_wav_comparison) ... ok
+test_shared_smoke_raw_evidence (__main__.DirectAudioTests.test_shared_smoke_raw_evidence) ... ok
+test_silence_refuses (__main__.DirectAudioTests.test_silence_refuses) ... ok
+test_waveform_contract (__main__.DirectAudioTests.test_waveform_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.137s
+
+OK
+
+=== 03_Sunshine ===
+✔ keeps timestamp, severity and all continuation lines in a text search (2.340482ms)
+✔ combines text search and exact severity while preserving order and indices (0.291526ms)
+✔ recognizes native severity levels and the Critical alias without matching message text (0.267079ms)
+✔ keeps unstructured log output without classifying it as a severity (0.309674ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 131.903288
+
+Bütün paket-içi yerel test komutları başarılı. Gerçek ASR/SITL ve upstream web testleri için bölüm ek doğrulama rehberlerine bakın.

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Node / temporary builds
+node_modules/
+dist/
+build/
+coverage/
+
+# Local editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets and external local data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.onnx
+*.bin
+# Intentionally retain checked-in NPZ models, synthetic WAVs and test evidence.
