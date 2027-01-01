@@ -1,0 +1,155 @@
+[
+  {
+    "file": "sample_01.wav",
+    "text": "üç metreye kalk",
+    "label": "kalk",
+    "expected": {
+      "eylem": "kalk",
+      "irtifa": 3
+    },
+    "speed": 140,
+    "pitch": 45,
+    "duration_s": 1.415,
+    "source": "eSpeak-NG TR synthetic TTS"
+  },
+  {
+    "file": "sample_02.wav",
+    "text": "onayla",
+    "label": "onay",
+    "expected": {
+      "eylem": "onay"
+    },
+    "speed": 155,
+    "pitch": 55,
+    "duration_s": 0.604,
+    "source": "eSpeak-NG TR synthetic TTS"
+  },
+  {
+    "file": "sample_03.wav",
+    "text": "iki metre ileri git",
+    "label": "git:ileri",
+    "expected": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 2
+    },
+    "speed": 170,
+    "pitch": 50,
+    "duration_s": 1.358,
+    "source": "eSpeak-NG TR synthetic TTS"
+  },
+  {
+    "file": "sample_04.wav",
+    "text": "üç metre sola kay",
+    "label": "git:sol",
+    "expected": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 3
+    },
+    "speed": 140,
+    "pitch": 45,
+    "duration_s": 1.616,
+    "source": "eSpeak-NG TR synthetic TTS"
+  },
+  {
+    "file": "sample_05.wav",
+    "text": "bir metre yüksel",
+    "label": "irtifa:artır",
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": 1
+    },
+    "speed": 155,
+    "pitch": 55,
+    "duration_s": 1.263,
+    "source": "eSpeak-NG TR synthetic TTS"
+  },
+  {
+    "file": "sample_06.wav",
+    "text": "doksan derece sağa dön",
+    "label": "dön:sağ",
+    "expected": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 90
+    },
+    "speed": 170,
+    "pitch": 50,
+    "duration_s": 1.574,
+    "source": "eSpeak-NG TR synthetic TTS"
+  },
+  {
+    "file": "sample_07.wav",
+    "text": "hızını bir yap",
+    "label": "hız",
+    "expected": {
+      "eylem": "hız",
+      "deger": 1
+    },
+    "speed": 140,
+    "pitch": 45,
+    "duration_s": 1.186,
+    "source": "eSpeak-NG TR synthetic TTS"
+  },
+  {
+    "file": "sample_08.wav",
+    "text": "bekle",
+    "label": "bekle",
+    "expected": {
+      "eylem": "bekle"
+    },
+    "speed": 155,
+    "pitch": 55,
+    "duration_s": 0.538,
+    "source": "eSpeak-NG TR synthetic TTS"
+  },
+  {
+    "file": "sample_09.wav",
+    "text": "eve dön",
+    "label": "eve_dön",
+    "expected": {
+      "eylem": "eve_dön"
+    },
+    "speed": 170,
+    "pitch": 50,
+    "duration_s": 0.669,
+    "source": "eSpeak-NG TR synthetic TTS"
+  },
+  {
+    "file": "sample_10.wav",
+    "text": "iptal et",
+    "label": "iptal",
+    "expected": {
+      "eylem": "iptal"
+    },
+    "speed": 140,
+    "pitch": 45,
+    "duration_s": 0.805,
+    "source": "eSpeak-NG TR synthetic TTS"
+  },
+  {
+    "file": "sample_11.wav",
+    "text": "bugün hava güzel",
+    "label": "reddet",
+    "expected": {
+      "eylem": "reddet"
+    },
+    "speed": 155,
+    "pitch": 55,
+    "duration_s": 1.414,
+    "source": "eSpeak-NG TR synthetic TTS"
+  },
+  {
+    "file": "sample_12.wav",
+    "text": "motoru çalıştır",
+    "label": "reddet",
+    "expected": {
+      "eylem": "reddet"
+    },
+    "speed": 170,
+    "pitch": 50,
+    "duration_s": 1.145,
+    "source": "eSpeak-NG TR synthetic TTS"
+  }
+]
