@@ -1,0 +1,258 @@
+[
+  {
+    "text": "burada dur lütfen",
+    "template": "burada dur lütfen",
+    "label": "bekle",
+    "slot": null,
+    "file": "heldout_01.wav",
+    "expected": {
+      "eylem": "bekle"
+    },
+    "speed": 148,
+    "pitch": 62,
+    "duration_s": 1.386,
+    "source": "eSpeak-NG Turkish synthetic speech",
+    "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap"
+  },
+  {
+    "text": "kırk beş derece sağa doğru dön",
+    "template": "{n} derece sağa doğru dön",
+    "label": "dön:sağ",
+    "slot": 45,
+    "file": "heldout_02.wav",
+    "expected": {
+      "eylem": "dön",
+      "yon": "sağ",
+      "aci": 45
+    },
+    "speed": 176,
+    "pitch": 40,
+    "duration_s": 2.065,
+    "source": "eSpeak-NG Turkish synthetic speech",
+    "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap"
+  },
+  {
+    "text": "otuz derece sola doğru dön",
+    "template": "{n} derece sola doğru dön",
+    "label": "dön:sol",
+    "slot": 30,
+    "file": "heldout_03.wav",
+    "expected": {
+      "eylem": "dön",
+      "yon": "sol",
+      "aci": 30
+    },
+    "speed": 148,
+    "pitch": 62,
+    "duration_s": 2.214,
+    "source": "eSpeak-NG Turkish synthetic speech",
+    "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap"
+  },
+  {
+    "text": "eve dön lütfen",
+    "template": "eve dön lütfen",
+    "label": "eve_dön",
+    "slot": null,
+    "file": "heldout_04.wav",
+    "expected": {
+      "eylem": "eve_dön"
+    },
+    "speed": 176,
+    "pitch": 40,
+    "duration_s": 1.04,
+    "source": "eSpeak-NG Turkish synthetic speech",
+    "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap"
+  },
+  {
+    "text": "geri dört metre ilerle",
+    "template": "geri {n} metre ilerle",
+    "label": "git:geri",
+    "slot": 4,
+    "file": "heldout_05.wav",
+    "expected": {
+      "eylem": "git",
+      "yon": "geri",
+      "mesafe": 4
+    },
+    "speed": 148,
+    "pitch": 62,
+    "duration_s": 1.801,
+    "source": "eSpeak-NG Turkish synthetic speech",
+    "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap"
+  },
+  {
+    "text": "ileri beş metre ilerle",
+    "template": "ileri {n} metre ilerle",
+    "label": "git:ileri",
+    "slot": 5,
+    "file": "heldout_06.wav",
+    "expected": {
+      "eylem": "git",
+      "yon": "ileri",
+      "mesafe": 5
+    },
+    "speed": 176,
+    "pitch": 40,
+    "duration_s": 1.47,
+    "source": "eSpeak-NG Turkish synthetic speech",
+    "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap"
+  },
+  {
+    "text": "sağa bir metre ilerle",
+    "template": "sağa {n} metre ilerle",
+    "label": "git:sağ",
+    "slot": 1,
+    "file": "heldout_07.wav",
+    "expected": {
+      "eylem": "git",
+      "yon": "sağ",
+      "mesafe": 1
+    },
+    "speed": 148,
+    "pitch": 62,
+    "duration_s": 1.676,
+    "source": "eSpeak-NG Turkish synthetic speech",
+    "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap"
+  },
+  {
+    "text": "sola dört metre ilerle",
+    "template": "sola {n} metre ilerle",
+    "label": "git:sol",
+    "slot": 4,
+    "file": "heldout_08.wav",
+    "expected": {
+      "eylem": "git",
+      "yon": "sol",
+      "mesafe": 4
+    },
+    "speed": 176,
+    "pitch": 40,
+    "duration_s": 1.56,
+    "source": "eSpeak-NG Turkish synthetic speech",
+    "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap"
+  },
+  {
+    "text": "hız bir olsun",
+    "template": "hız {n} olsun",
+    "label": "hız",
+    "slot": 1,
+    "file": "heldout_09.wav",
+    "expected": {
+      "eylem": "hız",
+      "deger": 1
+    },
+    "speed": 148,
+    "pitch": 62,
+    "duration_s": 1.124,
+    "source": "eSpeak-NG Turkish synthetic speech",
+    "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap"
+  },
+  {
+    "text": "hemen iniş yap",
+    "template": "hemen iniş yap",
+    "label": "in",
+    "slot": null,
+    "file": "heldout_10.wav",
+    "expected": {
+      "eylem": "in"
+    },
+    "speed": 176,
+    "pitch": 40,
+    "duration_s": 0.933,
+    "source": "eSpeak-NG Turkish synthetic speech",
+    "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap"
+  },
+  {
+    "text": "komuttan vazgeç",
+    "template": "komuttan vazgeç",
+    "label": "iptal",
+    "slot": null,
+    "file": "heldout_11.wav",
+    "expected": {
+      "eylem": "iptal"
+    },
+    "speed": 148,
+    "pitch": 62,
+    "duration_s": 1.464,
+    "source": "eSpeak-NG Turkish synthetic speech",
+    "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap"
+  },
+  {
+    "text": "üç metre daha yüksel",
+    "template": "{n} metre daha yüksel",
+    "label": "irtifa:artır",
+    "slot": 3,
+    "file": "heldout_12.wav",
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": 3
+    },
+    "speed": 176,
+    "pitch": 40,
+    "duration_s": 1.463,
+    "source": "eSpeak-NG Turkish synthetic speech",
+    "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap"
+  },
+  {
+    "text": "üç metre daha alçal",
+    "template": "{n} metre daha alçal",
+    "label": "irtifa:azalt",
+    "slot": 3,
+    "file": "heldout_13.wav",
+    "expected": {
+      "eylem": "irtifa",
+      "degisim": -3
+    },
+    "speed": 148,
+    "pitch": 62,
+    "duration_s": 1.694,
+    "source": "eSpeak-NG Turkish synthetic speech",
+    "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap"
+  },
+  {
+    "text": "havaya kalk",
+    "template": "havaya kalk",
+    "label": "kalk",
+    "slot": null,
+    "file": "heldout_14.wav",
+    "expected": {
+      "eylem": "kalk",
+      "irtifa": 3
+    },
+    "speed": 176,
+    "pitch": 40,
+    "duration_s": 0.867,
+    "source": "eSpeak-NG Turkish synthetic speech",
+    "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap"
+  },
+  {
+    "text": "işlemi onayla",
+    "template": "işlemi onayla",
+    "label": "onay",
+    "slot": null,
+    "file": "heldout_15.wav",
+    "expected": {
+      "eylem": "onay"
+    },
+    "speed": 148,
+    "pitch": 62,
+    "duration_s": 1.139,
+    "source": "eSpeak-NG Turkish synthetic speech",
+    "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap"
+  },
+  {
+    "text": "yere alçal ve in",
+    "template": "yere alçal ve in",
+    "label": "reddet",
+    "slot": null,
+    "file": "heldout_16.wav",
+    "expected": {
+      "eylem": "reddet"
+    },
+    "speed": 176,
+    "pitch": 40,
+    "duration_s": 1.187,
+    "source": "eSpeak-NG Turkish synthetic speech",
+    "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap"
+  }
+]

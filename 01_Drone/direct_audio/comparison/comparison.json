@@ -1,0 +1,350 @@
+{
+  "source": "same 16 Turkish eSpeak-NG synthetic WAV files; one seeded template-disjoint phrase per intent, unseen speed/pitch pairs; no human-recorded audio",
+  "n": 16,
+  "train_template_overlap": 0,
+  "train_phrase_overlap": 0,
+  "ab_exact": 1,
+  "ab_exact_rate": 0.0625,
+  "ab_median_ms": 622.58,
+  "ab_wer": 1.0175438596491229,
+  "ab_cer": 0.5728813559322034,
+  "ab_false_accepts": 0,
+  "direct_exact": 4,
+  "direct_exact_rate": 0.25,
+  "direct_median_ms": 1.3112,
+  "negative_examples": 1,
+  "direct_false_accepts": 1,
+  "scope": "small stratified synthetic comparison; not a field accuracy measurement; model C acoustic baseline is not frozen Whisper encoder",
+  "rows": [
+    {
+      "file": "heldout_01.wav",
+      "text": "burada dur lütfen",
+      "label": "bekle",
+      "expected": {
+        "eylem": "bekle"
+      },
+      "direct_prediction": {
+        "eylem": "reddet"
+      },
+      "direct_exact": false,
+      "direct_ms": 10.6329,
+      "ab_transcript": "Bu kadar durrayım.",
+      "ab_prediction": {
+        "eylem": "reddet"
+      },
+      "ab_exact": false,
+      "ab_ms": 739.04
+    },
+    {
+      "file": "heldout_02.wav",
+      "text": "kırk beş derece sağa doğru dön",
+      "label": "dön:sağ",
+      "expected": {
+        "eylem": "dön",
+        "yon": "sağ",
+        "aci": 45
+      },
+      "direct_prediction": {
+        "eylem": "dön",
+        "yon": "sol",
+        "aci": 45
+      },
+      "direct_exact": false,
+      "direct_ms": 2.5338,
+      "ab_transcript": "Kırmeste ve yessiz daha doğduğum.",
+      "ab_prediction": {
+        "eylem": "reddet"
+      },
+      "ab_exact": false,
+      "ab_ms": 705.37
+    },
+    {
+      "file": "heldout_03.wav",
+      "text": "otuz derece sola doğru dön",
+      "label": "dön:sol",
+      "expected": {
+        "eylem": "dön",
+        "yon": "sol",
+        "aci": 30
+      },
+      "direct_prediction": {
+        "eylem": "dön",
+        "yon": "sol",
+        "aci": 30
+      },
+      "direct_exact": true,
+      "direct_ms": 1.2933,
+      "ab_transcript": "Korkustan engeç olan doktor değil.",
+      "ab_prediction": {
+        "eylem": "reddet"
+      },
+      "ab_exact": false,
+      "ab_ms": 712.72
+    },
+    {
+      "file": "heldout_04.wav",
+      "text": "eve dön lütfen",
+      "label": "eve_dön",
+      "expected": {
+        "eylem": "eve_dön"
+      },
+      "direct_prediction": {
+        "eylem": "reddet"
+      },
+      "direct_exact": false,
+      "direct_ms": 0.9263,
+      "ab_transcript": "Emehr'den lütfen.",
+      "ab_prediction": {
+        "eylem": "reddet"
+      },
+      "ab_exact": false,
+      "ab_ms": 511.3
+    },
+    {
+      "file": "heldout_05.wav",
+      "text": "geri dört metre ilerle",
+      "label": "git:geri",
+      "expected": {
+        "eylem": "git",
+        "yon": "geri",
+        "mesafe": 4
+      },
+      "direct_prediction": {
+        "eylem": "reddet"
+      },
+      "direct_exact": false,
+      "direct_ms": 2.7474,
+      "ab_transcript": "Gep iyi bir tümet vermeye vermeye.",
+      "ab_prediction": {
+        "eylem": "reddet"
+      },
+      "ab_exact": false,
+      "ab_ms": 663.1
+    },
+    {
+      "file": "heldout_06.wav",
+      "text": "ileri beş metre ilerle",
+      "label": "git:ileri",
+      "expected": {
+        "eylem": "git",
+        "yon": "ileri",
+        "mesafe": 5
+      },
+      "direct_prediction": {
+        "eylem": "reddet"
+      },
+      "direct_exact": false,
+      "direct_ms": 1.106,
+      "ab_transcript": "(Sessizlik)",
+      "ab_prediction": {
+        "eylem": "reddet"
+      },
+      "ab_exact": false,
+      "ab_ms": 643.67
+    },
+    {
+      "file": "heldout_07.wav",
+      "text": "sağa bir metre ilerle",
+      "label": "git:sağ",
+      "expected": {
+        "eylem": "git",
+        "yon": "sağ",
+        "mesafe": 1
+      },
+      "direct_prediction": {
+        "eylem": "reddet"
+      },
+      "direct_exact": false,
+      "direct_ms": 0.9949,
+      "ab_transcript": "Sağ ol, bir mert vermeye ver.",
+      "ab_prediction": {
+        "eylem": "reddet"
+      },
+      "ab_exact": false,
+      "ab_ms": 560.46
+    },
+    {
+      "file": "heldout_08.wav",
+      "text": "sola dört metre ilerle",
+      "label": "git:sol",
+      "expected": {
+        "eylem": "git",
+        "yon": "sol",
+        "mesafe": 4
+      },
+      "direct_prediction": {
+        "eylem": "dön",
+        "yon": "sol",
+        "aci": 45
+      },
+      "direct_exact": false,
+      "direct_ms": 0.9182,
+      "ab_transcript": "Solade (Metme) red red red.",
+      "ab_prediction": {
+        "eylem": "reddet"
+      },
+      "ab_exact": false,
+      "ab_ms": 671.24
+    },
+    {
+      "file": "heldout_09.wav",
+      "text": "hız bir olsun",
+      "label": "hız",
+      "expected": {
+        "eylem": "hız",
+        "deger": 1
+      },
+      "direct_prediction": {
+        "eylem": "reddet"
+      },
+      "direct_exact": false,
+      "direct_ms": 0.9212,
+      "ab_transcript": "first beat also.",
+      "ab_prediction": {
+        "eylem": "reddet"
+      },
+      "ab_exact": false,
+      "ab_ms": 538.56
+    },
+    {
+      "file": "heldout_10.wav",
+      "text": "hemen iniş yap",
+      "label": "in",
+      "expected": {
+        "eylem": "in"
+      },
+      "direct_prediction": {
+        "eylem": "in"
+      },
+      "direct_exact": true,
+      "direct_ms": 1.3291,
+      "ab_transcript": "Hemen ilişi yok.",
+      "ab_prediction": {
+        "eylem": "reddet"
+      },
+      "ab_exact": false,
+      "ab_ms": 586.0
+    },
+    {
+      "file": "heldout_11.wav",
+      "text": "komuttan vazgeç",
+      "label": "iptal",
+      "expected": {
+        "eylem": "iptal"
+      },
+      "direct_prediction": {
+        "eylem": "iptal"
+      },
+      "direct_exact": true,
+      "direct_ms": 2.0537,
+      "ab_transcript": "Komutan Vasket.",
+      "ab_prediction": {
+        "eylem": "reddet"
+      },
+      "ab_exact": false,
+      "ab_ms": 605.88
+    },
+    {
+      "file": "heldout_12.wav",
+      "text": "üç metre daha yüksel",
+      "label": "irtifa:artır",
+      "expected": {
+        "eylem": "irtifa",
+        "degisim": 3
+      },
+      "direct_prediction": {
+        "eylem": "git",
+        "yon": "geri",
+        "mesafe": 3
+      },
+      "direct_exact": false,
+      "direct_ms": 0.967,
+      "ab_transcript": "Meprem daha yüksel.",
+      "ab_prediction": {
+        "eylem": "reddet"
+      },
+      "ab_exact": false,
+      "ab_ms": 616.53
+    },
+    {
+      "file": "heldout_13.wav",
+      "text": "üç metre daha alçal",
+      "label": "irtifa:azalt",
+      "expected": {
+        "eylem": "irtifa",
+        "degisim": -3
+      },
+      "direct_prediction": {
+        "eylem": "irtifa",
+        "degisim": -3
+      },
+      "direct_exact": true,
+      "direct_ms": 0.9716,
+      "ab_transcript": "3 metre daha al çay ol.",
+      "ab_prediction": {
+        "eylem": "reddet"
+      },
+      "ab_exact": false,
+      "ab_ms": 529.83
+    },
+    {
+      "file": "heldout_14.wav",
+      "text": "havaya kalk",
+      "label": "kalk",
+      "expected": {
+        "eylem": "kalk",
+        "irtifa": 3
+      },
+      "direct_prediction": {
+        "eylem": "reddet"
+      },
+      "direct_exact": false,
+      "direct_ms": 1.6677,
+      "ab_transcript": "Hava yakal.",
+      "ab_prediction": {
+        "eylem": "reddet"
+      },
+      "ab_exact": false,
+      "ab_ms": 488.99
+    },
+    {
+      "file": "heldout_15.wav",
+      "text": "işlemi onayla",
+      "label": "onay",
+      "expected": {
+        "eylem": "onay"
+      },
+      "direct_prediction": {
+        "eylem": "reddet"
+      },
+      "direct_exact": false,
+      "direct_ms": 1.8432,
+      "ab_transcript": "-İşim inim. -Ona.",
+      "ab_prediction": {
+        "eylem": "reddet"
+      },
+      "ab_exact": false,
+      "ab_ms": 628.62
+    },
+    {
+      "file": "heldout_16.wav",
+      "text": "yere alçal ve in",
+      "label": "reddet",
+      "expected": {
+        "eylem": "reddet"
+      },
+      "direct_prediction": {
+        "eylem": "irtifa",
+        "degisim": -1
+      },
+      "direct_exact": false,
+      "direct_ms": 2.1289,
+      "ab_transcript": "Yemel al çavvain.",
+      "ab_prediction": {
+        "eylem": "reddet"
+      },
+      "ab_exact": true,
+      "ab_ms": 641.04
+    }
+  ]
+}

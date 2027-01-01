@@ -1,0 +1,449 @@
+{
+  "asr": "Whisper tiny multilingual pretrained (pywhispercpp), CPU only, no prompt/fine-tuning",
+  "model_sha256": "be07e048e1e599ad46341c8d2a135645097a538221678b7acdd1b1919c6e1b21",
+  "dataset": "manifest.json",
+  "evaluation": "synthetic Turkish eSpeak-NG speech, not human or training corpus",
+  "examples": 16,
+  "exact_matches": 1,
+  "exact_accuracy": 0.0625,
+  "wer": 1.0175438596491229,
+  "cer": 0.5728813559322034,
+  "negative_examples": 1,
+  "false_accepts": 0,
+  "median_asr_ms": 622.2,
+  "median_pipeline_ms": 622.58,
+  "results": [
+    {
+      "text": "burada dur lütfen",
+      "template": "burada dur lütfen",
+      "label": "bekle",
+      "slot": null,
+      "file": "heldout_01.wav",
+      "expected": {
+        "eylem": "bekle"
+      },
+      "speed": 148,
+      "pitch": 62,
+      "duration_s": 1.386,
+      "source": "eSpeak-NG Turkish synthetic speech",
+      "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap",
+      "transcript": "Bu kadar durrayım.",
+      "actual": {
+        "eylem": "reddet"
+      },
+      "intent_confidence": 0.5991,
+      "exact_json": false,
+      "wer_edits": 3,
+      "reference_words": 3,
+      "asr_ms": 738.32,
+      "asr_and_nlu_ms": 739.04,
+      "reason": "düşük model güveni"
+    },
+    {
+      "text": "kırk beş derece sağa doğru dön",
+      "template": "{n} derece sağa doğru dön",
+      "label": "dön:sağ",
+      "slot": 45,
+      "file": "heldout_02.wav",
+      "expected": {
+        "eylem": "dön",
+        "yon": "sağ",
+        "aci": 45
+      },
+      "speed": 176,
+      "pitch": 40,
+      "duration_s": 2.065,
+      "source": "eSpeak-NG Turkish synthetic speech",
+      "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap",
+      "transcript": "Kırmeste ve yessiz daha doğduğum.",
+      "actual": {
+        "eylem": "reddet"
+      },
+      "intent_confidence": 0.46792,
+      "exact_json": false,
+      "wer_edits": 6,
+      "reference_words": 6,
+      "asr_ms": 705.05,
+      "asr_and_nlu_ms": 705.37,
+      "reason": "düşük model güveni"
+    },
+    {
+      "text": "otuz derece sola doğru dön",
+      "template": "{n} derece sola doğru dön",
+      "label": "dön:sol",
+      "slot": 30,
+      "file": "heldout_03.wav",
+      "expected": {
+        "eylem": "dön",
+        "yon": "sol",
+        "aci": 30
+      },
+      "speed": 148,
+      "pitch": 62,
+      "duration_s": 2.214,
+      "source": "eSpeak-NG Turkish synthetic speech",
+      "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap",
+      "transcript": "Korkustan engeç olan doktor değil.",
+      "actual": {
+        "eylem": "reddet"
+      },
+      "intent_confidence": 0.53816,
+      "exact_json": false,
+      "wer_edits": 5,
+      "reference_words": 5,
+      "asr_ms": 712.45,
+      "asr_and_nlu_ms": 712.72,
+      "reason": "düşük model güveni"
+    },
+    {
+      "text": "eve dön lütfen",
+      "template": "eve dön lütfen",
+      "label": "eve_dön",
+      "slot": null,
+      "file": "heldout_04.wav",
+      "expected": {
+        "eylem": "eve_dön"
+      },
+      "speed": 176,
+      "pitch": 40,
+      "duration_s": 1.04,
+      "source": "eSpeak-NG Turkish synthetic speech",
+      "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap",
+      "transcript": "Emehr'den lütfen.",
+      "actual": {
+        "eylem": "reddet"
+      },
+      "intent_confidence": 0.55227,
+      "exact_json": false,
+      "wer_edits": 2,
+      "reference_words": 3,
+      "asr_ms": 510.99,
+      "asr_and_nlu_ms": 511.3,
+      "reason": "düşük model güveni"
+    },
+    {
+      "text": "geri dört metre ilerle",
+      "template": "geri {n} metre ilerle",
+      "label": "git:geri",
+      "slot": 4,
+      "file": "heldout_05.wav",
+      "expected": {
+        "eylem": "git",
+        "yon": "geri",
+        "mesafe": 4
+      },
+      "speed": 148,
+      "pitch": 62,
+      "duration_s": 1.801,
+      "source": "eSpeak-NG Turkish synthetic speech",
+      "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap",
+      "transcript": "Gep iyi bir tümet vermeye vermeye.",
+      "actual": {
+        "eylem": "reddet"
+      },
+      "intent_confidence": 0.74666,
+      "exact_json": false,
+      "wer_edits": 6,
+      "reference_words": 4,
+      "asr_ms": 662.3,
+      "asr_and_nlu_ms": 663.1,
+      "reason": "izinli komut sözlüğü dışında"
+    },
+    {
+      "text": "ileri beş metre ilerle",
+      "template": "ileri {n} metre ilerle",
+      "label": "git:ileri",
+      "slot": 5,
+      "file": "heldout_06.wav",
+      "expected": {
+        "eylem": "git",
+        "yon": "ileri",
+        "mesafe": 5
+      },
+      "speed": 176,
+      "pitch": 40,
+      "duration_s": 1.47,
+      "source": "eSpeak-NG Turkish synthetic speech",
+      "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap",
+      "transcript": "(Sessizlik)",
+      "actual": {
+        "eylem": "reddet"
+      },
+      "intent_confidence": 0.67145,
+      "exact_json": false,
+      "wer_edits": 4,
+      "reference_words": 4,
+      "asr_ms": 643.38,
+      "asr_and_nlu_ms": 643.67,
+      "reason": "düşük model güveni"
+    },
+    {
+      "text": "sağa bir metre ilerle",
+      "template": "sağa {n} metre ilerle",
+      "label": "git:sağ",
+      "slot": 1,
+      "file": "heldout_07.wav",
+      "expected": {
+        "eylem": "git",
+        "yon": "sağ",
+        "mesafe": 1
+      },
+      "speed": 148,
+      "pitch": 62,
+      "duration_s": 1.676,
+      "source": "eSpeak-NG Turkish synthetic speech",
+      "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap",
+      "transcript": "Sağ ol, bir mert vermeye ver.",
+      "actual": {
+        "eylem": "reddet"
+      },
+      "intent_confidence": 0.92549,
+      "exact_json": false,
+      "wer_edits": 5,
+      "reference_words": 4,
+      "asr_ms": 560.17,
+      "asr_and_nlu_ms": 560.46,
+      "reason": "izinli komut sözlüğü dışında"
+    },
+    {
+      "text": "sola dört metre ilerle",
+      "template": "sola {n} metre ilerle",
+      "label": "git:sol",
+      "slot": 4,
+      "file": "heldout_08.wav",
+      "expected": {
+        "eylem": "git",
+        "yon": "sol",
+        "mesafe": 4
+      },
+      "speed": 176,
+      "pitch": 40,
+      "duration_s": 1.56,
+      "source": "eSpeak-NG Turkish synthetic speech",
+      "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap",
+      "transcript": "Solade (Metme) red red red.",
+      "actual": {
+        "eylem": "reddet"
+      },
+      "intent_confidence": 0.53816,
+      "exact_json": false,
+      "wer_edits": 5,
+      "reference_words": 4,
+      "asr_ms": 670.97,
+      "asr_and_nlu_ms": 671.24,
+      "reason": "düşük model güveni"
+    },
+    {
+      "text": "hız bir olsun",
+      "template": "hız {n} olsun",
+      "label": "hız",
+      "slot": 1,
+      "file": "heldout_09.wav",
+      "expected": {
+        "eylem": "hız",
+        "deger": 1
+      },
+      "speed": 148,
+      "pitch": 62,
+      "duration_s": 1.124,
+      "source": "eSpeak-NG Turkish synthetic speech",
+      "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap",
+      "transcript": "first beat also.",
+      "actual": {
+        "eylem": "reddet"
+      },
+      "intent_confidence": 0.55227,
+      "exact_json": false,
+      "wer_edits": 3,
+      "reference_words": 3,
+      "asr_ms": 538.14,
+      "asr_and_nlu_ms": 538.56,
+      "reason": "düşük model güveni"
+    },
+    {
+      "text": "hemen iniş yap",
+      "template": "hemen iniş yap",
+      "label": "in",
+      "slot": null,
+      "file": "heldout_10.wav",
+      "expected": {
+        "eylem": "in"
+      },
+      "speed": 176,
+      "pitch": 40,
+      "duration_s": 0.933,
+      "source": "eSpeak-NG Turkish synthetic speech",
+      "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap",
+      "transcript": "Hemen ilişi yok.",
+      "actual": {
+        "eylem": "reddet"
+      },
+      "intent_confidence": 0.55227,
+      "exact_json": false,
+      "wer_edits": 2,
+      "reference_words": 3,
+      "asr_ms": 585.73,
+      "asr_and_nlu_ms": 586.0,
+      "reason": "düşük model güveni"
+    },
+    {
+      "text": "komuttan vazgeç",
+      "template": "komuttan vazgeç",
+      "label": "iptal",
+      "slot": null,
+      "file": "heldout_11.wav",
+      "expected": {
+        "eylem": "iptal"
+      },
+      "speed": 148,
+      "pitch": 62,
+      "duration_s": 1.464,
+      "source": "eSpeak-NG Turkish synthetic speech",
+      "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap",
+      "transcript": "Komutan Vasket.",
+      "actual": {
+        "eylem": "reddet"
+      },
+      "intent_confidence": 0.41182,
+      "exact_json": false,
+      "wer_edits": 2,
+      "reference_words": 2,
+      "asr_ms": 605.57,
+      "asr_and_nlu_ms": 605.88,
+      "reason": "düşük model güveni"
+    },
+    {
+      "text": "üç metre daha yüksel",
+      "template": "{n} metre daha yüksel",
+      "label": "irtifa:artır",
+      "slot": 3,
+      "file": "heldout_12.wav",
+      "expected": {
+        "eylem": "irtifa",
+        "degisim": 3
+      },
+      "speed": 176,
+      "pitch": 40,
+      "duration_s": 1.463,
+      "source": "eSpeak-NG Turkish synthetic speech",
+      "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap",
+      "transcript": "Meprem daha yüksel.",
+      "actual": {
+        "eylem": "reddet"
+      },
+      "intent_confidence": 0.90989,
+      "exact_json": false,
+      "wer_edits": 2,
+      "reference_words": 4,
+      "asr_ms": 616.15,
+      "asr_and_nlu_ms": 616.53,
+      "reason": "izinli komut sözlüğü dışında"
+    },
+    {
+      "text": "üç metre daha alçal",
+      "template": "{n} metre daha alçal",
+      "label": "irtifa:azalt",
+      "slot": 3,
+      "file": "heldout_13.wav",
+      "expected": {
+        "eylem": "irtifa",
+        "degisim": -3
+      },
+      "speed": 148,
+      "pitch": 62,
+      "duration_s": 1.694,
+      "source": "eSpeak-NG Turkish synthetic speech",
+      "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap",
+      "transcript": "3 metre daha al çay ol.",
+      "actual": {
+        "eylem": "reddet"
+      },
+      "intent_confidence": 0.51836,
+      "exact_json": false,
+      "wer_edits": 4,
+      "reference_words": 4,
+      "asr_ms": 529.53,
+      "asr_and_nlu_ms": 529.83,
+      "reason": "düşük model güveni"
+    },
+    {
+      "text": "havaya kalk",
+      "template": "havaya kalk",
+      "label": "kalk",
+      "slot": null,
+      "file": "heldout_14.wav",
+      "expected": {
+        "eylem": "kalk",
+        "irtifa": 3
+      },
+      "speed": 176,
+      "pitch": 40,
+      "duration_s": 0.867,
+      "source": "eSpeak-NG Turkish synthetic speech",
+      "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap",
+      "transcript": "Hava yakal.",
+      "actual": {
+        "eylem": "reddet"
+      },
+      "intent_confidence": 0.9753,
+      "exact_json": false,
+      "wer_edits": 2,
+      "reference_words": 2,
+      "asr_ms": 488.62,
+      "asr_and_nlu_ms": 488.99,
+      "reason": "komut değil"
+    },
+    {
+      "text": "işlemi onayla",
+      "template": "işlemi onayla",
+      "label": "onay",
+      "slot": null,
+      "file": "heldout_15.wav",
+      "expected": {
+        "eylem": "onay"
+      },
+      "speed": 148,
+      "pitch": 62,
+      "duration_s": 1.139,
+      "source": "eSpeak-NG Turkish synthetic speech",
+      "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap",
+      "transcript": "-İşim inim. -Ona.",
+      "actual": {
+        "eylem": "reddet"
+      },
+      "intent_confidence": 0.55227,
+      "exact_json": false,
+      "wer_edits": 3,
+      "reference_words": 2,
+      "asr_ms": 628.26,
+      "asr_and_nlu_ms": 628.62,
+      "reason": "düşük model güveni"
+    },
+    {
+      "text": "yere alçal ve in",
+      "template": "yere alçal ve in",
+      "label": "reddet",
+      "slot": null,
+      "file": "heldout_16.wav",
+      "expected": {
+        "eylem": "reddet"
+      },
+      "speed": 176,
+      "pitch": 40,
+      "duration_s": 1.187,
+      "source": "eSpeak-NG Turkish synthetic speech",
+      "selection": "1 deterministic seeded sample per intent, no train phrase/template overlap",
+      "transcript": "Yemel al çavvain.",
+      "actual": {
+        "eylem": "reddet"
+      },
+      "intent_confidence": 0.55227,
+      "exact_json": true,
+      "wer_edits": 4,
+      "reference_words": 4,
+      "asr_ms": 640.69,
+      "asr_and_nlu_ms": 641.04,
+      "reason": "düşük model güveni"
+    }
+  ]
+}
